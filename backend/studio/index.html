@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Auctra · Live auction</title>
+<link rel="stylesheet" href="/studio.css">
+<script defer src="/studio.js"></script>
+</head>
+<body>
+<header><strong>Auctra</strong> / Live auctions <button hidden id="exit">Sign out</button></header>
+<main>
+<form id="login">
+<h1>Join an auction</h1>
+<label>Email<input type="email" id="email" autocomplete="username" required></label>
+<label>Password<input type="password" id="password" autocomplete="current-password" required></label>
+<label>Auction ID<input id="auction" required pattern="[0-9a-fA-F]{24}"></label>
+<button class="primary">Join room</button>
+</form>
+<p role="alert" id="error"></p>
+<section hidden id="room">
+<h1 id="title"></h1>
+<div class="bar"><b id="badge" role="status">Connecting…</b><span id="viewers"></span><span id="watching"></span><span id="health"></span></div>
+<div class="layout">
+<article>
+<video id="video" muted playsinline autoplay controls aria-label="Auction video"></video>
+<div class="bar"><strong id="price"></strong><span id="clock"></span><button id="retry">Reconnect</button></div>
+<section hidden id="seller">
+<div class="bar"><label>Camera<select id="camera"></select></label><label>Microphone<select id="mic"></select></label></div>
+<label>Microphone level <meter min="0" max="100" id="level"></meter></label>
+<div class="bar"><button id="preview">Preview</button><button id="toggle">Camera off</button><button id="mute">Mute</button><button id="share">Share screen</button></div>
+<div class="bar"><button id="start" hidden>Start auction</button><button id="go" class="primary">Go live</button><button id="stop">Stop broadcast</button></div>
+</section>
+</article>
+<aside><h2>Live chat</h2><ol id="messages" role="log"></ol>
+<form id="chat"><input id="text" aria-label="Message" placeholder="Write a message" maxlength="500" required><button>Send</button></form>
+</aside>
+</div>
+</section>
+</main>
+</body></html>

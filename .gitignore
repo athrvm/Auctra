@@ -1,0 +1,59 @@
+# Local environment settings and credentials
+.env
+.env.*
+!.env.example
+.npmrc
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Dependencies, caches and generated builds
+node_modules/
+.npm/
+.cache/
+.vite/
+.next/
+dist/
+build/
+*.tsbuildinfo
+
+# Logs, local service data and backups
+*.log
+/.local/
+/data/
+/backend/data/
+/backend/mail/
+/backend/uploads/
+/backups/
+dump.rdb
+appendonly.aof*
+appendonlydir/
+WiredTiger*
+mongod.lock
+
+# Generated test and coverage output
+coverage/
+.nyc_output/
+test-results/
+playwright-report/
+blob-report/
+
+# Keep the Postman runner, collections and fixtures shareable.
+# Ignore local Postman exports and generated reports.
+*.postman_environment.json
+*.postman_globals.json
+/postman/**/environment.json
+/postman/**/globals.json
+/postman/**/newman/
+/postman/**/reports/
+newman-*.json
+
+# Local tools and editor settings
+/.agents/
+/.aws/
+/.codex/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
