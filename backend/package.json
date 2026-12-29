@@ -1,0 +1,52 @@
+{
+  "name": "auctra-backend",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Backend for the Auctra live auction marketplace",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node --env-file=.env server.js",
+    "dev": "node --watch --env-file=.env server.js",
+    "db": "node --env-file=.env scripts/checkConnection.js db",
+    "db:local": "node scripts/database.js",
+    "test": "node --test --test-concurrency=1 tests/*.test.js",
+    "postman": "node ../postman/run.js",
+    "make-admin": "node --env-file=.env scripts/makeAdmin.js",
+    "media:migrate": "node --env-file=.env scripts/media.js migrate",
+    "media:cleanup": "node --env-file=.env scripts/media.js cleanup",
+    "redis": "node --env-file=.env scripts/checkConnection.js redis",
+    "redis:local": "mkdir -p \"$HOME/.local/share/auctra/redis\" && PATH=\"$HOME/.local/share/auctra/bin:$PATH\" redis-server --bind 127.0.0.1 --dir \"$HOME/.local/share/auctra/redis\" --appendonly yes --maxmemory-policy noeviction",
+    "local": "node --env-file=.env server.js",
+    "test:media": "node --test tests/media.browser.js",
+    "check:twilio": "node --env-file=.env scripts/checkTwilio.js",
+    "benchmark": "node scripts/benchmark.js"
+  },
+  "dependencies": {
+    "@prometheus-io/client": "^0.16.1",
+    "@socket.io/redis-adapter": "^8.3.0",
+    "argon2": "^0.45.3",
+    "bullmq": "^6.9.3",
+    "cloudinary": "^2.12.1",
+    "cookie-parser": "^1.4.7",
+    "esbuild": "^0.28.2",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.6",
+    "google-auth-library": "^11.4.1",
+    "helmet": "^8.3.1",
+    "ioredis": "^6.2.0",
+    "jsonwebtoken": "^9.0.3",
+    "mediasoup": "^3.40.0",
+    "mediasoup-client": "^3.29.2",
+    "mongoose": "^9.9.2",
+    "multer": "^2.5.0",
+    "pino": "^10.4.0",
+    "playwright-core": "^1.66.1",
+    "sharp": "^0.35.6",
+    "socket.io": "^4.8.4",
+    "socket.io-client": "^4.8.4",
+    "zod": "^4.6.7"
+  }
+}
