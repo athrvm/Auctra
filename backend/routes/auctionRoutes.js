@@ -70,6 +70,7 @@ router.post(
   auction.change("buy-now"),
 );
 router.get("/watchlist", requireLogin, auction.list("watchlist"));
+router.get("/watchlist/:auctionId", requireLogin, auction.watchStatus);
 router.post("/watchlist/:auctionId", requireLogin, auction.watch);
 router.delete("/watchlist/:auctionId", requireLogin, auction.unwatch);
 module.exports = router;

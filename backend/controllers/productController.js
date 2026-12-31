@@ -126,6 +126,9 @@ async function save(req, res) {
 
 async function edit(req, res) {
   const product = req.product;
+  if (product.status === "published" &&
+      ["description", "condition", "category", "shipping"].some((field) => req.body[field] === null))
+    conflict("Unpublish the listing before clearing a required field.");
   if (req.body.quantity !== undefined) setQuantity(product, req.body.quantity);
   product.set(req.body);
   await validateCategories(product);

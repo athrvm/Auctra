@@ -20,6 +20,13 @@ const product = z.strictObject({
     .optional(),
   shipping: text(500).optional(),
 });
+const editProduct = product.partial().extend({
+  brand: text(80).nullable().optional(),
+  description: product.shape.description.nullable(),
+  category: id.nullable().optional(),
+  condition: condition.nullable().optional(),
+  shipping: text(500).nullable().optional(),
+});
 const page = z
   .string()
   .regex(/^[1-9]\d{0,3}$/)
@@ -35,4 +42,4 @@ const filters = z.strictObject({
   condition: condition.optional(),
   search: text(100).optional(),
 });
-module.exports = { id, product, quantity, filters };
+module.exports = { id, product, editProduct, quantity, filters };

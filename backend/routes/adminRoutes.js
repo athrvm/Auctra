@@ -23,6 +23,7 @@ const suspension = z.strictObject({
 });
 
 router.get("/users", admin.listUsers(false));
+router.get("/users/:userId", admin.getUser);
 router.get("/seller-applications", admin.listUsers(true));
 router.patch(
   "/users/:userId/seller-applications/:applicationId",

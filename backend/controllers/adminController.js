@@ -7,25 +7,44 @@ const pageForm = z.strictObject({
     .regex(/^[1-9]\d{0,4}$/)
     .default("1"),
 });
+const userFilters = pageForm.extend({
+  q: z.string().trim().min(1).max(100).optional(),
+  role: z.enum(["buyer", "seller", "admin"]).optional(),
+  status: z.enum(["active", "suspended", "unverified"]).optional(),
+});
+const publicFields = "name email role emailVerified suspended createdAt";
 
 function listUsers(pendingOnly) {
   return async (req, res) => {
-    const query = pageForm.safeParse(req.query);
-    if (!query.success) return res.status(422).json({ error: "Invalid page." });
+    const query = (pendingOnly ? pageForm : userFilters).safeParse(req.query);
+    if (!query.success) return res.status(422).json({ error: "Check the page and user filters." });
     const page = Number(query.data.page);
     const filter = pendingOnly
       ? { "application.status": "pending", suspended: false }
       : {};
-    const fields = pendingOnly
-      ? "name email application"
-      : "name email role emailVerified suspended";
-    const users = await User.find(filter)
-      .select(fields)
-      .sort({ _id: 1 })
-      .skip((page - 1) * 20)
-      .limit(20);
-    res.json({ page, users });
+    const { q, role, status } = query.data;
+    if (q) {
+      const pattern = new RegExp(q.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"), "i");
+      filter.$or = [{ name: pattern }, { email: pattern }];
+    }
+    if (role) filter.role = role;
+    if (status) filter.suspended = status === "suspended" ? true : { $ne: true };
+    if (status === "active") filter.emailVerified = true;
+    if (status === "unverified") filter.emailVerified = { $ne: true };
+    const limit = 20;
+    const [users, total] = await Promise.all([
+      User.find(filter).select(pendingOnly ? "name email application" : publicFields)
+        .sort({ _id: 1 }).skip((page - 1) * limit).limit(limit),
+      User.countDocuments(filter),
+    ]);
+    res.json({ page, limit, total, users });
   };
+}
+
+async function getUser(req, res) {
+  const user = await User.findById(req.params.userId).select(publicFields + " application");
+  if (!user) return res.status(404).json({ error: "User not found." });
+  res.json({ user });
 }
 
 function history(req, action) {
@@ -95,4 +114,4 @@ async function getHistory(req, res) {
   res.json({ history: user.adminHistory });
 }
 
-module.exports = { listUsers, review, setSuspension, getHistory };
+module.exports = { listUsers, getUser, review, setSuspension, getHistory };

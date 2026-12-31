@@ -44,8 +44,8 @@ router.use((req, res, next) => {
   res.set("Cache-Control", "no-store");
   // Only same-origin browser requests can set or replace authentication cookies.
   const origin = req.get("Origin");
-  const localOrigin = process.env.APP_ORIGIN || "http://127.0.0.1:" + req.socket.localPort;
-  if (req.method === "POST" && origin && origin !== localOrigin) {
+  const localOrigin = "http://127.0.0.1:" + req.socket.localPort;
+  if (req.method === "POST" && origin && origin !== localOrigin && origin !== process.env.APP_ORIGIN) {
     return res.status(403).json({ error: "Unexpected request origin." });
   }
   next();

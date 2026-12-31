@@ -157,3 +157,25 @@ test("two different buyers offering the same price have one leader", async () =>
   assert.equal(saved.totalBids, 1);
   assert.equal(String(saved.highestBidderId), users[winner].id);
 });
+
+test("bid names match live events and history, including older records and proxy defence", async () => {
+  const User = require("../models/User");
+  await User.findByIdAndUpdate(buyer.id, { name: "Aarav Sharma" });
+  await User.findByIdAndUpdate(other.id, { name: "Diya Patel" });
+  const auction = await live();
+  const requestId = randomUUID();
+  const response = await fetch(url + "/api/v1/auctions/" + auction.id + "/proxy", {
+    method: "PUT",
+    headers: { Authorization: "Bearer " + buyer.token, "Content-Type": "application/json" },
+    body: JSON.stringify({ maximum: 400, clientRequestId: requestId }),
+  });
+  assert.equal(response.status, 201);
+  assert.equal((await response.json()).bid.bidderName, "Aarav Sharma");
+  const defended = await post(other, auction, 120);
+  assert.equal(defended.bid.bidderName, "Aarav Sharma");
+  const history = () => fetch(url + "/api/v1/auctions/" + auction.id + "/bids").then(r => r.json());
+  assert.equal((await history()).bids[0].bidderName, "Aarav Sharma");
+  await Bid.updateMany({ auctionId: auction.id }, { $unset: { bidderName: 1 } });
+  assert.equal((await history()).bids[0].bidderName, "Aarav Sharma");
+  assert.equal((await history()).bids[0].email, undefined);
+});

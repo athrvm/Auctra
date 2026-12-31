@@ -31,7 +31,16 @@ async function history(req, res) {
     .sort({ sequenceNumber: -1 })
     .skip((page - 1) * limit)
     .limit(limit);
-  res.json({ page, limit, ...bids.state(auction), bids: rows.map(bids.publicBid) });
+  // Resolve names for bids saved before name snapshots were introduced.
+  const missing = rows.filter(row => !row.bidderName);
+  const users = await require("../models/User").find({
+    _id: { $in: missing.map(row => row.leaderId ?? row.bidderId) },
+  }).select("name").lean();
+  const names = new Map(users.map(user => [String(user._id), user.name]));
+  res.json({ page, limit, ...bids.state(auction), bids: rows.map(row => ({
+    ...bids.publicBid(row),
+    bidderName: row.bidderName || names.get(String(row.leaderId ?? row.bidderId)) || "Bidder",
+  })) });
 }
 
 module.exports = { place, history, setProxy, myProxy };

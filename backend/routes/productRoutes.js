@@ -5,7 +5,7 @@ const { z } = require("zod");
 const requireLogin = require("../middleware/requireLogin");
 const requireRole = require("../middleware/requireRole");
 const { validate, checkId } = require("../middleware/userInput");
-const { product, id, quantity } = require("../middleware/productInput");
+const { product, editProduct, id, quantity } = require("../middleware/productInput");
 const products = require("../controllers/productController");
 const files = require("../controllers/productMedia");
 const router = express.Router();
@@ -45,7 +45,7 @@ router.get("/", products.list);
 router.get("/me", seller, products.list);
 router.post("/", seller, validate(product), products.create);
 router.get("/:productId", view, products.detail);
-router.patch("/:productId", edit, validate(product.partial()), products.edit);
+router.patch("/:productId", edit, validate(editProduct), products.edit);
 router.delete("/:productId", owner, products.remove);
 router.patch(
   "/:productId/inventory",
