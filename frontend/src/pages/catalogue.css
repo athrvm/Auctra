@@ -1,0 +1,135 @@
+/* Hallmark v2 · theme: custom · idea: searchable auction catalogue · scope: app · genre: editorial */
+
+.catalogue { padding-block: clamp(2.25rem, 6vw, 4.75rem) 4rem; }
+.catalogue > h1, .seller-profile h1 {
+  font-size: clamp(2.5rem, 5vw, 4.25rem);
+  letter-spacing: -.035em;
+  line-height: 1.05;
+  text-wrap: balance;
+}
+.catalogue > .text-action { margin-block-end: 1.25rem; }
+.catalogue-results { margin-block-start: 1.75rem; }
+.catalogue-results > h2, .auction-help h2, .product-panel h2 {
+  font-size: 1.75rem;
+  line-height: 1.2;
+}
+
+.catalogue-views {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 1.5rem;
+  border-block-end: 1px solid var(--color-separator-border);
+}
+.catalogue-views a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  padding-inline: .125rem;
+  color: var(--color-text-secondary);
+  border-block-end: 2px solid transparent;
+}
+.catalogue-views a:hover, .catalogue-views [aria-current="page"] { color: var(--color-accent-800); }
+.catalogue-views a:active { background: var(--color-accent-50); }
+.catalogue-views [aria-current="page"] { border-color: var(--color-accent-700); font-weight: 600; }
+.catalogue-filters {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr) auto;
+  gap: .75rem;
+  align-items: end;
+  max-width: 52rem;
+  padding-block: 1.25rem;
+}
+.catalogue-filters .catalogue-search { padding: 0; }
+.catalogue-control, .catalogue-search input {
+  min-height: 2.875rem;
+  border: 1px solid var(--color-text-secondary);
+  border-radius: .5rem;
+}
+.catalogue-search input {
+  padding-inline: .75rem;
+  background: var(--color-background-primary-default);
+}
+.catalogue-search input:focus-visible {
+  outline: 2px solid var(--color-border-focus-ring);
+  outline-offset: 2px;
+}
+.catalogue-result-line {
+  min-height: 2.75rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: .25rem 1rem;
+  color: var(--color-text-secondary);
+}
+.catalogue-result-line:empty { min-height: 0; }
+.catalogue-state {
+  display: grid;
+  justify-items: start;
+  gap: .75rem;
+  border-block: 1px solid var(--color-separator-border);
+  padding-block: 1.5rem;
+}
+.catalogue-pagination {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: .75rem 1.25rem;
+  padding-block-start: 1.5rem;
+}
+.catalogue-pagination a, .watch-signin { min-height: 2.75rem; }
+.lot-caption :is(h2, h3) { font-size: 1.4rem; line-height: 1.25; margin-block: .15rem .55rem; }
+
+.seller-profile { display: flex; align-items: center; gap: 1.25rem; padding-block-end: 1.25rem; border-block-end: 1px solid var(--color-separator-border); }
+.seller-profile > div, .product-panel { min-width: 0; overflow-wrap: anywhere; }
+.seller-profile p { max-width: 65ch; margin-block-start: .5rem; white-space: pre-wrap; }
+.seller-avatar {
+  display: grid;
+  place-items: center;
+  flex: 0 0 auto;
+  width: 4.5rem;
+  height: 4.5rem;
+  border-radius: 50%;
+  object-fit: cover;
+  color: var(--color-accent-800);
+  background: var(--color-accent-50);
+}
+.gallery-thumbnails {
+  list-style: none;
+  display: flex;
+  gap: .5rem;
+  flex-wrap: wrap;
+  padding: 0;
+  margin-block: .75rem 0;
+}
+button.gallery-thumbnail { padding: .125rem; min-height: 2.75rem; }
+.gallery-thumbnail img { width: 3.5rem; height: 2.5rem; object-fit: cover; border-radius: .25rem; }
+.gallery-thumbnail[aria-pressed="true"] { outline: 2px solid var(--color-accent-700); }
+.gallery-thumbnail:focus-visible { outline: 2px solid var(--color-border-focus-ring); outline-offset: 3px; }
+
+.product-panel { display: grid; align-content: start; justify-items: start; gap: 1rem; }
+.product-panel > p, .room-tab > p { white-space: pre-wrap; overflow-wrap: anywhere; }
+.product-facts { width: 100%; margin-block: .5rem 1rem; }
+.product-facts > div {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+  gap: 1rem;
+  border-block-start: 1px solid var(--color-separator-border);
+  padding-block: .5rem;
+  overflow-wrap: anywhere;
+}
+.product-facts dt { color: var(--color-text-secondary); }
+.product-facts dd { margin: 0; white-space: pre-wrap; }
+.watch-action, .watch-remove { margin-block-start: .75rem; }
+.watch-action button { inline-size: 100%; }
+.auction-help section { max-width: 66ch; margin-block-start: 1.75rem; }
+.auction-help section p { margin-block-start: .5rem; }
+.auction-help p a { text-decoration: underline; text-underline-offset: .16em; color: var(--color-accent-800); }
+
+@media (max-width: 42rem) {
+  .catalogue-filters { grid-template-columns: minmax(0, 1fr) auto; }
+  .catalogue-filters > :first-child { grid-column: 1 / -1; }
+  .lot-caption :is(h2, h3) { font-size: 1.16rem; }
+  .catalogue-results .lot-grid > li:only-child { grid-column: 1 / -1; }
+}

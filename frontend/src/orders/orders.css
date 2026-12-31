@@ -1,0 +1,31 @@
+/* Hallmark v2 · theme: custom · shape: app screen · scope: app · genre: editorial */
+/* Order totals, checkout, and fulfillment follow the same reading order. */
+
+.order-workspace, .order-section { display: grid; gap: .875rem; min-width: 0; overflow-wrap: anywhere; }
+.order-workspace > .text-action, .order-section > .action { justify-self: start; }
+.order-workspace h1, .order-workspace h2 { text-wrap: balance; min-width: 0; }
+.order-section { padding-block-start: 1rem; border-block-start: 1px solid var(--color-separator-border); }
+.order-section h3 { font-size: 1.15rem; }
+.order-header, .order-actions { display: flex; align-items: center; flex-wrap: wrap; gap: .65rem 1rem; }
+.order-header { justify-content: space-between; }
+.order-id { color: var(--color-text-secondary); }
+.order-totals, .order-rows, .order-timeline, .order-history { margin: 0; padding: 0; list-style: none; }
+.order-totals > div, .order-timeline > li, .order-history > li {
+  display: flex; flex-wrap: wrap; justify-content: space-between; gap: .4rem 1rem;
+  border-block-end: 1px solid var(--color-separator-border); padding-block: .55rem;
+}
+.order-totals dd { margin: 0; font-variant-numeric: tabular-nums; }
+.order-timeline time, .order-history span { color: var(--color-text-secondary); }
+.order-address { font-style: normal; }
+.order-status { color: var(--color-accent-800); background: var(--color-accent-50); border-radius: 999px; padding: .18rem .55rem; width: fit-content; }
+.order-rows a { display: flex; justify-content: space-between; align-items: start; gap: .85rem; padding-block: .8rem; border-block-end: 1px solid var(--color-separator-border); }
+.order-rows a > span { display: grid; gap: .3rem; }
+.order-rows a > span:last-child { justify-items: end; }
+.order-rows a:hover strong { text-decoration: underline; text-underline-offset: .2em; }
+.order-rows a:active { background: var(--color-background-primary-hover); }
+.order-workspace .order-select { min-height: 2.875rem; border-color: var(--account-field-border); }
+.order-workspace :is(a, button, input):focus-visible {
+  outline: 2px solid var(--color-border-focus-ring);
+  outline-offset: 3px;
+}
+.order-workspace :is(label, strong, .order-select) { font-weight: 600; }

@@ -1,0 +1,43 @@
+{
+  "name": "auctra-frontend",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test:accounts": "node --test tests/accounts.browser.cjs",
+    "test:discovery": "node --test tests/discovery.browser.cjs",
+    "test:seller": "node --test tests/seller.browser.cjs",
+    "test:room": "npm run build && node --test tests/live-room.browser.cjs",
+    "test:checkout": "npm run build && node --test tests/checkout.browser.cjs",
+    "test:dashboard": "npm run build && node --test tests/dashboard.browser.cjs",
+    "test:admin": "npm run build && node --test tests/admin.browser.cjs",
+    "test:a11y": "npm run build && node --test tests/accessibility.browser.cjs",
+    "test": "npm run build && node --test --test-concurrency=1 tests/*.browser.cjs"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "dependencies": {
+    "@fontsource-variable/fraunces": "^6.0.2",
+    "@fontsource/ibm-plex-sans": "^6.0.1",
+    "@remixicon/react": "^4.9.0",
+    "lucide-react": "^1.96.0",
+    "mediasoup-client": "^3.29.2",
+    "react": "^19.3.1",
+    "react-aria-components": "^1.23.0",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.8",
+    "socket.io-client": "^4.8.4",
+    "tailwind-merge": "^3.7.3"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@vitejs/plugin-react": "^5.2.0",
+    "axe-core": "4.14.1",
+    "tailwindcss": "^4.3.5",
+    "vite": "^7.3.8"
+  }
+}

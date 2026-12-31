@@ -1,0 +1,172 @@
+/* Hallmark v2 · theme: custom · shape: app screen · scope: app · genre: editorial */
+/* A compact workshop for listing details, stock, photography, and auction timing. */
+
+.seller-workspace { display: grid; gap: 1.25rem; min-width: 0; }
+.seller-nav {
+  display: flex;
+  gap: 1.5rem;
+  border-block-end: 1px solid var(--color-separator-border);
+}
+.seller-nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  padding-inline: .125rem;
+  border-block-end: 2px solid transparent;
+  color: var(--color-text-secondary);
+}
+.seller-nav a:is(:hover, [aria-current="page"], [data-current]) { color: var(--color-accent-800); }
+.seller-nav a:is([aria-current="page"], [data-current]) { border-color: var(--color-accent-700); font-weight: 600; }
+.seller-nav a:active { background: var(--color-accent-50); }
+.seller-heading, .seller-section-heading, .seller-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .625rem;
+}
+.seller-heading, .seller-section-heading { justify-content: space-between; }
+.seller-heading h1 {
+  min-width: 0;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  font-size: 2.65rem;
+  text-wrap: balance;
+}
+.seller-heading > .action { flex-shrink: 0; }
+.seller-section {
+  display: grid;
+  gap: .875rem;
+  min-width: 0;
+  padding-block-start: 1.15rem;
+  border-block-start: 1px solid var(--color-separator-border);
+}
+.seller-section h2, .seller-specs h3 { text-wrap: balance; }
+.seller-section-heading > div { display: grid; gap: .2rem; }
+.seller-section p { max-width: 65ch; }
+.seller-description { white-space: pre-wrap; overflow-wrap: anywhere; }
+.seller-muted, .seller-section-heading p { color: var(--color-text-secondary); }
+.seller-actions .text-action, .seller-back { min-height: 2.75rem; }
+.seller-back { justify-self: start; }
+.seller-state, .seller-confirm {
+  display: grid;
+  justify-items: start;
+  gap: .7rem;
+  padding-block: .9rem;
+  border-block: 1px solid var(--color-separator-border);
+}
+.seller-confirm { padding-inline: .75rem; background: var(--color-background-primary-default); }
+.seller-confirm .seller-actions { align-items: start; }
+
+.seller-records, .seller-photos, .seller-history {
+  display: grid;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.seller-records > li, .seller-photos > li { border-block-end: 1px solid var(--color-separator-border); }
+.seller-records > li:first-child, .seller-photos > li:first-child { border-block-start: 1px solid var(--color-separator-border); }
+.seller-listing-row, .seller-auction-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: .75rem;
+  min-height: 4rem;
+  padding-block: .65rem;
+}
+.seller-listing-row { grid-template-columns: auto minmax(0, 1fr) auto; }
+.seller-records a:hover .seller-row-title strong { color: var(--color-accent-800); text-decoration: underline; text-underline-offset: .15em; }
+.seller-records a:active { background: var(--color-background-primary-hover); }
+.seller-row-title { display: grid; min-width: 0; overflow-wrap: anywhere; }
+.seller-row-title > strong { font-weight: 600; }
+.seller-row-title > span { color: var(--color-text-secondary); }
+.seller-status {
+  justify-self: start;
+  display: inline-flex;
+  align-items: center;
+  min-height: 1.625rem;
+  padding-inline: .55rem;
+  border: 1px solid var(--color-separator-border);
+  border-radius: 999px;
+  font-weight: 600;
+  white-space: nowrap;
+  color: var(--color-text-secondary);
+  background: var(--color-background-primary-default);
+}
+.seller-status:is([data-status="published"], [data-status="SCHEDULED"], [data-status="in-auction"]) {
+  color: var(--color-accent-800);
+  background: var(--color-accent-50);
+}
+.seller-status[data-status="LIVE"] { color: var(--live-text); background: var(--live-ground); }
+
+.seller-summary {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .75rem 1.8rem;
+  margin: 0;
+  padding-block: .75rem;
+  border-block: 1px solid var(--color-separator-border);
+  font-variant-numeric: tabular-nums;
+}
+.seller-summary dt { color: var(--color-text-secondary); }
+.seller-summary dd { margin: 0; font-weight: 600; }
+.seller-history { gap: .65rem; }
+.seller-history li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .35rem .7rem;
+  color: var(--color-text-secondary);
+}
+.seller-history li p { width: 100%; overflow-wrap: anywhere; }
+
+.seller-workspace .seller-form { max-width: none; }
+.seller-form fieldset { display: grid; gap: .875rem; min-width: 0; margin: 0; padding: 0; border: 0; }
+.seller-fields, .seller-spec-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: .875rem;
+}
+.seller-spec-row { grid-template-columns: repeat(2, minmax(0, 1fr)) auto; align-items: end; }
+.seller-specs { display: grid; justify-items: start; gap: .65rem; }
+.seller-specs > :is(.seller-fields, .seller-spec-row) { width: 100%; }
+.seller-specs > [data-rac] { width: min(100%, 20rem); }
+.seller-search { grid-template-columns: minmax(0, 1fr) auto auto; align-items: end; }
+.seller-search .text-action { min-height: 2.875rem; }
+.seller-workspace .seller-select-trigger {
+  min-height: 2.875rem;
+  border: 1px solid var(--account-field-border);
+  border-radius: .5rem;
+}
+.seller-select-trigger:focus-visible { outline: 2px solid var(--color-border-focus-ring); outline-offset: 2px; }
+.seller-cover-picker { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: .75rem; align-items: center; }
+
+.seller-photo {
+  display: block;
+  width: 4.25rem;
+  height: auto;
+  aspect-ratio: 1;
+  border-radius: var(--image-radius);
+  object-fit: cover;
+}
+.seller-photo-empty {
+  display: grid;
+  place-items: center;
+  color: var(--color-text-secondary);
+  background: var(--color-background-primary-hover);
+}
+.seller-photos > li { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; gap: .75rem; padding-block: .55rem; }
+.seller-photo-detail { display: grid; gap: .35rem; }
+.seller-photo-actions { gap: .35rem; }
+
+@media (max-width: 42rem) {
+  .seller-heading h1 { font-size: 2.25rem; }
+  .seller-spec-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .seller-spec-row .action { justify-self: start; }
+}
+@media (max-width: 28rem) {
+  .seller-fields { grid-template-columns: minmax(0, 1fr); }
+  .seller-search { grid-template-columns: minmax(0, 1fr) auto; }
+  .seller-search .text-action { grid-column: 1 / -1; }
+  .seller-photo { width: 3.5rem; }
+}
