@@ -1,0 +1,41 @@
+/* Hallmark v2 · theme: custom · shape: app screen · scope: app · genre: editorial */
+/* Review queues and case details share the account workspace. */
+
+.admin-workspace, .admin-section { min-width: 0; display: grid; gap: .85rem; overflow-wrap: anywhere; }
+.admin-section { padding-block-start: 1rem; border-block-start: 1px solid var(--color-separator-border); }
+.admin-workspace :is(h1, h2) { min-width: 0; text-wrap: balance; }
+.admin-workspace > .text-action, .admin-section > .text-action { justify-self: start; }
+.admin-page-header, .admin-actions, .admin-nav { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1rem; }
+.admin-page-header { justify-content: space-between; }
+.admin-nav { border-block-end: 1px solid var(--color-separator-border); }
+.admin-nav a { min-height: 2.75rem; display: inline-flex; align-items: center; color: var(--color-text-secondary); border-block-end: 2px solid transparent; }
+.admin-nav a:hover, .admin-nav a[aria-current="page"] { color: var(--color-accent-800); }
+.admin-nav a[aria-current="page"] { border-color: var(--color-accent-700); font-weight: 600; }
+.admin-nav a:active { background: var(--color-accent-50); }
+.admin-workspace :is(a, button, input, textarea):focus-visible {
+  outline: 2px solid var(--color-border-focus-ring);
+  outline-offset: 3px;
+}
+.admin-workspace :is(label, strong, .admin-control) { font-weight: 600; }
+.admin-workspace .admin-control { min-height: 2.875rem; border-color: var(--account-field-border); }
+.admin-muted, .admin-rows li div > span, .admin-facts dt { color: var(--color-text-secondary); }
+.admin-note { white-space: pre-wrap; max-width: 65ch; }
+.admin-workspace .admin-user-filter { max-width: none; grid-template-columns: minmax(0, 1.6fr) repeat(2, minmax(0, 1fr)); align-items: end; }
+.admin-user-filter .admin-actions { grid-column: 1 / -1; }
+.admin-case-filter { max-width: 14rem; }
+.admin-rows, .admin-queues, .admin-facts { margin: 0; padding: 0; list-style: none; }
+.admin-rows li, .admin-facts div, .admin-queues a {
+  display: flex; align-items: baseline; flex-wrap: wrap; justify-content: space-between;
+  gap: .3rem 1rem; padding-block: .65rem; border-block-end: 1px solid var(--color-separator-border);
+}
+.admin-rows li div { display: grid; min-width: 0; gap: .15rem; }
+.admin-rows a, .admin-queues a { color: var(--color-accent-800); font-weight: 600; }
+.admin-rows a:hover, .admin-queues a:hover { text-decoration: underline; text-underline-offset: .18em; }
+.admin-queues strong { font: 550 1.7rem/1.25 var(--font-heading); font-variant-numeric: tabular-nums; }
+.admin-facts dd { margin: 0; font-variant-numeric: tabular-nums; }
+.admin-status { color: var(--color-text-secondary); }
+@media (max-width: 38rem) {
+  .admin-user-filter { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .65rem; }
+  .admin-user-filter > :first-child { grid-column: 1 / -1; }
+  .admin-nav { gap: .15rem .8rem; }
+}
