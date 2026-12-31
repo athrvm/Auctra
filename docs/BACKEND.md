@@ -89,7 +89,7 @@ Use **POST** under `/api/v1/auth`.
 | `/admin/users/:userId/logout-all` | Admin access token and target user ID          | 204 · End that user's sessions                 |
 | `/google`                         | JSON field `credential` with a Google ID token | 200 · Start a session                          |
 
-Refresh only once at a time. Reusing the old cookie returns 401. A missing or incorrect CSRF header with a refresh cookie returns 403. With the default temporary keys, restarting the API invalidates both token types. Set separate `SESSION_SIGNING_KEY` and `SESSION_REFRESH_KEY` values to keep sessions usable across restarts. For local HTTP, use the same origin as the API at `http://127.0.0.1:4000`. The Secure cookie flag is enabled in production mode.
+Refresh only once at a time. Reusing the old cookie returns 401. A missing or incorrect CSRF header with a refresh cookie returns 403. With the default temporary keys, restarting the API invalidates both token types. Set separate `SESSION_SIGNING_KEY` and `SESSION_REFRESH_KEY` values to keep sessions usable across restarts. The built-in studio uses the local API origin. To sign in through Vite, set `APP_ORIGIN` to the exact frontend origin, for example `http://127.0.0.1:5173`. See the [frontend guide](FRONTEND.md#f2-accounts-and-sign-in). The Secure cookie flag is enabled in production mode.
 
 The API checks the current database role on every protected request. A buyer or seller calling the admin route gets 403 even if they submit an admin role in JSON.
 
@@ -142,6 +142,8 @@ For local setup only, register and verify a separate buyer you control. From `ba
 
 Admins can GET `/admin/users?page=1` or `/admin/seller-applications?page=1` with 20 entries per page. PATCH `/admin/users/:userId/suspension` with `{"suspended":true,"reason":"Under review"}` to suspend a buyer or seller. Use `false` and a reason to reactivate. GET `/admin/users/:userId/history` to review decisions.
 
+The user list also accepts `q` for a literal name or email search, `role`, and `status` of `active`, `suspended`, or `unverified`. GET `/admin/users/:userId` returns the account summary and its latest seller application. Both admin lists return pagination totals.
+
 ## Phase 4 — Product management
 
 ### Cloudinary setup
@@ -191,6 +193,8 @@ Public search example — `GET /api/v1/products?search=keyboard&condition=like-n
 
 Only backend auction code can reserve stock or mark units sold. Reservations lock seller edits.
 
+When editing a listing, send `null` to clear its brand or subcategory. A draft also accepts `null` for description, category, condition and shipping. Unpublish a listing before clearing those required fields.
+
 ## Phase 5 — Auctions
 
 Use `/api/v1` before the paths below. Sign in as an approved seller and choose one of your published products with a photo. POST `/auctions` with its ID and the terms for the whole lot. This example starts at ₹2,000 with a ₹100 minimum increment. All amounts are integer paise.
@@ -227,8 +231,10 @@ The response contains `auction._id`. Use that value for `:id`. The cover photo i
 | GET /auctions, /auctions/upcoming, /auctions/live | Browse public auctions with `page` and `limit` (up to 50).                                             |
 | GET /auctions/:id                                 | Read details, history and countdown. Unlisted auctions are visible by link.                            |
 | GET /auctions/me, /auctions/history               | List your listings or past auctions you sold, listed or won.                                           |
-| POST or DELETE /watchlist/:id                     | Save or remove an auction. GET /watchlist lists your saved auctions.                                   |
+| GET, POST or DELETE /watchlist/:id                | Check, save or remove an auction for the signed-in account. GET /watchlist lists saved auctions.         |
 | POST /auctions/:id/buy-now                        | Claim the lot at the saved price without sending a price in the request.                               |
+
+The three public auction lists accept optional `q`, `category` and `seller` filters. `q` is a case-insensitive literal match on the auction title or description, or the product title or brand, with a maximum of 100 characters. `category` matches a category or subcategory ID. Filters apply before paging. GET `/watchlist/:id` returns `{ "watched": true }` or `{ "watched": false }` for the current account.
 
 A draft holds no stock. Scheduling or starting reserves stock and locks product edits. Cancellation and unsold expiry release it. Relist an unsold product through a new auction. The old auction cannot restart.
 
@@ -263,7 +269,7 @@ Generate a fresh UUID for each new bid. If a response is lost, retry with the sa
 
 Buyers and sellers can bid on someone else's live auction. Admins cannot bid. Send whole paise up to 1,000,000,000,000. The first bid can equal the starting price. Later bids must reach the current price plus the minimum increment. A low bid returns 409 with `BID_TOO_LOW`, `currentPrice` and `minimumBid`. Each account has 20 attempts per 10 seconds across HTTP and sockets in one API process. A 429 means wait before retrying.
 
-Use `GET /api/v1/auctions/:id/bids?page=1&limit=20` for newest-first public history. The maximum page size is 50. Responses omit bidder and request IDs.
+Use `GET /api/v1/auctions/:id/bids?page=1&limit=20` for newest-first public history. The maximum page size is 50. Responses include the bidder’s display name and omit bidder and request IDs. New bids snapshot the display name associated with the displayed price inside the bid transaction. When an automatic maximum bid defends the price, this name belongs to the defending bidder. Older history records resolve the name from the account when available, falling back to “Bidder”.
 
 For Socket.IO, join the room and send `bid:place` with the same fields plus `auctionId` and an acknowledgement callback. The room gets `bid:accepted`, the previous leader gets `bid:outbid`, and failures go to the sender as `bid:rejected`. Ignore duplicate or older versions. On a gap or reconnect, rejoin and send `auction:sync` with `{ auctionId }` and a callback to get the current `auction:state`. Use a fresh snapshot for the current price after a retry.
 
@@ -367,6 +373,8 @@ The winning buyer can simulate a successful or failed payment through the local 
 
 A success returns `paymentStatus: "CAPTURED"` and changes the order to `PAID`. A failure returns `FAILED` and leaves the order open. Repeat step 2 for a fresh checkout ID to try again before the deadline. If the response was lost, repeat step 3 with the same ID and outcome to retrieve its recorded status. See attempts at `GET /api/v1/payments/history`.
 
+Checkout creation returns the shipping snapshot for that attempt. The buyer can retrieve an open simulated checkout ID from `GET /api/v1/orders/:id` after a reload. Order lists accept an optional `auctionId` filter, and payment history accepts an optional `orderId` filter. Both filters retain the account’s existing access limits.
+
 ### Fulfillment and refunds
 
 - The buyer or seller can download the paid invoice from `GET /api/v1/orders/:id/invoice`.
@@ -390,7 +398,7 @@ npm run postman -- 10
 
 Run the API with MongoDB and Redis. Auctra saves notifications in MongoDB and uses BullMQ to deliver them. It retries temporary delivery failures with exponential backoff. The development mailbox is `~/.local/share/auctra/mail`. The email files contain the event type and related auction, order, review or dispute ID. Signed-in Socket.IO clients receive `notification:new` in their account room.
 
-Add an auction to the existing watchlist with `POST /api/v1/watchlist/:auctionId` to receive a reminder during the five minutes before its scheduled start. Subscribers receive start and extension alerts. Bidders receive outbid and result alerts, and order participants receive updates when checkout, shipping, delivery, reviews or disputes require their attention.
+Add an auction to the existing watchlist with `POST /api/v1/watchlist/:auctionId` to receive a reminder during the five minutes before its scheduled start. Subscribers receive start and extension alerts. Bidders receive outbid and result alerts. Sellers receive a shipment alert after payment, and order participants receive alerts for expired orders and completed simulated refunds as well as shipping, delivery, reviews and disputes.
 
 | Endpoint | Purpose |
 | --- | --- |
@@ -409,13 +417,15 @@ Email and realtime are enabled by default. Changing either preference keeps the 
 - `GET /api/v1/analytics/seller` gives sellers sales by currency, auction and bid counts, peak video viewers, pending shipments, product performance and review ratings. Revenue excludes shipping and refunded orders.
 - `GET /api/v1/analytics/admin` gives admins user, auction, payment, report and dispute totals, recent activity and service status. Concurrent connections are counted on the current API process.
 
-All endpoints use bearer authentication. Dashboard lists show up to ten recent entries. Money uses minor currency units. The payment totals describe simulated transactions.
+All endpoints use bearer authentication. Dashboard lists show up to ten entries. The buyer response includes `paymentsDue` ordered by deadline, and the seller response includes `shipmentsDue` ordered by payment time. These lists are independent of the recent activity lists. Money uses minor currency units. The payment totals describe simulated transactions.
 
 ### Reviews, disputes and listing reports
 
 - A buyer can submit one review after delivery using `POST /api/v1/orders/:orderId/reviews` with `rating` from 1 to 5 and a `comment`. Signed-in users can list seller reviews at `GET /api/v1/reviews/sellers/:sellerId`.
 - The buyer can open one dispute on a paid order using `POST /api/v1/orders/:orderId/disputes` with a `reason`. The buyer, seller and admins can read it at `GET /api/v1/disputes/:disputeId` or list disputes at `GET /api/v1/disputes`. An admin can send `status` as `RESOLVED` or `DISMISSED` and a `resolution` to `PATCH /api/v1/disputes/:disputeId`. Use the separate refund endpoint when a decision calls for a refund.
 - Report another seller’s listing with `POST /api/v1/listing-reports/:productId` and a `reason`. Admins can list the reports at `GET /api/v1/listing-reports`.
+
+Admins can open a report with `GET /api/v1/listing-reports/:reportId` and PATCH the same path with a `status` of `REVIEWED` or `DISMISSED` and a `resolution`. The first decision records its administrator and time. Subsequent decisions return 409. Report and dispute lists accept a `status` filter. Earlier reports with no stored status are treated as open.
 
 ### Run the tests
 
