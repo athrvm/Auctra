@@ -4,6 +4,7 @@ const id = mongoose.Schema.Types.ObjectId;
 const schema = new mongoose.Schema({
   auctionId: { type: id, required: true },
   bidderId: { type: id, required: true },
+  bidderName: String,
   clientRequestId: { type: String, required: true },
   amount: { type: Number, required: true },
   sequenceNumber: { type: Number, required: true },

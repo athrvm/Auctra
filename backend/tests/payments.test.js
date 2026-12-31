@@ -6,6 +6,7 @@ const account = require("./fixtures");
 const Order = require("../models/Order");
 const Product = require("../models/Product");
 const Payment = require("../models/Payment");
+const Notification = require("../models/Notification");
 const { recover } = require("../workers/paymentWorker");
 
 let base, seller, buyer, other, admin;
@@ -62,6 +63,7 @@ test("a failed attempt can be replayed or retried with a fresh checkout", async 
   const results = await Promise.all([1, 2].map(() => simulate(buyer, order, next.checkoutId, "success")));
   assert.deepEqual(results.map(r => r.data.paymentStatus), ["CAPTURED", "CAPTURED"]);
   assert.equal(await Payment.countDocuments({ orderId: order.id }), 2);
+  assert.equal(await Notification.countDocuments({ referenceId: order.id, userId: seller.id, type: "ORDER_READY_TO_SHIP" }), 1);
   assert.equal((await checkout(buyer, order, addressId)).status, 409);
 });
 
@@ -101,6 +103,7 @@ test("expired checkouts cannot pay and recovery returns stock once", async () =>
   assert.equal((await Order.findById(order.id)).status, "PAYMENT_EXPIRED");
   assert.equal((await Product.findById(product.id)).sold, 0);
   assert.equal(await Payment.countDocuments({ orderId: order.id }), 0);
+  assert.equal(await Notification.countDocuments({ referenceId: order.id, type: "PAYMENT_EXPIRED" }), 2);
 });
 
 test("administrator refunds a paid unshipped order and recovery restores inventory", async () => {
@@ -112,6 +115,7 @@ test("administrator refunds a paid unshipped order and recovery restores invento
   await Promise.all([recover(), recover()]);
   assert.equal((await request(path, admin, {})).data.status, "REFUNDED");
   assert.equal((await Product.findById(product.id)).sold, 0);
+  assert.equal(await Notification.countDocuments({ referenceId: order.id, type: "ORDER_REFUNDED" }), 2);
 });
 
 test("existing external checkouts cannot be completed or refunded by the simulator", async () => {

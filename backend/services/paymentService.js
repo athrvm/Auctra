@@ -43,6 +43,7 @@ async function checkout(buyerId, { orderId, addressId }) {
     const result = await Order.updateOne({ ...key, ...open }, update, { session });
     if (!result.matchedCount) fail(409, "Order is no longer open for payment.");
     return { simulated: true, orderId, checkoutId, amount: amount(order), currency: order.currency,
+      shippingAddress: update.shippingAddress ?? order.shippingAddress,
       paymentDeadline: order.paymentDeadline };
   }, { timeoutMS: 5000 });
 }
@@ -69,6 +70,7 @@ async function simulate(buyerId, { orderId, checkoutId, outcome }) {
     await new Payment({ _id: checkoutId, orderId, buyerId, simulated: true, providerPaymentId: paymentId,
       amount: amount(order), currency: order.currency, status: paymentStatus }).save({ session });
     await notify([buyerId], success ? "PAYMENT_SUCCESSFUL" : "PAYMENT_FAILED", orderId, checkoutId, session);
+    if (success) await notify([order.sellerId], "ORDER_READY_TO_SHIP", orderId, checkoutId, session);
     return { simulated: true, orderId, paymentStatus };
   }, { timeoutMS: 5000 });
 }
@@ -86,7 +88,10 @@ async function expire(orderId) {
     const order = await Order.findOneAndUpdate({
       _id: orderId, status: "PAYMENT_PENDING", $expr: { $lte: ["$paymentDeadline", "$$NOW"] },
     }, { status: "PAYMENT_EXPIRED" }, { session });
-    if (order) await releaseStock(order, session);
+    if (order) {
+      await releaseStock(order, session);
+      await notify([order.buyerId, order.sellerId], "PAYMENT_EXPIRED", order.id, order.id, session);
+    }
   }, { timeoutMS: 5000 });
 }
 
@@ -117,6 +122,7 @@ async function syncRefund(payment) {
       paidPaymentId: saved.providerPaymentId }, { status: "REFUNDED" }, { session });
     if (!order) fail(409, "Refund does not match the order.");
     await releaseStock(order, session);
+    await notify([order.buyerId, order.sellerId], "ORDER_REFUNDED", order.id, saved.id, session);
   }, { timeoutMS: 5000 });
 }
 

@@ -77,9 +77,10 @@ function createSocketServer(httpServer) {
   io.use(async (socket, next) => {
     try {
       const token = socket.handshake.auth?.token;
-      if (typeof token !== "string" || token.length > 4096) return next(new Error("Sign in first."));
+      const authError = () => Object.assign(new Error("Please sign in again."), { data: { code: "AUTH_REQUIRED" } });
+      if (typeof token !== "string" || token.length > 4096) return next(authError());
       const session = await sessions.findSession(token);
-      if (!session) return next(new Error("Please sign in again."));
+      if (!session) return next(authError());
       socket.authToken = token;
       socket.data.userId = session.userId.id;
       socket.data.sessionId = session.id;
@@ -171,26 +172,29 @@ function createSocketServer(httpServer) {
 
     socket.on("auction:join", async (data, ack) => {
       if (typeof ack !== "function") return;
+      const id = typeof data?.auctionId === "string" ? data.auctionId.toLowerCase() : null;
+      let entered = false;
       try {
-        if (!(await currentUser(socket))) return ack({ error: "Please sign in again." });
+        if (!(await currentUser(socket))) return ack({ code: "AUTH_REQUIRED", error: "Please sign in again." });
         const now = Date.now();
         if (now - joinWindow >= 10000) {
           joinWindow = now;
           joinsInWindow = 0;
         }
         if (++joinsInWindow > 20) return ack({ error: "Slow down before joining again." });
-        const id = typeof data?.auctionId === "string" ? data.auctionId.toLowerCase() : null;
         const auction = await getAuction(id);
         if (!auction) return ack({ error: "Auction unavailable." });
         if (socket.rooms.size >= 12 && !socket.rooms.has(room(id)))
           return ack({ error: "Leave another auction first." });
-        const messages = await ChatMessage.find({ auctionId: id })
-          .sort({ createdAt: -1, _id: -1 })
-          .limit(50);
         if (!socket.connected) return;
+        entered = !socket.rooms.has(room(id));
         const viewers = enter(socket, id);
-        // Subscribe before reading prices so a bid during join is not missed.
-        const snapshot = await getAuction(id);
+        // Subscribe first so bids and messages committed during the snapshot are delivered too.
+        const [snapshot, messages, count] = await Promise.all([
+          getAuction(id),
+          ChatMessage.find({ auctionId: id }).sort({ createdAt: -1, _id: -1 }).limit(50),
+          viewers,
+        ]);
         if (!snapshot) {
           leave(socket, id);
           return ack({ error: "Auction unavailable." });
@@ -202,11 +206,12 @@ function createSocketServer(httpServer) {
           status: snapshot.status,
           startTime: snapshot.startTime,
           endTime: snapshot.endTime,
-          viewers: await viewers,
+          viewers: count,
           messages: messages.reverse().map(messageView),
           activity: snapshot.history.slice(-20).map(({ status, at }) => ({ status, at })),
         });
       } catch {
+        if (entered) leave(socket, id);
         ack({ error: "Unable to join auction." });
       }
     });

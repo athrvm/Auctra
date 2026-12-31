@@ -6,6 +6,7 @@ const requireLogin = require("../middleware/requireLogin");
 const { validate, checkId, text } = require("../middleware/userInput");
 const { pagination } = require("../middleware/auctionInput");
 const Order = require("../models/Order");
+const Auction = require("../models/Auction");
 const Payment = require("../models/Payment");
 const payments = require("../services/paymentService");
 const { amount, fail } = require("../services/paymentPolicy");
@@ -22,19 +23,20 @@ function orderFilter(user) {
   return { $or: [{ buyerId: user.id }, { sellerId: user.id }] };
 }
 
-function present(order, user) {
+function present(order, user, title) {
   const data = order.toObject();
   delete data.__v;
   delete data.paidPaymentId;
   delete data.providerOrderId;
   delete data.checkoutId;
-  if (!order.buyerId.equals(user.id) && order.status === "PAYMENT_PENDING")
+  const buyer = order.buyerId.equals(user.id);
+  if (!buyer && !order.paidAt)
     delete data.shippingAddress;
-  return { ...data, amount: amount(order) };
+  return { ...data, title, amount: amount(order) };
 }
 
-async function list(Model, filter, req) {
-  const parsed = pagination.safeParse(req.query);
+async function list(Model, filter, query) {
+  const parsed = pagination.safeParse(query);
   if (!parsed.success) fail(422, "Check page and limit.");
   const { page, limit } = parsed.data;
   const [items, total] = await Promise.all([
@@ -64,7 +66,11 @@ router.post("/payments/simulate", validate(z.strictObject({
 });
 
 router.get("/payments/history", async (req, res) => {
-  const result = await list(Payment, { buyerId: req.user.id }, req);
+  const { orderId, ...query } = req.query;
+  if (orderId !== undefined && !id.safeParse(orderId).success) fail(422, "Invalid order ID.");
+  const filter = { buyerId: req.user.id };
+  if (orderId) filter.orderId = orderId;
+  const result = await list(Payment, filter, query);
   res.json({ ...result, items: result.items.map(payment => ({
     id: payment.id, orderId: payment.orderId, amount: payment.amount, currency: payment.currency,
     status: payment.status, simulated: payment.simulated === true, refundError: Boolean(payment.refundError), createdAt: payment.createdAt,
@@ -72,8 +78,14 @@ router.get("/payments/history", async (req, res) => {
 });
 
 router.get("/orders", async (req, res) => {
-  const result = await list(Order, orderFilter(req.user), req);
-  res.json({ ...result, items: result.items.map(order => present(order, req.user)) });
+  const { auctionId, ...query } = req.query;
+  if (auctionId !== undefined && !id.safeParse(auctionId).success) fail(422, "Invalid auction ID.");
+  const filter = orderFilter(req.user);
+  if (auctionId) filter.auctionId = auctionId;
+  const result = await list(Order, filter, query);
+  const auctions = await Auction.find({ _id: { $in: result.items.map(order => order.auctionId) } }).select("title").lean();
+  const titles = new Map(auctions.map(auction => [String(auction._id), auction.title]));
+  res.json({ ...result, items: result.items.map(order => present(order, req.user, titles.get(String(order.auctionId)))) });
 });
 
 async function findOrder(req) {
@@ -83,7 +95,11 @@ async function findOrder(req) {
 }
 
 router.get("/orders/:orderId", async (req, res) => {
-  res.json({ order: present(await findOrder(req), req.user) });
+  const order = await findOrder(req);
+  const auction = await Auction.findById(order.auctionId).select("title").lean();
+  const checkoutId = order.buyerId.equals(req.user.id) && order.status === "PAYMENT_PENDING" && !order.providerOrderId
+    ? order.checkoutId : undefined;
+  res.json({ order: present(order, req.user, auction?.title), checkoutId });
 });
 
 router.get("/orders/:orderId/invoice", async (req, res) => {

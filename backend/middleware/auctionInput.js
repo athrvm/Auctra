@@ -43,4 +43,9 @@ const pagination = z.strictObject({
     .refine((n) => n <= 50)
     .default(20),
 });
-module.exports = { create, edit, schedule, cancel, pagination };
+const discovery = pagination.extend({
+  q: z.string().trim().min(1).max(100).optional(),
+  category: id.optional(),
+  seller: id.optional(),
+});
+module.exports = { create, edit, schedule, cancel, pagination, discovery };

@@ -1,0 +1,4639 @@
+{
+  "Category": [
+    {
+      "_id": "a0c701000100000000000001",
+      "name": "Demo Photography",
+      "active": true
+    },
+    {
+      "_id": "a0c701000100000000000002",
+      "name": "Cameras",
+      "parent": "a0c701000100000000000001",
+      "active": true
+    },
+    {
+      "_id": "a0c701000100000000000003",
+      "name": "Lenses",
+      "parent": "a0c701000100000000000001",
+      "active": true
+    },
+    {
+      "_id": "a0c701000100000000000004",
+      "name": "Demo Homewares",
+      "active": true
+    },
+    {
+      "_id": "a0c701000100000000000005",
+      "name": "Pottery",
+      "parent": "a0c701000100000000000004",
+      "active": true
+    },
+    {
+      "_id": "a0c701000100000000000006",
+      "name": "Woodcraft",
+      "parent": "a0c701000100000000000004",
+      "active": true
+    },
+    {
+      "_id": "a0c701000100000000000007",
+      "name": "Glassware",
+      "parent": "a0c701000100000000000004",
+      "active": true
+    },
+    {
+      "_id": "a0c701000100000000000008",
+      "name": "Kitchenware",
+      "parent": "a0c701000100000000000004",
+      "active": true
+    },
+    {
+      "_id": "a0c701000100000000000009",
+      "name": "Demo Collectibles",
+      "active": true
+    },
+    {
+      "_id": "a0c70100010000000000000a",
+      "name": "Watches",
+      "parent": "a0c701000100000000000009",
+      "active": true
+    },
+    {
+      "_id": "a0c70100010000000000000b",
+      "name": "Books",
+      "parent": "a0c701000100000000000009",
+      "active": true
+    },
+    {
+      "_id": "a0c70100010000000000000c",
+      "name": "Prints",
+      "parent": "a0c701000100000000000009",
+      "active": true
+    },
+    {
+      "_id": "a0c70100010000000000000d",
+      "name": "Demo Electronics",
+      "active": true
+    },
+    {
+      "_id": "a0c70100010000000000000e",
+      "name": "Computer accessories",
+      "parent": "a0c70100010000000000000d",
+      "active": true
+    },
+    {
+      "_id": "a0c70100010000000000000f",
+      "name": "Audio equipment",
+      "parent": "a0c70100010000000000000d",
+      "active": true
+    },
+    {
+      "_id": "a0c701000100000000000010",
+      "name": "Demo Textiles",
+      "active": true
+    },
+    {
+      "_id": "a0c701000100000000000011",
+      "name": "Handloom",
+      "parent": "a0c701000100000000000010",
+      "active": true
+    },
+    {
+      "_id": "a0c701000100000000000012",
+      "name": "Embroidery",
+      "parent": "a0c701000100000000000010",
+      "active": true
+    },
+    {
+      "_id": "a0c701000100000000000013",
+      "name": "Demo Recreation",
+      "active": true
+    },
+    {
+      "_id": "a0c701000100000000000014",
+      "name": "Cycling",
+      "parent": "a0c701000100000000000013",
+      "active": true
+    },
+    {
+      "_id": "a0c701000100000000000015",
+      "name": "Musical instruments",
+      "parent": "a0c701000100000000000013",
+      "active": true
+    },
+    {
+      "_id": "a0c701000100000000000016",
+      "name": "Outdoor equipment",
+      "parent": "a0c701000100000000000013",
+      "active": true
+    },
+    {
+      "_id": "a0c701000100000000000017",
+      "name": "Tabletop games",
+      "parent": "a0c701000100000000000013",
+      "active": true
+    }
+  ],
+  "Product": [
+    {
+      "_id": "a0c701000200000000000001",
+      "seller": "a0c700000100000000000001",
+      "title": "Demo lot: Nikon D5600 DSLR body",
+      "description": "Nikon D5600 DSLR body from Deccan Camera Studio, Hyderabad.",
+      "condition": "good",
+      "shipping": "Tracked courier dispatch from Hyderabad within two business days.",
+      "category": "a0c701000100000000000001",
+      "subcategory": "a0c701000100000000000002",
+      "status": "sold",
+      "quantity": 1,
+      "sold": 1,
+      "createdAt": {
+        "$minutesFromImport": -2880
+      },
+      "reservations": []
+    },
+    {
+      "_id": "a0c701000200000000000002",
+      "seller": "a0c700000100000000000002",
+      "title": "Demo lot: Canon EOS 80D DSLR body",
+      "description": "Canon EOS 80D DSLR body from Fort Camera Exchange, Mumbai.",
+      "condition": "new",
+      "shipping": "Tracked courier dispatch from Mumbai within two business days.",
+      "category": "a0c701000100000000000001",
+      "subcategory": "a0c701000100000000000002",
+      "status": "sold",
+      "quantity": 1,
+      "sold": 1,
+      "createdAt": {
+        "$minutesFromImport": -2880
+      },
+      "reservations": []
+    },
+    {
+      "_id": "a0c701000200000000000003",
+      "seller": "a0c700000100000000000003",
+      "title": "Demo lot: Four blue stoneware cups",
+      "description": "Four blue stoneware cups from Mylapore Clay House, Chennai.",
+      "condition": "like-new",
+      "shipping": "Tracked courier dispatch from Chennai within two business days.",
+      "category": "a0c701000100000000000004",
+      "subcategory": "a0c701000100000000000005",
+      "status": "sold",
+      "quantity": 1,
+      "sold": 1,
+      "createdAt": {
+        "$minutesFromImport": -2880
+      },
+      "reservations": []
+    },
+    {
+      "_id": "a0c701000200000000000004",
+      "seller": "a0c700000100000000000004",
+      "title": "Demo lot: Seiko 5 automatic watch",
+      "description": "Seiko 5 automatic watch from Pink City Timepieces, Jaipur.",
+      "condition": "good",
+      "shipping": "Tracked courier dispatch from Jaipur within two business days.",
+      "category": "a0c701000100000000000009",
+      "subcategory": "a0c70100010000000000000a",
+      "status": "sold",
+      "quantity": 1,
+      "sold": 1,
+      "createdAt": {
+        "$minutesFromImport": -2880
+      },
+      "reservations": []
+    },
+    {
+      "_id": "a0c701000200000000000005",
+      "seller": "a0c700000100000000000005",
+      "title": "Demo lot: Bengali poetry paperback bundle",
+      "description": "Bengali poetry paperback bundle from College Street Book Room, Kolkata.",
+      "condition": "new",
+      "shipping": "Tracked courier dispatch from Kolkata within two business days.",
+      "category": "a0c701000100000000000009",
+      "subcategory": "a0c70100010000000000000b",
+      "status": "published",
+      "quantity": 1,
+      "sold": 0,
+      "createdAt": {
+        "$minutesFromImport": -2880
+      },
+      "reservations": []
+    },
+    {
+      "_id": "a0c701000200000000000006",
+      "seller": "a0c700000100000000000006",
+      "title": "Demo lot: Keychron mechanical keyboard",
+      "description": "Keychron mechanical keyboard from Pune Desk Works, Pune.",
+      "condition": "like-new",
+      "shipping": "Tracked courier dispatch from Pune within two business days.",
+      "category": "a0c70100010000000000000d",
+      "subcategory": "a0c70100010000000000000e",
+      "status": "published",
+      "quantity": 1,
+      "sold": 0,
+      "createdAt": {
+        "$minutesFromImport": -2880
+      },
+      "reservations": []
+    },
+    {
+      "_id": "a0c701000200000000000007",
+      "seller": "a0c700000100000000000007",
+      "title": "Demo lot: Kerala handloom cotton saree",
+      "description": "Kerala handloom cotton saree from Malabar Loom Room, Kozhikode.",
+      "condition": "good",
+      "shipping": "Tracked courier dispatch from Kozhikode within two business days.",
+      "category": "a0c701000100000000000010",
+      "subcategory": "a0c701000100000000000011",
+      "status": "sold",
+      "quantity": 1,
+      "sold": 1,
+      "createdAt": {
+        "$minutesFromImport": -2880
+      },
+      "reservations": []
+    },
+    {
+      "_id": "a0c701000200000000000008",
+      "seller": "a0c700000100000000000008",
+      "title": "Demo lot: Polk bookshelf speaker pair",
+      "description": "Polk bookshelf speaker pair from Cochin Audio Corner, Kochi.",
+      "condition": "new",
+      "shipping": "Tracked courier dispatch from Kochi within two business days.",
+      "category": "a0c70100010000000000000d",
+      "subcategory": "a0c70100010000000000000f",
+      "status": "sold",
+      "quantity": 1,
+      "sold": 1,
+      "createdAt": {
+        "$minutesFromImport": -2880
+      },
+      "reservations": []
+    },
+    {
+      "_id": "a0c701000200000000000009",
+      "seller": "a0c700000100000000000009",
+      "title": "Demo lot: Framed botanical block print",
+      "description": "Framed botanical block print from Sabarmati Print Shop, Ahmedabad.",
+      "condition": "like-new",
+      "shipping": "Tracked courier dispatch from Ahmedabad within two business days.",
+      "category": "a0c701000100000000000009",
+      "subcategory": "a0c70100010000000000000c",
+      "status": "sold",
+      "quantity": 1,
+      "sold": 1,
+      "createdAt": {
+        "$minutesFromImport": -2880
+      },
+      "reservations": []
+    },
+    {
+      "_id": "a0c70100020000000000000a",
+      "seller": "a0c70000010000000000000a",
+      "title": "Demo lot: Cateye rechargeable bike light",
+      "description": "Cateye rechargeable bike light from Dilli Cycling Depot, New Delhi.",
+      "condition": "good",
+      "shipping": "Tracked courier dispatch from New Delhi within two business days.",
+      "category": "a0c701000100000000000013",
+      "subcategory": "a0c701000100000000000014",
+      "status": "sold",
+      "quantity": 1,
+      "sold": 1,
+      "createdAt": {
+        "$minutesFromImport": -2880
+      },
+      "reservations": []
+    },
+    {
+      "_id": "a0c70100020000000000000b",
+      "seller": "a0c70000010000000000000b",
+      "title": "Demo lot: Round bamboo fruit basket",
+      "description": "Round bamboo fruit basket from Brahmaputra Bamboo Studio, Guwahati.",
+      "condition": "new",
+      "shipping": "Tracked courier dispatch from Guwahati within two business days.",
+      "category": "a0c701000100000000000004",
+      "subcategory": "a0c701000100000000000006",
+      "status": "sold",
+      "quantity": 1,
+      "sold": 1,
+      "createdAt": {
+        "$minutesFromImport": -2880
+      },
+      "reservations": []
+    },
+    {
+      "_id": "a0c70100020000000000000c",
+      "seller": "a0c70000010000000000000c",
+      "title": "Demo lot: Pentax 35 mm film camera",
+      "description": "Pentax 35 mm film camera from Panaji Thirty-Five, Panaji.",
+      "condition": "like-new",
+      "shipping": "Tracked courier dispatch from Panaji within two business days.",
+      "category": "a0c701000100000000000001",
+      "subcategory": "a0c701000100000000000002",
+      "status": "sold",
+      "quantity": 1,
+      "sold": 1,
+      "createdAt": {
+        "$minutesFromImport": -2880
+      },
+      "reservations": []
+    },
+    {
+      "_id": "a0c70100020000000000000d",
+      "seller": "a0c70000010000000000000d",
+      "title": "Demo lot: Pair of brass tea-light holders",
+      "description": "Pair of brass tea-light holders from Udaipur Brass Studio, Udaipur.",
+      "condition": "good",
+      "shipping": "Tracked courier dispatch from Udaipur within two business days.",
+      "category": "a0c701000100000000000004",
+      "subcategory": "a0c701000100000000000008",
+      "status": "in-auction",
+      "quantity": 1,
+      "sold": 0,
+      "createdAt": {
+        "$minutesFromImport": -2880
+      },
+      "reservations": [
+        {
+          "auctionId": "a0c70100030000000000000d",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "_id": "a0c70100020000000000000e",
+      "seller": "a0c70000010000000000000e",
+      "title": "Demo lot: Rosewood desk pen stand",
+      "description": "Rosewood desk pen stand from Mysuru Woodcraft House, Mysuru.",
+      "condition": "new",
+      "shipping": "Tracked courier dispatch from Mysuru within two business days.",
+      "category": "a0c701000100000000000004",
+      "subcategory": "a0c701000100000000000006",
+      "status": "in-auction",
+      "quantity": 1,
+      "sold": 0,
+      "createdAt": {
+        "$minutesFromImport": -2880
+      },
+      "reservations": [
+        {
+          "auctionId": "a0c70100030000000000000e",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "_id": "a0c70100020000000000000f",
+      "seller": "a0c70000010000000000000f",
+      "title": "Demo lot: Ivory embroidered cotton kurta",
+      "description": "Ivory embroidered cotton kurta from Lucknow Stitch House, Lucknow.",
+      "condition": "like-new",
+      "shipping": "Tracked courier dispatch from Lucknow within two business days.",
+      "category": "a0c701000100000000000010",
+      "subcategory": "a0c701000100000000000012",
+      "status": "in-auction",
+      "quantity": 1,
+      "sold": 0,
+      "createdAt": {
+        "$minutesFromImport": -2880
+      },
+      "reservations": [
+        {
+          "auctionId": "a0c70100030000000000000f",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "_id": "a0c701000200000000000010",
+      "seller": "a0c700000100000000000010",
+      "title": "Demo lot: Lodge cast-iron skillet",
+      "description": "Lodge cast-iron skillet from Amritsar Kitchen Finds, Amritsar.",
+      "condition": "good",
+      "shipping": "Tracked courier dispatch from Amritsar within two business days.",
+      "category": "a0c701000100000000000004",
+      "subcategory": "a0c701000100000000000008",
+      "status": "in-auction",
+      "quantity": 1,
+      "sold": 0,
+      "createdAt": {
+        "$minutesFromImport": -2880
+      },
+      "reservations": [
+        {
+          "auctionId": "a0c701000300000000000010",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "_id": "a0c701000200000000000011",
+      "seller": "a0c700000100000000000011",
+      "title": "Demo lot: Yamaha acoustic guitar",
+      "description": "Yamaha acoustic guitar from Charminar String Room, Hyderabad.",
+      "condition": "new",
+      "shipping": "Tracked courier dispatch from Hyderabad within two business days.",
+      "category": "a0c701000100000000000013",
+      "subcategory": "a0c701000100000000000015",
+      "status": "in-auction",
+      "quantity": 1,
+      "sold": 0,
+      "createdAt": {
+        "$minutesFromImport": -2880
+      },
+      "reservations": [
+        {
+          "auctionId": "a0c701000300000000000011",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "_id": "a0c701000200000000000012",
+      "seller": "a0c700000100000000000012",
+      "title": "Demo lot: Thirty-litre hiking backpack",
+      "description": "Thirty-litre hiking backpack from Nashik Trail Supply, Nashik.",
+      "condition": "like-new",
+      "shipping": "Tracked courier dispatch from Nashik within two business days.",
+      "category": "a0c701000100000000000013",
+      "subcategory": "a0c701000100000000000016",
+      "status": "in-auction",
+      "quantity": 1,
+      "sold": 0,
+      "createdAt": {
+        "$minutesFromImport": -2880
+      },
+      "reservations": [
+        {
+          "auctionId": "a0c701000300000000000012",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "_id": "a0c701000200000000000013",
+      "seller": "a0c700000100000000000013",
+      "title": "Demo lot: Folding wooden chess set",
+      "description": "Folding wooden chess set from Patna Playroom Finds, Patna.",
+      "condition": "good",
+      "shipping": "Tracked courier dispatch from Patna within two business days.",
+      "category": "a0c701000100000000000013",
+      "subcategory": "a0c701000100000000000017",
+      "status": "draft",
+      "quantity": 1,
+      "sold": 0,
+      "createdAt": {
+        "$minutesFromImport": -2880
+      },
+      "reservations": []
+    },
+    {
+      "_id": "a0c701000200000000000014",
+      "seller": "a0c700000100000000000014",
+      "title": "Demo lot: Two amber glass vases",
+      "description": "Two amber glass vases from Travancore Glass Studio, Thiruvananthapuram.",
+      "condition": "new",
+      "shipping": "Tracked courier dispatch from Thiruvananthapuram within two business days.",
+      "category": "a0c701000100000000000004",
+      "subcategory": "a0c701000100000000000007",
+      "status": "draft",
+      "quantity": 1,
+      "sold": 0,
+      "createdAt": {
+        "$minutesFromImport": -2880
+      },
+      "reservations": []
+    }
+  ],
+  "Auction": [
+    {
+      "_id": "a0c701000300000000000001",
+      "productId": "a0c701000200000000000001",
+      "sellerId": "a0c700000100000000000001",
+      "title": "Demo lot: Nikon D5600 DSLR body",
+      "description": "Nikon D5600 DSLR body from Deccan Camera Studio, Hyderabad.",
+      "quantity": 1,
+      "currency": "INR",
+      "startingPrice": 1800000,
+      "minimumIncrement": 90000,
+      "shippingCharges": 15000,
+      "durationSeconds": 2700,
+      "startTime": {
+        "$minutesFromImport": -290
+      },
+      "endTime": {
+        "$minutesFromImport": -245
+      },
+      "visibility": "public",
+      "status": "ENDED",
+      "history": [
+        {
+          "status": "DRAFT",
+          "at": {
+            "$minutesFromImport": -295
+          },
+          "actor": "a0c700000100000000000001"
+        },
+        {
+          "status": "LIVE",
+          "at": {
+            "$minutesFromImport": -290
+          },
+          "actor": "a0c700000100000000000001"
+        },
+        {
+          "status": "ENDED",
+          "at": {
+            "$minutesFromImport": -245
+          }
+        }
+      ],
+      "createdAt": {
+        "$minutesFromImport": -295
+      },
+      "updatedAt": {
+        "$minutesFromImport": -245
+      },
+      "peakViewers": 5,
+      "totalBids": 2,
+      "currentPrice": 1890000,
+      "highestBidderId": "a0c700000200000000000001",
+      "lastBidAt": {
+        "$minutesFromImport": -283
+      },
+      "__v": 2,
+      "winnerId": "a0c700000200000000000001",
+      "winningPrice": 1890000,
+      "outcome": "PAYMENT_PENDING",
+      "endedAt": {
+        "$minutesFromImport": -245
+      },
+      "resultPending": false
+    },
+    {
+      "_id": "a0c701000300000000000002",
+      "productId": "a0c701000200000000000002",
+      "sellerId": "a0c700000100000000000002",
+      "title": "Demo lot: Canon EOS 80D DSLR body",
+      "description": "Canon EOS 80D DSLR body from Fort Camera Exchange, Mumbai.",
+      "quantity": 1,
+      "currency": "INR",
+      "startingPrice": 1600000,
+      "minimumIncrement": 80000,
+      "shippingCharges": 15000,
+      "durationSeconds": 2700,
+      "startTime": {
+        "$minutesFromImport": -355
+      },
+      "endTime": {
+        "$minutesFromImport": -310
+      },
+      "visibility": "public",
+      "status": "ENDED",
+      "history": [
+        {
+          "status": "DRAFT",
+          "at": {
+            "$minutesFromImport": -360
+          },
+          "actor": "a0c700000100000000000002"
+        },
+        {
+          "status": "LIVE",
+          "at": {
+            "$minutesFromImport": -355
+          },
+          "actor": "a0c700000100000000000002"
+        },
+        {
+          "status": "ENDED",
+          "at": {
+            "$minutesFromImport": -310
+          }
+        }
+      ],
+      "createdAt": {
+        "$minutesFromImport": -360
+      },
+      "updatedAt": {
+        "$minutesFromImport": -310
+      },
+      "peakViewers": 6,
+      "totalBids": 2,
+      "currentPrice": 1680000,
+      "highestBidderId": "a0c700000200000000000002",
+      "lastBidAt": {
+        "$minutesFromImport": -348
+      },
+      "__v": 2,
+      "winnerId": "a0c700000200000000000002",
+      "winningPrice": 1680000,
+      "outcome": "PAYMENT_PENDING",
+      "endedAt": {
+        "$minutesFromImport": -310
+      },
+      "resultPending": false
+    },
+    {
+      "_id": "a0c701000300000000000003",
+      "productId": "a0c701000200000000000003",
+      "sellerId": "a0c700000100000000000003",
+      "title": "Demo lot: Four blue stoneware cups",
+      "description": "Four blue stoneware cups from Mylapore Clay House, Chennai.",
+      "quantity": 1,
+      "currency": "INR",
+      "startingPrice": 65000,
+      "minimumIncrement": 3250,
+      "shippingCharges": 15000,
+      "durationSeconds": 2700,
+      "startTime": {
+        "$minutesFromImport": -420
+      },
+      "endTime": {
+        "$minutesFromImport": -375
+      },
+      "visibility": "public",
+      "status": "ENDED",
+      "history": [
+        {
+          "status": "DRAFT",
+          "at": {
+            "$minutesFromImport": -425
+          },
+          "actor": "a0c700000100000000000003"
+        },
+        {
+          "status": "LIVE",
+          "at": {
+            "$minutesFromImport": -420
+          },
+          "actor": "a0c700000100000000000003"
+        },
+        {
+          "status": "ENDED",
+          "at": {
+            "$minutesFromImport": -375
+          }
+        }
+      ],
+      "createdAt": {
+        "$minutesFromImport": -425
+      },
+      "updatedAt": {
+        "$minutesFromImport": -375
+      },
+      "peakViewers": 7,
+      "totalBids": 2,
+      "currentPrice": 68250,
+      "highestBidderId": "a0c700000200000000000003",
+      "lastBidAt": {
+        "$minutesFromImport": -413
+      },
+      "__v": 2,
+      "winnerId": "a0c700000200000000000003",
+      "winningPrice": 68250,
+      "outcome": "PAYMENT_PENDING",
+      "endedAt": {
+        "$minutesFromImport": -375
+      },
+      "resultPending": false
+    },
+    {
+      "_id": "a0c701000300000000000004",
+      "productId": "a0c701000200000000000004",
+      "sellerId": "a0c700000100000000000004",
+      "title": "Demo lot: Seiko 5 automatic watch",
+      "description": "Seiko 5 automatic watch from Pink City Timepieces, Jaipur.",
+      "quantity": 1,
+      "currency": "INR",
+      "startingPrice": 240000,
+      "minimumIncrement": 12000,
+      "shippingCharges": 15000,
+      "durationSeconds": 2700,
+      "startTime": {
+        "$minutesFromImport": -485
+      },
+      "endTime": {
+        "$minutesFromImport": -440
+      },
+      "visibility": "public",
+      "status": "ENDED",
+      "history": [
+        {
+          "status": "DRAFT",
+          "at": {
+            "$minutesFromImport": -490
+          },
+          "actor": "a0c700000100000000000004"
+        },
+        {
+          "status": "LIVE",
+          "at": {
+            "$minutesFromImport": -485
+          },
+          "actor": "a0c700000100000000000004"
+        },
+        {
+          "status": "ENDED",
+          "at": {
+            "$minutesFromImport": -440
+          }
+        }
+      ],
+      "createdAt": {
+        "$minutesFromImport": -490
+      },
+      "updatedAt": {
+        "$minutesFromImport": -440
+      },
+      "peakViewers": 8,
+      "totalBids": 2,
+      "currentPrice": 252000,
+      "highestBidderId": "a0c700000200000000000004",
+      "lastBidAt": {
+        "$minutesFromImport": -478
+      },
+      "__v": 2,
+      "winnerId": "a0c700000200000000000004",
+      "winningPrice": 252000,
+      "outcome": "PAYMENT_PENDING",
+      "endedAt": {
+        "$minutesFromImport": -440
+      },
+      "resultPending": false
+    },
+    {
+      "_id": "a0c701000300000000000005",
+      "productId": "a0c701000200000000000005",
+      "sellerId": "a0c700000100000000000005",
+      "title": "Demo lot: Bengali poetry paperback bundle",
+      "description": "Bengali poetry paperback bundle from College Street Book Room, Kolkata.",
+      "quantity": 1,
+      "currency": "INR",
+      "startingPrice": 45000,
+      "minimumIncrement": 2250,
+      "shippingCharges": 15000,
+      "durationSeconds": 2700,
+      "startTime": {
+        "$minutesFromImport": -550
+      },
+      "endTime": {
+        "$minutesFromImport": -505
+      },
+      "visibility": "public",
+      "status": "ENDED",
+      "history": [
+        {
+          "status": "DRAFT",
+          "at": {
+            "$minutesFromImport": -555
+          },
+          "actor": "a0c700000100000000000005"
+        },
+        {
+          "status": "LIVE",
+          "at": {
+            "$minutesFromImport": -550
+          },
+          "actor": "a0c700000100000000000005"
+        },
+        {
+          "status": "ENDED",
+          "at": {
+            "$minutesFromImport": -505
+          }
+        }
+      ],
+      "createdAt": {
+        "$minutesFromImport": -555
+      },
+      "updatedAt": {
+        "$minutesFromImport": -505
+      },
+      "peakViewers": 9,
+      "totalBids": 2,
+      "currentPrice": 47250,
+      "highestBidderId": "a0c700000200000000000005",
+      "lastBidAt": {
+        "$minutesFromImport": -543
+      },
+      "__v": 2,
+      "winnerId": "a0c700000200000000000005",
+      "winningPrice": 47250,
+      "outcome": "PAYMENT_PENDING",
+      "endedAt": {
+        "$minutesFromImport": -505
+      },
+      "resultPending": false
+    },
+    {
+      "_id": "a0c701000300000000000006",
+      "productId": "a0c701000200000000000006",
+      "sellerId": "a0c700000100000000000006",
+      "title": "Demo lot: Keychron mechanical keyboard",
+      "description": "Keychron mechanical keyboard from Pune Desk Works, Pune.",
+      "quantity": 1,
+      "currency": "INR",
+      "startingPrice": 350000,
+      "minimumIncrement": 17500,
+      "shippingCharges": 15000,
+      "durationSeconds": 2700,
+      "startTime": {
+        "$minutesFromImport": -615
+      },
+      "endTime": {
+        "$minutesFromImport": -570
+      },
+      "visibility": "public",
+      "status": "ENDED",
+      "history": [
+        {
+          "status": "DRAFT",
+          "at": {
+            "$minutesFromImport": -620
+          },
+          "actor": "a0c700000100000000000006"
+        },
+        {
+          "status": "LIVE",
+          "at": {
+            "$minutesFromImport": -615
+          },
+          "actor": "a0c700000100000000000006"
+        },
+        {
+          "status": "ENDED",
+          "at": {
+            "$minutesFromImport": -570
+          }
+        }
+      ],
+      "createdAt": {
+        "$minutesFromImport": -620
+      },
+      "updatedAt": {
+        "$minutesFromImport": -570
+      },
+      "peakViewers": 4,
+      "totalBids": 2,
+      "currentPrice": 367500,
+      "highestBidderId": "a0c700000200000000000006",
+      "lastBidAt": {
+        "$minutesFromImport": -608
+      },
+      "__v": 2,
+      "winnerId": "a0c700000200000000000006",
+      "winningPrice": 367500,
+      "outcome": "PAYMENT_PENDING",
+      "endedAt": {
+        "$minutesFromImport": -570
+      },
+      "resultPending": false
+    },
+    {
+      "_id": "a0c701000300000000000007",
+      "productId": "a0c701000200000000000007",
+      "sellerId": "a0c700000100000000000007",
+      "title": "Demo lot: Kerala handloom cotton saree",
+      "description": "Kerala handloom cotton saree from Malabar Loom Room, Kozhikode.",
+      "quantity": 1,
+      "currency": "INR",
+      "startingPrice": 115000,
+      "minimumIncrement": 5750,
+      "shippingCharges": 15000,
+      "durationSeconds": 2700,
+      "startTime": {
+        "$minutesFromImport": -680
+      },
+      "endTime": {
+        "$minutesFromImport": -635
+      },
+      "visibility": "public",
+      "status": "ENDED",
+      "history": [
+        {
+          "status": "DRAFT",
+          "at": {
+            "$minutesFromImport": -685
+          },
+          "actor": "a0c700000100000000000007"
+        },
+        {
+          "status": "LIVE",
+          "at": {
+            "$minutesFromImport": -680
+          },
+          "actor": "a0c700000100000000000007"
+        },
+        {
+          "status": "ENDED",
+          "at": {
+            "$minutesFromImport": -635
+          }
+        }
+      ],
+      "createdAt": {
+        "$minutesFromImport": -685
+      },
+      "updatedAt": {
+        "$minutesFromImport": -635
+      },
+      "peakViewers": 5,
+      "totalBids": 2,
+      "currentPrice": 120750,
+      "highestBidderId": "a0c700000200000000000007",
+      "lastBidAt": {
+        "$minutesFromImport": -673
+      },
+      "__v": 2,
+      "winnerId": "a0c700000200000000000007",
+      "winningPrice": 120750,
+      "outcome": "PAYMENT_PENDING",
+      "endedAt": {
+        "$minutesFromImport": -635
+      },
+      "resultPending": false
+    },
+    {
+      "_id": "a0c701000300000000000008",
+      "productId": "a0c701000200000000000008",
+      "sellerId": "a0c700000100000000000008",
+      "title": "Demo lot: Polk bookshelf speaker pair",
+      "description": "Polk bookshelf speaker pair from Cochin Audio Corner, Kochi.",
+      "quantity": 1,
+      "currency": "INR",
+      "startingPrice": 480000,
+      "minimumIncrement": 24000,
+      "shippingCharges": 15000,
+      "durationSeconds": 2700,
+      "startTime": {
+        "$minutesFromImport": -745
+      },
+      "endTime": {
+        "$minutesFromImport": -700
+      },
+      "visibility": "public",
+      "status": "ENDED",
+      "history": [
+        {
+          "status": "DRAFT",
+          "at": {
+            "$minutesFromImport": -750
+          },
+          "actor": "a0c700000100000000000008"
+        },
+        {
+          "status": "LIVE",
+          "at": {
+            "$minutesFromImport": -745
+          },
+          "actor": "a0c700000100000000000008"
+        },
+        {
+          "status": "ENDED",
+          "at": {
+            "$minutesFromImport": -700
+          }
+        }
+      ],
+      "createdAt": {
+        "$minutesFromImport": -750
+      },
+      "updatedAt": {
+        "$minutesFromImport": -700
+      },
+      "peakViewers": 6,
+      "totalBids": 2,
+      "currentPrice": 504000,
+      "highestBidderId": "a0c700000200000000000008",
+      "lastBidAt": {
+        "$minutesFromImport": -738
+      },
+      "__v": 2,
+      "winnerId": "a0c700000200000000000008",
+      "winningPrice": 504000,
+      "outcome": "PAYMENT_PENDING",
+      "endedAt": {
+        "$minutesFromImport": -700
+      },
+      "resultPending": false
+    },
+    {
+      "_id": "a0c701000300000000000009",
+      "productId": "a0c701000200000000000009",
+      "sellerId": "a0c700000100000000000009",
+      "title": "Demo lot: Framed botanical block print",
+      "description": "Framed botanical block print from Sabarmati Print Shop, Ahmedabad.",
+      "quantity": 1,
+      "currency": "INR",
+      "startingPrice": 85000,
+      "minimumIncrement": 4250,
+      "shippingCharges": 15000,
+      "durationSeconds": 2700,
+      "startTime": {
+        "$minutesFromImport": -810
+      },
+      "endTime": {
+        "$minutesFromImport": -765
+      },
+      "visibility": "public",
+      "status": "ENDED",
+      "history": [
+        {
+          "status": "DRAFT",
+          "at": {
+            "$minutesFromImport": -815
+          },
+          "actor": "a0c700000100000000000009"
+        },
+        {
+          "status": "LIVE",
+          "at": {
+            "$minutesFromImport": -810
+          },
+          "actor": "a0c700000100000000000009"
+        },
+        {
+          "status": "ENDED",
+          "at": {
+            "$minutesFromImport": -765
+          }
+        }
+      ],
+      "createdAt": {
+        "$minutesFromImport": -815
+      },
+      "updatedAt": {
+        "$minutesFromImport": -765
+      },
+      "peakViewers": 7,
+      "totalBids": 2,
+      "currentPrice": 89250,
+      "highestBidderId": "a0c700000200000000000009",
+      "lastBidAt": {
+        "$minutesFromImport": -803
+      },
+      "__v": 2,
+      "winnerId": "a0c700000200000000000009",
+      "winningPrice": 89250,
+      "outcome": "PAYMENT_PENDING",
+      "endedAt": {
+        "$minutesFromImport": -765
+      },
+      "resultPending": false
+    },
+    {
+      "_id": "a0c70100030000000000000a",
+      "productId": "a0c70100020000000000000a",
+      "sellerId": "a0c70000010000000000000a",
+      "title": "Demo lot: Cateye rechargeable bike light",
+      "description": "Cateye rechargeable bike light from Dilli Cycling Depot, New Delhi.",
+      "quantity": 1,
+      "currency": "INR",
+      "startingPrice": 60000,
+      "minimumIncrement": 3000,
+      "shippingCharges": 15000,
+      "durationSeconds": 2700,
+      "startTime": {
+        "$minutesFromImport": -875
+      },
+      "endTime": {
+        "$minutesFromImport": -830
+      },
+      "visibility": "public",
+      "status": "ENDED",
+      "history": [
+        {
+          "status": "DRAFT",
+          "at": {
+            "$minutesFromImport": -880
+          },
+          "actor": "a0c70000010000000000000a"
+        },
+        {
+          "status": "LIVE",
+          "at": {
+            "$minutesFromImport": -875
+          },
+          "actor": "a0c70000010000000000000a"
+        },
+        {
+          "status": "ENDED",
+          "at": {
+            "$minutesFromImport": -830
+          }
+        }
+      ],
+      "createdAt": {
+        "$minutesFromImport": -880
+      },
+      "updatedAt": {
+        "$minutesFromImport": -830
+      },
+      "peakViewers": 8,
+      "totalBids": 2,
+      "currentPrice": 63000,
+      "highestBidderId": "a0c70000020000000000000a",
+      "lastBidAt": {
+        "$minutesFromImport": -868
+      },
+      "__v": 2,
+      "winnerId": "a0c70000020000000000000a",
+      "winningPrice": 63000,
+      "outcome": "PAYMENT_PENDING",
+      "endedAt": {
+        "$minutesFromImport": -830
+      },
+      "resultPending": false
+    },
+    {
+      "_id": "a0c70100030000000000000b",
+      "productId": "a0c70100020000000000000b",
+      "sellerId": "a0c70000010000000000000b",
+      "title": "Demo lot: Round bamboo fruit basket",
+      "description": "Round bamboo fruit basket from Brahmaputra Bamboo Studio, Guwahati.",
+      "quantity": 1,
+      "currency": "INR",
+      "startingPrice": 35000,
+      "minimumIncrement": 1750,
+      "shippingCharges": 15000,
+      "durationSeconds": 2700,
+      "startTime": {
+        "$minutesFromImport": -940
+      },
+      "endTime": {
+        "$minutesFromImport": -895
+      },
+      "visibility": "public",
+      "status": "ENDED",
+      "history": [
+        {
+          "status": "DRAFT",
+          "at": {
+            "$minutesFromImport": -945
+          },
+          "actor": "a0c70000010000000000000b"
+        },
+        {
+          "status": "LIVE",
+          "at": {
+            "$minutesFromImport": -940
+          },
+          "actor": "a0c70000010000000000000b"
+        },
+        {
+          "status": "ENDED",
+          "at": {
+            "$minutesFromImport": -895
+          }
+        }
+      ],
+      "createdAt": {
+        "$minutesFromImport": -945
+      },
+      "updatedAt": {
+        "$minutesFromImport": -895
+      },
+      "peakViewers": 9,
+      "totalBids": 2,
+      "currentPrice": 36750,
+      "highestBidderId": "a0c70000020000000000000b",
+      "lastBidAt": {
+        "$minutesFromImport": -933
+      },
+      "__v": 2,
+      "winnerId": "a0c70000020000000000000b",
+      "winningPrice": 36750,
+      "outcome": "PAYMENT_PENDING",
+      "endedAt": {
+        "$minutesFromImport": -895
+      },
+      "resultPending": false
+    },
+    {
+      "_id": "a0c70100030000000000000c",
+      "productId": "a0c70100020000000000000c",
+      "sellerId": "a0c70000010000000000000c",
+      "title": "Demo lot: Pentax 35 mm film camera",
+      "description": "Pentax 35 mm film camera from Panaji Thirty-Five, Panaji.",
+      "quantity": 1,
+      "currency": "INR",
+      "startingPrice": 1100000,
+      "minimumIncrement": 55000,
+      "shippingCharges": 15000,
+      "durationSeconds": 2700,
+      "startTime": {
+        "$minutesFromImport": -1005
+      },
+      "endTime": {
+        "$minutesFromImport": -960
+      },
+      "visibility": "public",
+      "status": "ENDED",
+      "history": [
+        {
+          "status": "DRAFT",
+          "at": {
+            "$minutesFromImport": -1010
+          },
+          "actor": "a0c70000010000000000000c"
+        },
+        {
+          "status": "LIVE",
+          "at": {
+            "$minutesFromImport": -1005
+          },
+          "actor": "a0c70000010000000000000c"
+        },
+        {
+          "status": "ENDED",
+          "at": {
+            "$minutesFromImport": -960
+          }
+        }
+      ],
+      "createdAt": {
+        "$minutesFromImport": -1010
+      },
+      "updatedAt": {
+        "$minutesFromImport": -960
+      },
+      "peakViewers": 4,
+      "totalBids": 2,
+      "currentPrice": 1155000,
+      "highestBidderId": "a0c70000020000000000000c",
+      "lastBidAt": {
+        "$minutesFromImport": -998
+      },
+      "__v": 2,
+      "winnerId": "a0c70000020000000000000c",
+      "winningPrice": 1155000,
+      "outcome": "PAYMENT_PENDING",
+      "endedAt": {
+        "$minutesFromImport": -960
+      },
+      "resultPending": false
+    },
+    {
+      "_id": "a0c70100030000000000000d",
+      "productId": "a0c70100020000000000000d",
+      "sellerId": "a0c70000010000000000000d",
+      "title": "Demo lot: Pair of brass tea-light holders",
+      "description": "Pair of brass tea-light holders from Udaipur Brass Studio, Udaipur.",
+      "quantity": 1,
+      "currency": "INR",
+      "startingPrice": 75000,
+      "minimumIncrement": 3750,
+      "shippingCharges": 15000,
+      "durationSeconds": 3600,
+      "startTime": {
+        "$minutesFromImport": 60
+      },
+      "endTime": {
+        "$minutesFromImport": 120
+      },
+      "visibility": "public",
+      "status": "SCHEDULED",
+      "history": [
+        {
+          "status": "DRAFT",
+          "at": {
+            "$minutesFromImport": -20
+          },
+          "actor": "a0c70000010000000000000d"
+        },
+        {
+          "status": "SCHEDULED",
+          "at": {
+            "$minutesFromImport": -5
+          },
+          "actor": "a0c70000010000000000000d"
+        }
+      ],
+      "createdAt": {
+        "$minutesFromImport": -20
+      },
+      "updatedAt": {
+        "$minutesFromImport": -5
+      },
+      "peakViewers": 0,
+      "totalBids": 0
+    },
+    {
+      "_id": "a0c70100030000000000000e",
+      "productId": "a0c70100020000000000000e",
+      "sellerId": "a0c70000010000000000000e",
+      "title": "Demo lot: Rosewood desk pen stand",
+      "description": "Rosewood desk pen stand from Mysuru Woodcraft House, Mysuru.",
+      "quantity": 1,
+      "currency": "INR",
+      "startingPrice": 50000,
+      "minimumIncrement": 2500,
+      "shippingCharges": 15000,
+      "durationSeconds": 3600,
+      "startTime": {
+        "$minutesFromImport": 140
+      },
+      "endTime": {
+        "$minutesFromImport": 200
+      },
+      "visibility": "public",
+      "status": "SCHEDULED",
+      "history": [
+        {
+          "status": "DRAFT",
+          "at": {
+            "$minutesFromImport": -20
+          },
+          "actor": "a0c70000010000000000000e"
+        },
+        {
+          "status": "SCHEDULED",
+          "at": {
+            "$minutesFromImport": -5
+          },
+          "actor": "a0c70000010000000000000e"
+        }
+      ],
+      "createdAt": {
+        "$minutesFromImport": -20
+      },
+      "updatedAt": {
+        "$minutesFromImport": -5
+      },
+      "peakViewers": 0,
+      "totalBids": 0
+    },
+    {
+      "_id": "a0c70100030000000000000f",
+      "productId": "a0c70100020000000000000f",
+      "sellerId": "a0c70000010000000000000f",
+      "title": "Demo lot: Ivory embroidered cotton kurta",
+      "description": "Ivory embroidered cotton kurta from Lucknow Stitch House, Lucknow.",
+      "quantity": 1,
+      "currency": "INR",
+      "startingPrice": 95000,
+      "minimumIncrement": 4750,
+      "shippingCharges": 15000,
+      "durationSeconds": 3600,
+      "startTime": {
+        "$minutesFromImport": 220
+      },
+      "endTime": {
+        "$minutesFromImport": 280
+      },
+      "visibility": "public",
+      "status": "SCHEDULED",
+      "history": [
+        {
+          "status": "DRAFT",
+          "at": {
+            "$minutesFromImport": -20
+          },
+          "actor": "a0c70000010000000000000f"
+        },
+        {
+          "status": "SCHEDULED",
+          "at": {
+            "$minutesFromImport": -5
+          },
+          "actor": "a0c70000010000000000000f"
+        }
+      ],
+      "createdAt": {
+        "$minutesFromImport": -20
+      },
+      "updatedAt": {
+        "$minutesFromImport": -5
+      },
+      "peakViewers": 0,
+      "totalBids": 0
+    },
+    {
+      "_id": "a0c701000300000000000010",
+      "productId": "a0c701000200000000000010",
+      "sellerId": "a0c700000100000000000010",
+      "title": "Demo lot: Lodge cast-iron skillet",
+      "description": "Lodge cast-iron skillet from Amritsar Kitchen Finds, Amritsar.",
+      "quantity": 1,
+      "currency": "INR",
+      "startingPrice": 110000,
+      "minimumIncrement": 5500,
+      "shippingCharges": 15000,
+      "durationSeconds": 3600,
+      "startTime": {
+        "$minutesFromImport": 300
+      },
+      "endTime": {
+        "$minutesFromImport": 360
+      },
+      "visibility": "public",
+      "status": "SCHEDULED",
+      "history": [
+        {
+          "status": "DRAFT",
+          "at": {
+            "$minutesFromImport": -20
+          },
+          "actor": "a0c700000100000000000010"
+        },
+        {
+          "status": "SCHEDULED",
+          "at": {
+            "$minutesFromImport": -5
+          },
+          "actor": "a0c700000100000000000010"
+        }
+      ],
+      "createdAt": {
+        "$minutesFromImport": -20
+      },
+      "updatedAt": {
+        "$minutesFromImport": -5
+      },
+      "peakViewers": 0,
+      "totalBids": 0
+    },
+    {
+      "_id": "a0c701000300000000000011",
+      "productId": "a0c701000200000000000011",
+      "sellerId": "a0c700000100000000000011",
+      "title": "Demo lot: Yamaha acoustic guitar",
+      "description": "Yamaha acoustic guitar from Charminar String Room, Hyderabad.",
+      "quantity": 1,
+      "currency": "INR",
+      "startingPrice": 490000,
+      "minimumIncrement": 24500,
+      "shippingCharges": 15000,
+      "durationSeconds": 7200,
+      "startTime": {
+        "$minutesFromImport": -10
+      },
+      "endTime": {
+        "$minutesFromImport": 110
+      },
+      "visibility": "public",
+      "status": "LIVE",
+      "history": [
+        {
+          "status": "DRAFT",
+          "at": {
+            "$minutesFromImport": -20
+          },
+          "actor": "a0c700000100000000000011"
+        },
+        {
+          "status": "LIVE",
+          "at": {
+            "$minutesFromImport": -10
+          },
+          "actor": "a0c700000100000000000011"
+        }
+      ],
+      "createdAt": {
+        "$minutesFromImport": -20
+      },
+      "updatedAt": {
+        "$minutesFromImport": -10
+      },
+      "peakViewers": 9,
+      "totalBids": 2,
+      "currentPrice": 514500,
+      "highestBidderId": "a0c700000200000000000011",
+      "lastBidAt": {
+        "$minutesFromImport": -3
+      },
+      "__v": 2
+    },
+    {
+      "_id": "a0c701000300000000000012",
+      "productId": "a0c701000200000000000012",
+      "sellerId": "a0c700000100000000000012",
+      "title": "Demo lot: Thirty-litre hiking backpack",
+      "description": "Thirty-litre hiking backpack from Nashik Trail Supply, Nashik.",
+      "quantity": 1,
+      "currency": "INR",
+      "startingPrice": 135000,
+      "minimumIncrement": 6750,
+      "shippingCharges": 15000,
+      "durationSeconds": 7200,
+      "startTime": {
+        "$minutesFromImport": -10
+      },
+      "endTime": {
+        "$minutesFromImport": 110
+      },
+      "visibility": "public",
+      "status": "LIVE",
+      "history": [
+        {
+          "status": "DRAFT",
+          "at": {
+            "$minutesFromImport": -20
+          },
+          "actor": "a0c700000100000000000012"
+        },
+        {
+          "status": "LIVE",
+          "at": {
+            "$minutesFromImport": -10
+          },
+          "actor": "a0c700000100000000000012"
+        }
+      ],
+      "createdAt": {
+        "$minutesFromImport": -20
+      },
+      "updatedAt": {
+        "$minutesFromImport": -10
+      },
+      "peakViewers": 4,
+      "totalBids": 0,
+      "buyNowPrice": 162000
+    }
+  ],
+  "Bid": [
+    {
+      "_id": "a0c701000400000000000001",
+      "auctionId": "a0c701000300000000000001",
+      "bidderId": "a0c700000200000000000015",
+      "amount": 1800000,
+      "submitted": 1800000,
+      "clientRequestId": "09775643-7490-52ef-a168-008befeefb91",
+      "sequenceNumber": 1,
+      "version": 1,
+      "endTime": {
+        "$minutesFromImport": -245
+      },
+      "createdAt": {
+        "$minutesFromImport": -287
+      },
+      "leaderId": "a0c700000200000000000015",
+      "pending": false
+    },
+    {
+      "_id": "a0c701000400000000000002",
+      "auctionId": "a0c701000300000000000001",
+      "bidderId": "a0c700000200000000000001",
+      "amount": 1890000,
+      "submitted": 1890000,
+      "clientRequestId": "2e0fc3ea-8cf1-5dbe-87f8-27a432b3526c",
+      "sequenceNumber": 2,
+      "version": 2,
+      "endTime": {
+        "$minutesFromImport": -245
+      },
+      "createdAt": {
+        "$minutesFromImport": -283
+      },
+      "leaderId": "a0c700000200000000000001",
+      "pending": false,
+      "previousLeader": "a0c700000200000000000015"
+    },
+    {
+      "_id": "a0c701000400000000000003",
+      "auctionId": "a0c701000300000000000002",
+      "bidderId": "a0c700000200000000000016",
+      "amount": 1600000,
+      "submitted": 1600000,
+      "clientRequestId": "20b662f9-de3f-5ced-9eeb-2c1d71bb3bc9",
+      "sequenceNumber": 1,
+      "version": 1,
+      "endTime": {
+        "$minutesFromImport": -310
+      },
+      "createdAt": {
+        "$minutesFromImport": -352
+      },
+      "leaderId": "a0c700000200000000000016",
+      "pending": false
+    },
+    {
+      "_id": "a0c701000400000000000004",
+      "auctionId": "a0c701000300000000000002",
+      "bidderId": "a0c700000200000000000002",
+      "amount": 1680000,
+      "submitted": 1680000,
+      "clientRequestId": "84212399-69d0-5f11-b9d2-3d4bc9d12cb6",
+      "sequenceNumber": 2,
+      "version": 2,
+      "endTime": {
+        "$minutesFromImport": -310
+      },
+      "createdAt": {
+        "$minutesFromImport": -348
+      },
+      "leaderId": "a0c700000200000000000002",
+      "pending": false,
+      "previousLeader": "a0c700000200000000000016"
+    },
+    {
+      "_id": "a0c701000400000000000005",
+      "auctionId": "a0c701000300000000000003",
+      "bidderId": "a0c700000200000000000017",
+      "amount": 65000,
+      "submitted": 65000,
+      "clientRequestId": "9ab42c7e-03a9-53da-b350-2482af8557ee",
+      "sequenceNumber": 1,
+      "version": 1,
+      "endTime": {
+        "$minutesFromImport": -375
+      },
+      "createdAt": {
+        "$minutesFromImport": -417
+      },
+      "leaderId": "a0c700000200000000000017",
+      "pending": false
+    },
+    {
+      "_id": "a0c701000400000000000006",
+      "auctionId": "a0c701000300000000000003",
+      "bidderId": "a0c700000200000000000003",
+      "amount": 68250,
+      "submitted": 68250,
+      "clientRequestId": "c574da02-837e-5287-83c0-ac36db822be4",
+      "sequenceNumber": 2,
+      "version": 2,
+      "endTime": {
+        "$minutesFromImport": -375
+      },
+      "createdAt": {
+        "$minutesFromImport": -413
+      },
+      "leaderId": "a0c700000200000000000003",
+      "pending": false,
+      "previousLeader": "a0c700000200000000000017"
+    },
+    {
+      "_id": "a0c701000400000000000007",
+      "auctionId": "a0c701000300000000000004",
+      "bidderId": "a0c700000200000000000018",
+      "amount": 240000,
+      "submitted": 240000,
+      "clientRequestId": "2ee94ef3-0a35-5314-b135-909b4d42d7f8",
+      "sequenceNumber": 1,
+      "version": 1,
+      "endTime": {
+        "$minutesFromImport": -440
+      },
+      "createdAt": {
+        "$minutesFromImport": -482
+      },
+      "leaderId": "a0c700000200000000000018",
+      "pending": false
+    },
+    {
+      "_id": "a0c701000400000000000008",
+      "auctionId": "a0c701000300000000000004",
+      "bidderId": "a0c700000200000000000004",
+      "amount": 252000,
+      "submitted": 252000,
+      "clientRequestId": "1c635199-7797-5e26-8feb-41545f0e1589",
+      "sequenceNumber": 2,
+      "version": 2,
+      "endTime": {
+        "$minutesFromImport": -440
+      },
+      "createdAt": {
+        "$minutesFromImport": -478
+      },
+      "leaderId": "a0c700000200000000000004",
+      "pending": false,
+      "previousLeader": "a0c700000200000000000018"
+    },
+    {
+      "_id": "a0c701000400000000000009",
+      "auctionId": "a0c701000300000000000005",
+      "bidderId": "a0c700000200000000000019",
+      "amount": 45000,
+      "submitted": 45000,
+      "clientRequestId": "f2578bc7-e18c-5da8-beda-3521e6e141a9",
+      "sequenceNumber": 1,
+      "version": 1,
+      "endTime": {
+        "$minutesFromImport": -505
+      },
+      "createdAt": {
+        "$minutesFromImport": -547
+      },
+      "leaderId": "a0c700000200000000000019",
+      "pending": false
+    },
+    {
+      "_id": "a0c70100040000000000000a",
+      "auctionId": "a0c701000300000000000005",
+      "bidderId": "a0c700000200000000000005",
+      "amount": 47250,
+      "submitted": 47250,
+      "clientRequestId": "9b44d245-5aa6-5578-8845-d41b8051693d",
+      "sequenceNumber": 2,
+      "version": 2,
+      "endTime": {
+        "$minutesFromImport": -505
+      },
+      "createdAt": {
+        "$minutesFromImport": -543
+      },
+      "leaderId": "a0c700000200000000000005",
+      "pending": false,
+      "previousLeader": "a0c700000200000000000019"
+    },
+    {
+      "_id": "a0c70100040000000000000b",
+      "auctionId": "a0c701000300000000000006",
+      "bidderId": "a0c70000020000000000001a",
+      "amount": 350000,
+      "submitted": 350000,
+      "clientRequestId": "a097d4f1-3d81-5f21-8b73-70d7b76417be",
+      "sequenceNumber": 1,
+      "version": 1,
+      "endTime": {
+        "$minutesFromImport": -570
+      },
+      "createdAt": {
+        "$minutesFromImport": -612
+      },
+      "leaderId": "a0c70000020000000000001a",
+      "pending": false
+    },
+    {
+      "_id": "a0c70100040000000000000c",
+      "auctionId": "a0c701000300000000000006",
+      "bidderId": "a0c700000200000000000006",
+      "amount": 367500,
+      "submitted": 367500,
+      "clientRequestId": "0a614606-93f6-599b-b714-75a0e6a53b76",
+      "sequenceNumber": 2,
+      "version": 2,
+      "endTime": {
+        "$minutesFromImport": -570
+      },
+      "createdAt": {
+        "$minutesFromImport": -608
+      },
+      "leaderId": "a0c700000200000000000006",
+      "pending": false,
+      "previousLeader": "a0c70000020000000000001a"
+    },
+    {
+      "_id": "a0c70100040000000000000d",
+      "auctionId": "a0c701000300000000000007",
+      "bidderId": "a0c70000020000000000001b",
+      "amount": 115000,
+      "submitted": 115000,
+      "clientRequestId": "5448dceb-aa59-5809-bc9c-2d06f4fd9906",
+      "sequenceNumber": 1,
+      "version": 1,
+      "endTime": {
+        "$minutesFromImport": -635
+      },
+      "createdAt": {
+        "$minutesFromImport": -677
+      },
+      "leaderId": "a0c70000020000000000001b",
+      "pending": false
+    },
+    {
+      "_id": "a0c70100040000000000000e",
+      "auctionId": "a0c701000300000000000007",
+      "bidderId": "a0c700000200000000000007",
+      "amount": 120750,
+      "submitted": 120750,
+      "clientRequestId": "3ed6323d-b2a9-596b-9f26-d85c877acaf2",
+      "sequenceNumber": 2,
+      "version": 2,
+      "endTime": {
+        "$minutesFromImport": -635
+      },
+      "createdAt": {
+        "$minutesFromImport": -673
+      },
+      "leaderId": "a0c700000200000000000007",
+      "pending": false,
+      "previousLeader": "a0c70000020000000000001b"
+    },
+    {
+      "_id": "a0c70100040000000000000f",
+      "auctionId": "a0c701000300000000000008",
+      "bidderId": "a0c70000020000000000001c",
+      "amount": 480000,
+      "submitted": 480000,
+      "clientRequestId": "95f51464-993b-5813-9934-96a8beb062e5",
+      "sequenceNumber": 1,
+      "version": 1,
+      "endTime": {
+        "$minutesFromImport": -700
+      },
+      "createdAt": {
+        "$minutesFromImport": -742
+      },
+      "leaderId": "a0c70000020000000000001c",
+      "pending": false
+    },
+    {
+      "_id": "a0c701000400000000000010",
+      "auctionId": "a0c701000300000000000008",
+      "bidderId": "a0c700000200000000000008",
+      "amount": 504000,
+      "submitted": 504000,
+      "clientRequestId": "d96b02ce-20e8-5c80-a6f6-88dc9b659aee",
+      "sequenceNumber": 2,
+      "version": 2,
+      "endTime": {
+        "$minutesFromImport": -700
+      },
+      "createdAt": {
+        "$minutesFromImport": -738
+      },
+      "leaderId": "a0c700000200000000000008",
+      "pending": false,
+      "previousLeader": "a0c70000020000000000001c"
+    },
+    {
+      "_id": "a0c701000400000000000011",
+      "auctionId": "a0c701000300000000000009",
+      "bidderId": "a0c70000020000000000001d",
+      "amount": 85000,
+      "submitted": 85000,
+      "clientRequestId": "b18efde6-b6bd-5984-b899-81fa1d8950c7",
+      "sequenceNumber": 1,
+      "version": 1,
+      "endTime": {
+        "$minutesFromImport": -765
+      },
+      "createdAt": {
+        "$minutesFromImport": -807
+      },
+      "leaderId": "a0c70000020000000000001d",
+      "pending": false
+    },
+    {
+      "_id": "a0c701000400000000000012",
+      "auctionId": "a0c701000300000000000009",
+      "bidderId": "a0c700000200000000000009",
+      "amount": 89250,
+      "submitted": 89250,
+      "clientRequestId": "33b7d61f-79a1-5770-bd15-206b7714b0aa",
+      "sequenceNumber": 2,
+      "version": 2,
+      "endTime": {
+        "$minutesFromImport": -765
+      },
+      "createdAt": {
+        "$minutesFromImport": -803
+      },
+      "leaderId": "a0c700000200000000000009",
+      "pending": false,
+      "previousLeader": "a0c70000020000000000001d"
+    },
+    {
+      "_id": "a0c701000400000000000013",
+      "auctionId": "a0c70100030000000000000a",
+      "bidderId": "a0c70000020000000000001e",
+      "amount": 60000,
+      "submitted": 60000,
+      "clientRequestId": "5db04215-fc52-5942-8be6-a7eba90dfa78",
+      "sequenceNumber": 1,
+      "version": 1,
+      "endTime": {
+        "$minutesFromImport": -830
+      },
+      "createdAt": {
+        "$minutesFromImport": -872
+      },
+      "leaderId": "a0c70000020000000000001e",
+      "pending": false
+    },
+    {
+      "_id": "a0c701000400000000000014",
+      "auctionId": "a0c70100030000000000000a",
+      "bidderId": "a0c70000020000000000000a",
+      "amount": 63000,
+      "submitted": 63000,
+      "clientRequestId": "cb0cf766-89f1-506b-be85-202865c7a5d8",
+      "sequenceNumber": 2,
+      "version": 2,
+      "endTime": {
+        "$minutesFromImport": -830
+      },
+      "createdAt": {
+        "$minutesFromImport": -868
+      },
+      "leaderId": "a0c70000020000000000000a",
+      "pending": false,
+      "previousLeader": "a0c70000020000000000001e"
+    },
+    {
+      "_id": "a0c701000400000000000015",
+      "auctionId": "a0c70100030000000000000b",
+      "bidderId": "a0c70000020000000000001f",
+      "amount": 35000,
+      "submitted": 35000,
+      "clientRequestId": "2230624a-01bb-5757-82da-3971dccf7ed9",
+      "sequenceNumber": 1,
+      "version": 1,
+      "endTime": {
+        "$minutesFromImport": -895
+      },
+      "createdAt": {
+        "$minutesFromImport": -937
+      },
+      "leaderId": "a0c70000020000000000001f",
+      "pending": false
+    },
+    {
+      "_id": "a0c701000400000000000016",
+      "auctionId": "a0c70100030000000000000b",
+      "bidderId": "a0c70000020000000000000b",
+      "amount": 36750,
+      "submitted": 36750,
+      "clientRequestId": "0a2cb95d-cef5-57d9-bd78-970e77d66af1",
+      "sequenceNumber": 2,
+      "version": 2,
+      "endTime": {
+        "$minutesFromImport": -895
+      },
+      "createdAt": {
+        "$minutesFromImport": -933
+      },
+      "leaderId": "a0c70000020000000000000b",
+      "pending": false,
+      "previousLeader": "a0c70000020000000000001f"
+    },
+    {
+      "_id": "a0c701000400000000000017",
+      "auctionId": "a0c70100030000000000000c",
+      "bidderId": "a0c700000200000000000020",
+      "amount": 1100000,
+      "submitted": 1100000,
+      "clientRequestId": "deeac860-f9ce-5c6b-b48f-25b4154f8a1e",
+      "sequenceNumber": 1,
+      "version": 1,
+      "endTime": {
+        "$minutesFromImport": -960
+      },
+      "createdAt": {
+        "$minutesFromImport": -1002
+      },
+      "leaderId": "a0c700000200000000000020",
+      "pending": false
+    },
+    {
+      "_id": "a0c701000400000000000018",
+      "auctionId": "a0c70100030000000000000c",
+      "bidderId": "a0c70000020000000000000c",
+      "amount": 1155000,
+      "submitted": 1155000,
+      "clientRequestId": "3b790452-9c76-536d-82b7-c4b069b9a074",
+      "sequenceNumber": 2,
+      "version": 2,
+      "endTime": {
+        "$minutesFromImport": -960
+      },
+      "createdAt": {
+        "$minutesFromImport": -998
+      },
+      "leaderId": "a0c70000020000000000000c",
+      "pending": false,
+      "previousLeader": "a0c700000200000000000020"
+    },
+    {
+      "_id": "a0c701000400000000000019",
+      "auctionId": "a0c701000300000000000011",
+      "bidderId": "a0c700000200000000000025",
+      "amount": 490000,
+      "submitted": 490000,
+      "clientRequestId": "80383603-4fa8-5754-89ed-e31e41e22072",
+      "sequenceNumber": 1,
+      "version": 1,
+      "endTime": {
+        "$minutesFromImport": 110
+      },
+      "createdAt": {
+        "$minutesFromImport": -7
+      },
+      "leaderId": "a0c700000200000000000025",
+      "pending": false
+    },
+    {
+      "_id": "a0c70100040000000000001a",
+      "auctionId": "a0c701000300000000000011",
+      "bidderId": "a0c700000200000000000011",
+      "amount": 514500,
+      "submitted": 514500,
+      "clientRequestId": "eebec783-46eb-5db6-8bbb-c66f3cbd04d6",
+      "sequenceNumber": 2,
+      "version": 2,
+      "endTime": {
+        "$minutesFromImport": 110
+      },
+      "createdAt": {
+        "$minutesFromImport": -3
+      },
+      "leaderId": "a0c700000200000000000011",
+      "pending": false,
+      "previousLeader": "a0c700000200000000000025"
+    }
+  ],
+  "ProxyBid": [
+    {
+      "_id": "a0c701000500000000000001",
+      "auctionId": "a0c701000300000000000011",
+      "bidderId": "a0c700000200000000000011",
+      "maximum": 612500,
+      "version": 2
+    }
+  ],
+  "ChatMessage": [
+    {
+      "_id": "a0c701000600000000000001",
+      "auctionId": "a0c701000300000000000001",
+      "userId": "a0c700000200000000000001",
+      "name": "Aarav Chatterjee",
+      "text": "Could you confirm when this lot will ship?",
+      "createdAt": {
+        "$minutesFromImport": -289
+      },
+      "updatedAt": {
+        "$minutesFromImport": -289
+      }
+    },
+    {
+      "_id": "a0c701000600000000000002",
+      "auctionId": "a0c701000300000000000001",
+      "userId": "a0c700000100000000000001",
+      "name": "Ananya Rao",
+      "text": "We dispatch by tracked courier within two business days.",
+      "createdAt": {
+        "$minutesFromImport": -288
+      },
+      "updatedAt": {
+        "$minutesFromImport": -288
+      }
+    },
+    {
+      "_id": "a0c701000600000000000003",
+      "auctionId": "a0c701000300000000000002",
+      "userId": "a0c700000200000000000002",
+      "name": "Aisha Hegde",
+      "text": "Could you confirm when this lot will ship?",
+      "createdAt": {
+        "$minutesFromImport": -354
+      },
+      "updatedAt": {
+        "$minutesFromImport": -354
+      }
+    },
+    {
+      "_id": "a0c701000600000000000004",
+      "auctionId": "a0c701000300000000000002",
+      "userId": "a0c700000100000000000002",
+      "name": "Rohan Mehta",
+      "text": "We dispatch by tracked courier within two business days.",
+      "createdAt": {
+        "$minutesFromImport": -353
+      },
+      "updatedAt": {
+        "$minutesFromImport": -353
+      }
+    },
+    {
+      "_id": "a0c701000600000000000005",
+      "auctionId": "a0c701000300000000000003",
+      "userId": "a0c700000200000000000003",
+      "name": "Akash Kohli",
+      "text": "Could you confirm when this lot will ship?",
+      "createdAt": {
+        "$minutesFromImport": -419
+      },
+      "updatedAt": {
+        "$minutesFromImport": -419
+      }
+    },
+    {
+      "_id": "a0c701000600000000000006",
+      "auctionId": "a0c701000300000000000003",
+      "userId": "a0c700000100000000000003",
+      "name": "Meera Iyer",
+      "text": "We dispatch by tracked courier within two business days.",
+      "createdAt": {
+        "$minutesFromImport": -418
+      },
+      "updatedAt": {
+        "$minutesFromImport": -418
+      }
+    },
+    {
+      "_id": "a0c701000600000000000007",
+      "auctionId": "a0c701000300000000000004",
+      "userId": "a0c700000200000000000004",
+      "name": "Alisha Naidu",
+      "text": "Could you confirm when this lot will ship?",
+      "createdAt": {
+        "$minutesFromImport": -484
+      },
+      "updatedAt": {
+        "$minutesFromImport": -484
+      }
+    },
+    {
+      "_id": "a0c701000600000000000008",
+      "auctionId": "a0c701000300000000000004",
+      "userId": "a0c700000100000000000004",
+      "name": "Vivaan Sharma",
+      "text": "We dispatch by tracked courier within two business days.",
+      "createdAt": {
+        "$minutesFromImport": -483
+      },
+      "updatedAt": {
+        "$minutesFromImport": -483
+      }
+    },
+    {
+      "_id": "a0c701000600000000000009",
+      "auctionId": "a0c701000300000000000005",
+      "userId": "a0c700000200000000000005",
+      "name": "Amit Saxena",
+      "text": "Could you confirm when this lot will ship?",
+      "createdAt": {
+        "$minutesFromImport": -549
+      },
+      "updatedAt": {
+        "$minutesFromImport": -549
+      }
+    },
+    {
+      "_id": "a0c70100060000000000000a",
+      "auctionId": "a0c701000300000000000005",
+      "userId": "a0c700000100000000000005",
+      "name": "Ishita Banerjee",
+      "text": "We dispatch by tracked courier within two business days.",
+      "createdAt": {
+        "$minutesFromImport": -548
+      },
+      "updatedAt": {
+        "$minutesFromImport": -548
+      }
+    },
+    {
+      "_id": "a0c70100060000000000000b",
+      "auctionId": "a0c701000300000000000006",
+      "userId": "a0c700000200000000000006",
+      "name": "Amrita Bansal",
+      "text": "Could you confirm when this lot will ship?",
+      "createdAt": {
+        "$minutesFromImport": -614
+      },
+      "updatedAt": {
+        "$minutesFromImport": -614
+      }
+    },
+    {
+      "_id": "a0c70100060000000000000c",
+      "auctionId": "a0c701000300000000000006",
+      "userId": "a0c700000100000000000006",
+      "name": "Aditya Kulkarni",
+      "text": "We dispatch by tracked courier within two business days.",
+      "createdAt": {
+        "$minutesFromImport": -613
+      },
+      "updatedAt": {
+        "$minutesFromImport": -613
+      }
+    },
+    {
+      "_id": "a0c70100060000000000000d",
+      "auctionId": "a0c701000300000000000007",
+      "userId": "a0c700000200000000000007",
+      "name": "Anika D'Souza",
+      "text": "Could you confirm when this lot will ship?",
+      "createdAt": {
+        "$minutesFromImport": -679
+      },
+      "updatedAt": {
+        "$minutesFromImport": -679
+      }
+    },
+    {
+      "_id": "a0c70100060000000000000e",
+      "auctionId": "a0c701000300000000000007",
+      "userId": "a0c700000100000000000007",
+      "name": "Kavya Menon",
+      "text": "We dispatch by tracked courier within two business days.",
+      "createdAt": {
+        "$minutesFromImport": -678
+      },
+      "updatedAt": {
+        "$minutesFromImport": -678
+      }
+    },
+    {
+      "_id": "a0c70100060000000000000f",
+      "auctionId": "a0c701000300000000000008",
+      "userId": "a0c700000200000000000008",
+      "name": "Anil Joseph",
+      "text": "Could you confirm when this lot will ship?",
+      "createdAt": {
+        "$minutesFromImport": -744
+      },
+      "updatedAt": {
+        "$minutesFromImport": -744
+      }
+    },
+    {
+      "_id": "a0c701000600000000000010",
+      "auctionId": "a0c701000300000000000008",
+      "userId": "a0c700000100000000000008",
+      "name": "Arjun Nair",
+      "text": "We dispatch by tracked courier within two business days.",
+      "createdAt": {
+        "$minutesFromImport": -743
+      },
+      "updatedAt": {
+        "$minutesFromImport": -743
+      }
+    },
+    {
+      "_id": "a0c701000600000000000011",
+      "auctionId": "a0c701000300000000000009",
+      "userId": "a0c700000200000000000009",
+      "name": "Anjali Lal",
+      "text": "Could you confirm when this lot will ship?",
+      "createdAt": {
+        "$minutesFromImport": -809
+      },
+      "updatedAt": {
+        "$minutesFromImport": -809
+      }
+    },
+    {
+      "_id": "a0c701000600000000000012",
+      "auctionId": "a0c701000300000000000009",
+      "userId": "a0c700000100000000000009",
+      "name": "Diya Patel",
+      "text": "We dispatch by tracked courier within two business days.",
+      "createdAt": {
+        "$minutesFromImport": -808
+      },
+      "updatedAt": {
+        "$minutesFromImport": -808
+      }
+    },
+    {
+      "_id": "a0c701000600000000000013",
+      "auctionId": "a0c70100030000000000000a",
+      "userId": "a0c70000020000000000000a",
+      "name": "Anushka Pawar",
+      "text": "Could you confirm when this lot will ship?",
+      "createdAt": {
+        "$minutesFromImport": -874
+      },
+      "updatedAt": {
+        "$minutesFromImport": -874
+      }
+    },
+    {
+      "_id": "a0c701000600000000000014",
+      "auctionId": "a0c70100030000000000000a",
+      "userId": "a0c70000010000000000000a",
+      "name": "Kabir Sethi",
+      "text": "We dispatch by tracked courier within two business days.",
+      "createdAt": {
+        "$minutesFromImport": -873
+      },
+      "updatedAt": {
+        "$minutesFromImport": -873
+      }
+    },
+    {
+      "_id": "a0c701000600000000000015",
+      "auctionId": "a0c70100030000000000000b",
+      "userId": "a0c70000020000000000000b",
+      "name": "Arnav Sinha",
+      "text": "Could you confirm when this lot will ship?",
+      "createdAt": {
+        "$minutesFromImport": -939
+      },
+      "updatedAt": {
+        "$minutesFromImport": -939
+      }
+    },
+    {
+      "_id": "a0c701000600000000000016",
+      "auctionId": "a0c70100030000000000000b",
+      "userId": "a0c70000010000000000000b",
+      "name": "Saanvi Das",
+      "text": "We dispatch by tracked courier within two business days.",
+      "createdAt": {
+        "$minutesFromImport": -938
+      },
+      "updatedAt": {
+        "$minutesFromImport": -938
+      }
+    },
+    {
+      "_id": "a0c701000600000000000017",
+      "auctionId": "a0c70100030000000000000c",
+      "userId": "a0c70000020000000000000c",
+      "name": "Asha Bhatia",
+      "text": "Could you confirm when this lot will ship?",
+      "createdAt": {
+        "$minutesFromImport": -1004
+      },
+      "updatedAt": {
+        "$minutesFromImport": -1004
+      }
+    },
+    {
+      "_id": "a0c701000600000000000018",
+      "auctionId": "a0c70100030000000000000c",
+      "userId": "a0c70000010000000000000c",
+      "name": "Neil Fernandes",
+      "text": "We dispatch by tracked courier within two business days.",
+      "createdAt": {
+        "$minutesFromImport": -1003
+      },
+      "updatedAt": {
+        "$minutesFromImport": -1003
+      }
+    },
+    {
+      "_id": "a0c701000600000000000019",
+      "auctionId": "a0c701000300000000000011",
+      "userId": "a0c700000200000000000011",
+      "name": "Deepa Verma",
+      "text": "Could you confirm when this lot will ship?",
+      "createdAt": {
+        "$minutesFromImport": -9
+      },
+      "updatedAt": {
+        "$minutesFromImport": -9
+      }
+    },
+    {
+      "_id": "a0c70100060000000000001a",
+      "auctionId": "a0c701000300000000000011",
+      "userId": "a0c700000100000000000011",
+      "name": "Nisha Reddy",
+      "text": "We dispatch by tracked courier within two business days.",
+      "createdAt": {
+        "$minutesFromImport": -8
+      },
+      "updatedAt": {
+        "$minutesFromImport": -8
+      }
+    },
+    {
+      "_id": "a0c70100060000000000001b",
+      "auctionId": "a0c701000300000000000012",
+      "userId": "a0c700000200000000000012",
+      "name": "Dev Chauhan",
+      "text": "Could you confirm when this lot will ship?",
+      "createdAt": {
+        "$minutesFromImport": -9
+      },
+      "updatedAt": {
+        "$minutesFromImport": -9
+      }
+    },
+    {
+      "_id": "a0c70100060000000000001c",
+      "auctionId": "a0c701000300000000000012",
+      "userId": "a0c700000100000000000012",
+      "name": "Pranav Joshi",
+      "text": "We dispatch by tracked courier within two business days.",
+      "createdAt": {
+        "$minutesFromImport": -8
+      },
+      "updatedAt": {
+        "$minutesFromImport": -8
+      }
+    }
+  ],
+  "Watchlist": [
+    {
+      "_id": "a0c701000700000000000001",
+      "userId": "a0c700000200000000000001",
+      "auctionId": "a0c70100030000000000000d",
+      "createdAt": {
+        "$minutesFromImport": -5
+      },
+      "updatedAt": {
+        "$minutesFromImport": -5
+      }
+    },
+    {
+      "_id": "a0c701000700000000000002",
+      "userId": "a0c700000200000000000002",
+      "auctionId": "a0c70100030000000000000e",
+      "createdAt": {
+        "$minutesFromImport": -5
+      },
+      "updatedAt": {
+        "$minutesFromImport": -5
+      }
+    },
+    {
+      "_id": "a0c701000700000000000003",
+      "userId": "a0c700000200000000000003",
+      "auctionId": "a0c70100030000000000000f",
+      "createdAt": {
+        "$minutesFromImport": -5
+      },
+      "updatedAt": {
+        "$minutesFromImport": -5
+      }
+    },
+    {
+      "_id": "a0c701000700000000000004",
+      "userId": "a0c700000200000000000004",
+      "auctionId": "a0c701000300000000000010",
+      "createdAt": {
+        "$minutesFromImport": -5
+      },
+      "updatedAt": {
+        "$minutesFromImport": -5
+      }
+    },
+    {
+      "_id": "a0c701000700000000000005",
+      "userId": "a0c700000200000000000005",
+      "auctionId": "a0c701000300000000000011",
+      "createdAt": {
+        "$minutesFromImport": -5
+      },
+      "updatedAt": {
+        "$minutesFromImport": -5
+      }
+    },
+    {
+      "_id": "a0c701000700000000000006",
+      "userId": "a0c700000200000000000006",
+      "auctionId": "a0c701000300000000000012",
+      "createdAt": {
+        "$minutesFromImport": -5
+      },
+      "updatedAt": {
+        "$minutesFromImport": -5
+      }
+    },
+    {
+      "_id": "a0c701000700000000000007",
+      "userId": "a0c700000200000000000007",
+      "auctionId": "a0c70100030000000000000d",
+      "createdAt": {
+        "$minutesFromImport": -5
+      },
+      "updatedAt": {
+        "$minutesFromImport": -5
+      }
+    },
+    {
+      "_id": "a0c701000700000000000008",
+      "userId": "a0c700000200000000000008",
+      "auctionId": "a0c70100030000000000000e",
+      "createdAt": {
+        "$minutesFromImport": -5
+      },
+      "updatedAt": {
+        "$minutesFromImport": -5
+      }
+    },
+    {
+      "_id": "a0c701000700000000000009",
+      "userId": "a0c700000200000000000009",
+      "auctionId": "a0c70100030000000000000f",
+      "createdAt": {
+        "$minutesFromImport": -5
+      },
+      "updatedAt": {
+        "$minutesFromImport": -5
+      }
+    },
+    {
+      "_id": "a0c70100070000000000000a",
+      "userId": "a0c70000020000000000000a",
+      "auctionId": "a0c701000300000000000010",
+      "createdAt": {
+        "$minutesFromImport": -5
+      },
+      "updatedAt": {
+        "$minutesFromImport": -5
+      }
+    },
+    {
+      "_id": "a0c70100070000000000000b",
+      "userId": "a0c70000020000000000000b",
+      "auctionId": "a0c701000300000000000011",
+      "createdAt": {
+        "$minutesFromImport": -5
+      },
+      "updatedAt": {
+        "$minutesFromImport": -5
+      }
+    },
+    {
+      "_id": "a0c70100070000000000000c",
+      "userId": "a0c70000020000000000000c",
+      "auctionId": "a0c701000300000000000012",
+      "createdAt": {
+        "$minutesFromImport": -5
+      },
+      "updatedAt": {
+        "$minutesFromImport": -5
+      }
+    },
+    {
+      "_id": "a0c70100070000000000000d",
+      "userId": "a0c70000020000000000000d",
+      "auctionId": "a0c70100030000000000000d",
+      "createdAt": {
+        "$minutesFromImport": -5
+      },
+      "updatedAt": {
+        "$minutesFromImport": -5
+      }
+    },
+    {
+      "_id": "a0c70100070000000000000e",
+      "userId": "a0c70000020000000000000e",
+      "auctionId": "a0c70100030000000000000e",
+      "createdAt": {
+        "$minutesFromImport": -5
+      },
+      "updatedAt": {
+        "$minutesFromImport": -5
+      }
+    },
+    {
+      "_id": "a0c70100070000000000000f",
+      "userId": "a0c70000020000000000000f",
+      "auctionId": "a0c70100030000000000000f",
+      "createdAt": {
+        "$minutesFromImport": -5
+      },
+      "updatedAt": {
+        "$minutesFromImport": -5
+      }
+    },
+    {
+      "_id": "a0c701000700000000000010",
+      "userId": "a0c700000200000000000010",
+      "auctionId": "a0c701000300000000000010",
+      "createdAt": {
+        "$minutesFromImport": -5
+      },
+      "updatedAt": {
+        "$minutesFromImport": -5
+      }
+    },
+    {
+      "_id": "a0c701000700000000000011",
+      "userId": "a0c700000200000000000011",
+      "auctionId": "a0c701000300000000000011",
+      "createdAt": {
+        "$minutesFromImport": -5
+      },
+      "updatedAt": {
+        "$minutesFromImport": -5
+      }
+    },
+    {
+      "_id": "a0c701000700000000000012",
+      "userId": "a0c700000200000000000012",
+      "auctionId": "a0c701000300000000000012",
+      "createdAt": {
+        "$minutesFromImport": -5
+      },
+      "updatedAt": {
+        "$minutesFromImport": -5
+      }
+    },
+    {
+      "_id": "a0c701000700000000000013",
+      "userId": "a0c700000200000000000013",
+      "auctionId": "a0c70100030000000000000d",
+      "createdAt": {
+        "$minutesFromImport": -5
+      },
+      "updatedAt": {
+        "$minutesFromImport": -5
+      }
+    },
+    {
+      "_id": "a0c701000700000000000014",
+      "userId": "a0c700000200000000000014",
+      "auctionId": "a0c70100030000000000000e",
+      "createdAt": {
+        "$minutesFromImport": -5
+      },
+      "updatedAt": {
+        "$minutesFromImport": -5
+      }
+    },
+    {
+      "_id": "a0c701000700000000000015",
+      "userId": "a0c700000200000000000015",
+      "auctionId": "a0c70100030000000000000f",
+      "createdAt": {
+        "$minutesFromImport": -5
+      },
+      "updatedAt": {
+        "$minutesFromImport": -5
+      }
+    },
+    {
+      "_id": "a0c701000700000000000016",
+      "userId": "a0c700000200000000000016",
+      "auctionId": "a0c701000300000000000010",
+      "createdAt": {
+        "$minutesFromImport": -5
+      },
+      "updatedAt": {
+        "$minutesFromImport": -5
+      }
+    },
+    {
+      "_id": "a0c701000700000000000017",
+      "userId": "a0c700000200000000000017",
+      "auctionId": "a0c701000300000000000011",
+      "createdAt": {
+        "$minutesFromImport": -5
+      },
+      "updatedAt": {
+        "$minutesFromImport": -5
+      }
+    },
+    {
+      "_id": "a0c701000700000000000018",
+      "userId": "a0c700000200000000000018",
+      "auctionId": "a0c701000300000000000012",
+      "createdAt": {
+        "$minutesFromImport": -5
+      },
+      "updatedAt": {
+        "$minutesFromImport": -5
+      }
+    },
+    {
+      "_id": "a0c701000700000000000019",
+      "userId": "a0c700000200000000000019",
+      "auctionId": "a0c70100030000000000000d",
+      "createdAt": {
+        "$minutesFromImport": -5
+      },
+      "updatedAt": {
+        "$minutesFromImport": -5
+      }
+    },
+    {
+      "_id": "a0c70100070000000000001a",
+      "userId": "a0c70000020000000000001a",
+      "auctionId": "a0c70100030000000000000e",
+      "createdAt": {
+        "$minutesFromImport": -5
+      },
+      "updatedAt": {
+        "$minutesFromImport": -5
+      }
+    },
+    {
+      "_id": "a0c70100070000000000001b",
+      "userId": "a0c70000020000000000001b",
+      "auctionId": "a0c70100030000000000000f",
+      "createdAt": {
+        "$minutesFromImport": -5
+      },
+      "updatedAt": {
+        "$minutesFromImport": -5
+      }
+    },
+    {
+      "_id": "a0c70100070000000000001c",
+      "userId": "a0c70000020000000000001c",
+      "auctionId": "a0c701000300000000000010",
+      "createdAt": {
+        "$minutesFromImport": -5
+      },
+      "updatedAt": {
+        "$minutesFromImport": -5
+      }
+    },
+    {
+      "_id": "a0c70100070000000000001d",
+      "userId": "a0c70000020000000000001d",
+      "auctionId": "a0c701000300000000000011",
+      "createdAt": {
+        "$minutesFromImport": -5
+      },
+      "updatedAt": {
+        "$minutesFromImport": -5
+      }
+    },
+    {
+      "_id": "a0c70100070000000000001e",
+      "userId": "a0c70000020000000000001e",
+      "auctionId": "a0c701000300000000000012",
+      "createdAt": {
+        "$minutesFromImport": -5
+      },
+      "updatedAt": {
+        "$minutesFromImport": -5
+      }
+    },
+    {
+      "_id": "a0c70100070000000000001f",
+      "userId": "a0c70000020000000000001f",
+      "auctionId": "a0c70100030000000000000d",
+      "createdAt": {
+        "$minutesFromImport": -5
+      },
+      "updatedAt": {
+        "$minutesFromImport": -5
+      }
+    },
+    {
+      "_id": "a0c701000700000000000020",
+      "userId": "a0c700000200000000000020",
+      "auctionId": "a0c70100030000000000000e",
+      "createdAt": {
+        "$minutesFromImport": -5
+      },
+      "updatedAt": {
+        "$minutesFromImport": -5
+      }
+    },
+    {
+      "_id": "a0c701000700000000000021",
+      "userId": "a0c700000200000000000021",
+      "auctionId": "a0c70100030000000000000f",
+      "createdAt": {
+        "$minutesFromImport": -5
+      },
+      "updatedAt": {
+        "$minutesFromImport": -5
+      }
+    },
+    {
+      "_id": "a0c701000700000000000022",
+      "userId": "a0c700000200000000000022",
+      "auctionId": "a0c701000300000000000010",
+      "createdAt": {
+        "$minutesFromImport": -5
+      },
+      "updatedAt": {
+        "$minutesFromImport": -5
+      }
+    },
+    {
+      "_id": "a0c701000700000000000023",
+      "userId": "a0c700000200000000000023",
+      "auctionId": "a0c701000300000000000011",
+      "createdAt": {
+        "$minutesFromImport": -5
+      },
+      "updatedAt": {
+        "$minutesFromImport": -5
+      }
+    },
+    {
+      "_id": "a0c701000700000000000024",
+      "userId": "a0c700000200000000000024",
+      "auctionId": "a0c701000300000000000012",
+      "createdAt": {
+        "$minutesFromImport": -5
+      },
+      "updatedAt": {
+        "$minutesFromImport": -5
+      }
+    },
+    {
+      "_id": "a0c701000700000000000025",
+      "userId": "a0c700000200000000000025",
+      "auctionId": "a0c70100030000000000000d",
+      "createdAt": {
+        "$minutesFromImport": -5
+      },
+      "updatedAt": {
+        "$minutesFromImport": -5
+      }
+    },
+    {
+      "_id": "a0c701000700000000000026",
+      "userId": "a0c700000200000000000026",
+      "auctionId": "a0c70100030000000000000e",
+      "createdAt": {
+        "$minutesFromImport": -5
+      },
+      "updatedAt": {
+        "$minutesFromImport": -5
+      }
+    },
+    {
+      "_id": "a0c701000700000000000027",
+      "userId": "a0c700000200000000000027",
+      "auctionId": "a0c70100030000000000000f",
+      "createdAt": {
+        "$minutesFromImport": -5
+      },
+      "updatedAt": {
+        "$minutesFromImport": -5
+      }
+    },
+    {
+      "_id": "a0c701000700000000000028",
+      "userId": "a0c700000200000000000028",
+      "auctionId": "a0c701000300000000000010",
+      "createdAt": {
+        "$minutesFromImport": -5
+      },
+      "updatedAt": {
+        "$minutesFromImport": -5
+      }
+    },
+    {
+      "_id": "a0c701000700000000000029",
+      "userId": "a0c700000200000000000029",
+      "auctionId": "a0c701000300000000000011",
+      "createdAt": {
+        "$minutesFromImport": -5
+      },
+      "updatedAt": {
+        "$minutesFromImport": -5
+      }
+    },
+    {
+      "_id": "a0c70100070000000000002a",
+      "userId": "a0c70000020000000000002a",
+      "auctionId": "a0c701000300000000000012",
+      "createdAt": {
+        "$minutesFromImport": -5
+      },
+      "updatedAt": {
+        "$minutesFromImport": -5
+      }
+    },
+    {
+      "_id": "a0c70100070000000000002b",
+      "userId": "a0c70000020000000000002b",
+      "auctionId": "a0c70100030000000000000d",
+      "createdAt": {
+        "$minutesFromImport": -5
+      },
+      "updatedAt": {
+        "$minutesFromImport": -5
+      }
+    },
+    {
+      "_id": "a0c70100070000000000002c",
+      "userId": "a0c70000020000000000002c",
+      "auctionId": "a0c70100030000000000000e",
+      "createdAt": {
+        "$minutesFromImport": -5
+      },
+      "updatedAt": {
+        "$minutesFromImport": -5
+      }
+    },
+    {
+      "_id": "a0c70100070000000000002d",
+      "userId": "a0c70000020000000000002d",
+      "auctionId": "a0c70100030000000000000f",
+      "createdAt": {
+        "$minutesFromImport": -5
+      },
+      "updatedAt": {
+        "$minutesFromImport": -5
+      }
+    },
+    {
+      "_id": "a0c70100070000000000002e",
+      "userId": "a0c70000020000000000002e",
+      "auctionId": "a0c701000300000000000010",
+      "createdAt": {
+        "$minutesFromImport": -5
+      },
+      "updatedAt": {
+        "$minutesFromImport": -5
+      }
+    },
+    {
+      "_id": "a0c70100070000000000002f",
+      "userId": "a0c70000020000000000002f",
+      "auctionId": "a0c701000300000000000011",
+      "createdAt": {
+        "$minutesFromImport": -5
+      },
+      "updatedAt": {
+        "$minutesFromImport": -5
+      }
+    },
+    {
+      "_id": "a0c701000700000000000030",
+      "userId": "a0c700000200000000000030",
+      "auctionId": "a0c701000300000000000012",
+      "createdAt": {
+        "$minutesFromImport": -5
+      },
+      "updatedAt": {
+        "$minutesFromImport": -5
+      }
+    },
+    {
+      "_id": "a0c701000700000000000031",
+      "userId": "a0c700000200000000000031",
+      "auctionId": "a0c70100030000000000000d",
+      "createdAt": {
+        "$minutesFromImport": -5
+      },
+      "updatedAt": {
+        "$minutesFromImport": -5
+      }
+    },
+    {
+      "_id": "a0c701000700000000000032",
+      "userId": "a0c700000200000000000032",
+      "auctionId": "a0c70100030000000000000e",
+      "createdAt": {
+        "$minutesFromImport": -5
+      },
+      "updatedAt": {
+        "$minutesFromImport": -5
+      }
+    },
+    {
+      "_id": "a0c701000700000000000033",
+      "userId": "a0c700000200000000000033",
+      "auctionId": "a0c70100030000000000000f",
+      "createdAt": {
+        "$minutesFromImport": -5
+      },
+      "updatedAt": {
+        "$minutesFromImport": -5
+      }
+    },
+    {
+      "_id": "a0c701000700000000000034",
+      "userId": "a0c700000200000000000034",
+      "auctionId": "a0c701000300000000000010",
+      "createdAt": {
+        "$minutesFromImport": -5
+      },
+      "updatedAt": {
+        "$minutesFromImport": -5
+      }
+    },
+    {
+      "_id": "a0c701000700000000000035",
+      "userId": "a0c700000200000000000035",
+      "auctionId": "a0c701000300000000000011",
+      "createdAt": {
+        "$minutesFromImport": -5
+      },
+      "updatedAt": {
+        "$minutesFromImport": -5
+      }
+    },
+    {
+      "_id": "a0c701000700000000000036",
+      "userId": "a0c700000200000000000036",
+      "auctionId": "a0c701000300000000000012",
+      "createdAt": {
+        "$minutesFromImport": -5
+      },
+      "updatedAt": {
+        "$minutesFromImport": -5
+      }
+    },
+    {
+      "_id": "a0c701000700000000000037",
+      "userId": "a0c700000200000000000037",
+      "auctionId": "a0c70100030000000000000d",
+      "createdAt": {
+        "$minutesFromImport": -5
+      },
+      "updatedAt": {
+        "$minutesFromImport": -5
+      }
+    },
+    {
+      "_id": "a0c701000700000000000038",
+      "userId": "a0c700000200000000000038",
+      "auctionId": "a0c70100030000000000000e",
+      "createdAt": {
+        "$minutesFromImport": -5
+      },
+      "updatedAt": {
+        "$minutesFromImport": -5
+      }
+    },
+    {
+      "_id": "a0c701000700000000000039",
+      "userId": "a0c700000200000000000039",
+      "auctionId": "a0c70100030000000000000f",
+      "createdAt": {
+        "$minutesFromImport": -5
+      },
+      "updatedAt": {
+        "$minutesFromImport": -5
+      }
+    },
+    {
+      "_id": "a0c70100070000000000003a",
+      "userId": "a0c70000020000000000003a",
+      "auctionId": "a0c701000300000000000010",
+      "createdAt": {
+        "$minutesFromImport": -5
+      },
+      "updatedAt": {
+        "$minutesFromImport": -5
+      }
+    },
+    {
+      "_id": "a0c70100070000000000003b",
+      "userId": "a0c70000020000000000003b",
+      "auctionId": "a0c701000300000000000011",
+      "createdAt": {
+        "$minutesFromImport": -5
+      },
+      "updatedAt": {
+        "$minutesFromImport": -5
+      }
+    },
+    {
+      "_id": "a0c70100070000000000003c",
+      "userId": "a0c70000020000000000003c",
+      "auctionId": "a0c701000300000000000012",
+      "createdAt": {
+        "$minutesFromImport": -5
+      },
+      "updatedAt": {
+        "$minutesFromImport": -5
+      }
+    }
+  ],
+  "Order": [
+    {
+      "_id": "a0c701000800000000000001",
+      "auctionId": "a0c701000300000000000001",
+      "productId": "a0c701000200000000000001",
+      "buyerId": "a0c700000200000000000001",
+      "sellerId": "a0c700000100000000000001",
+      "quantity": 1,
+      "price": 1890000,
+      "shippingCharges": 15000,
+      "currency": "INR",
+      "status": "PAYMENT_PENDING",
+      "paymentDeadline": {
+        "$minutesFromImport": 1440
+      },
+      "createdAt": {
+        "$minutesFromImport": -245
+      },
+      "updatedAt": {
+        "$minutesFromImport": -245
+      }
+    },
+    {
+      "_id": "a0c701000800000000000002",
+      "auctionId": "a0c701000300000000000002",
+      "productId": "a0c701000200000000000002",
+      "buyerId": "a0c700000200000000000002",
+      "sellerId": "a0c700000100000000000002",
+      "quantity": 1,
+      "price": 1680000,
+      "shippingCharges": 15000,
+      "currency": "INR",
+      "status": "PAID",
+      "paymentDeadline": {
+        "$minutesFromImport": 1130
+      },
+      "createdAt": {
+        "$minutesFromImport": -310
+      },
+      "updatedAt": {
+        "$minutesFromImport": -270
+      },
+      "paidAt": {
+        "$minutesFromImport": -305
+      },
+      "paidPaymentId": "sim_a0c701000900000000000002",
+      "shippingAddress": {
+        "recipient": "Aisha Hegde",
+        "phone": "+910000000000",
+        "street": "Unit 1, Demo Test Lane",
+        "city": "Pune",
+        "state": "Maharashtra",
+        "postalCode": "411001",
+        "country": "IN"
+      }
+    },
+    {
+      "_id": "a0c701000800000000000003",
+      "auctionId": "a0c701000300000000000003",
+      "productId": "a0c701000200000000000003",
+      "buyerId": "a0c700000200000000000003",
+      "sellerId": "a0c700000100000000000003",
+      "quantity": 1,
+      "price": 68250,
+      "shippingCharges": 15000,
+      "currency": "INR",
+      "status": "SHIPPED",
+      "paymentDeadline": {
+        "$minutesFromImport": 1065
+      },
+      "createdAt": {
+        "$minutesFromImport": -375
+      },
+      "updatedAt": {
+        "$minutesFromImport": -335
+      },
+      "paidAt": {
+        "$minutesFromImport": -370
+      },
+      "paidPaymentId": "sim_a0c701000900000000000003",
+      "shippingAddress": {
+        "recipient": "Akash Kohli",
+        "phone": "+910000000000",
+        "street": "Unit 1, Demo Test Lane",
+        "city": "Pune",
+        "state": "Maharashtra",
+        "postalCode": "411001",
+        "country": "IN"
+      },
+      "shipment": {
+        "carrier": "Demo Courier",
+        "trackingNumber": "AUCTRA-DEMO-003",
+        "shippedAt": {
+          "$minutesFromImport": -340
+        }
+      }
+    },
+    {
+      "_id": "a0c701000800000000000004",
+      "auctionId": "a0c701000300000000000004",
+      "productId": "a0c701000200000000000004",
+      "buyerId": "a0c700000200000000000004",
+      "sellerId": "a0c700000100000000000004",
+      "quantity": 1,
+      "price": 252000,
+      "shippingCharges": 15000,
+      "currency": "INR",
+      "status": "DELIVERED",
+      "paymentDeadline": {
+        "$minutesFromImport": 1000
+      },
+      "createdAt": {
+        "$minutesFromImport": -440
+      },
+      "updatedAt": {
+        "$minutesFromImport": -364
+      },
+      "paidAt": {
+        "$minutesFromImport": -435
+      },
+      "paidPaymentId": "sim_a0c701000900000000000004",
+      "shippingAddress": {
+        "recipient": "Alisha Naidu",
+        "phone": "+910000000000",
+        "street": "Unit 1, Demo Test Lane",
+        "city": "Pune",
+        "state": "Maharashtra",
+        "postalCode": "411001",
+        "country": "IN"
+      },
+      "shipment": {
+        "carrier": "Demo Courier",
+        "trackingNumber": "AUCTRA-DEMO-004",
+        "shippedAt": {
+          "$minutesFromImport": -405
+        }
+      },
+      "deliveredAt": {
+        "$minutesFromImport": -365
+      },
+      "settlement": {
+        "amount": 267000,
+        "currency": "INR",
+        "recordedAt": {
+          "$minutesFromImport": -365
+        },
+        "simulated": true
+      }
+    },
+    {
+      "_id": "a0c701000800000000000005",
+      "auctionId": "a0c701000300000000000005",
+      "productId": "a0c701000200000000000005",
+      "buyerId": "a0c700000200000000000005",
+      "sellerId": "a0c700000100000000000005",
+      "quantity": 1,
+      "price": 47250,
+      "shippingCharges": 15000,
+      "currency": "INR",
+      "status": "REFUNDED",
+      "paymentDeadline": {
+        "$minutesFromImport": 935
+      },
+      "createdAt": {
+        "$minutesFromImport": -505
+      },
+      "updatedAt": {
+        "$minutesFromImport": -465
+      },
+      "paidAt": {
+        "$minutesFromImport": -500
+      },
+      "paidPaymentId": "sim_a0c701000900000000000005",
+      "shippingAddress": {
+        "recipient": "Amit Saxena",
+        "phone": "+910000000000",
+        "street": "Unit 1, Demo Test Lane",
+        "city": "Pune",
+        "state": "Maharashtra",
+        "postalCode": "411001",
+        "country": "IN"
+      }
+    },
+    {
+      "_id": "a0c701000800000000000006",
+      "auctionId": "a0c701000300000000000006",
+      "productId": "a0c701000200000000000006",
+      "buyerId": "a0c700000200000000000006",
+      "sellerId": "a0c700000100000000000006",
+      "quantity": 1,
+      "price": 367500,
+      "shippingCharges": 15000,
+      "currency": "INR",
+      "status": "PAYMENT_EXPIRED",
+      "paymentDeadline": {
+        "$minutesFromImport": -510
+      },
+      "createdAt": {
+        "$minutesFromImport": -570
+      },
+      "updatedAt": {
+        "$minutesFromImport": -570
+      }
+    },
+    {
+      "_id": "a0c701000800000000000007",
+      "auctionId": "a0c701000300000000000007",
+      "productId": "a0c701000200000000000007",
+      "buyerId": "a0c700000200000000000007",
+      "sellerId": "a0c700000100000000000007",
+      "quantity": 1,
+      "price": 120750,
+      "shippingCharges": 15000,
+      "currency": "INR",
+      "status": "DELIVERED",
+      "paymentDeadline": {
+        "$minutesFromImport": 805
+      },
+      "createdAt": {
+        "$minutesFromImport": -635
+      },
+      "updatedAt": {
+        "$minutesFromImport": -559
+      },
+      "paidAt": {
+        "$minutesFromImport": -630
+      },
+      "paidPaymentId": "sim_a0c701000900000000000007",
+      "shippingAddress": {
+        "recipient": "Anika D'Souza",
+        "phone": "+910000000000",
+        "street": "Unit 1, Demo Test Lane",
+        "city": "Pune",
+        "state": "Maharashtra",
+        "postalCode": "411001",
+        "country": "IN"
+      },
+      "shipment": {
+        "carrier": "Demo Courier",
+        "trackingNumber": "AUCTRA-DEMO-007",
+        "shippedAt": {
+          "$minutesFromImport": -600
+        }
+      },
+      "deliveredAt": {
+        "$minutesFromImport": -560
+      },
+      "settlement": {
+        "amount": 135750,
+        "currency": "INR",
+        "recordedAt": {
+          "$minutesFromImport": -560
+        },
+        "simulated": true
+      }
+    },
+    {
+      "_id": "a0c701000800000000000008",
+      "auctionId": "a0c701000300000000000008",
+      "productId": "a0c701000200000000000008",
+      "buyerId": "a0c700000200000000000008",
+      "sellerId": "a0c700000100000000000008",
+      "quantity": 1,
+      "price": 504000,
+      "shippingCharges": 15000,
+      "currency": "INR",
+      "status": "PAID",
+      "paymentDeadline": {
+        "$minutesFromImport": 740
+      },
+      "createdAt": {
+        "$minutesFromImport": -700
+      },
+      "updatedAt": {
+        "$minutesFromImport": -660
+      },
+      "paidAt": {
+        "$minutesFromImport": -695
+      },
+      "paidPaymentId": "sim_a0c701000900000000000008",
+      "shippingAddress": {
+        "recipient": "Anil Joseph",
+        "phone": "+910000000000",
+        "street": "Unit 1, Demo Test Lane",
+        "city": "Pune",
+        "state": "Maharashtra",
+        "postalCode": "411001",
+        "country": "IN"
+      }
+    },
+    {
+      "_id": "a0c701000800000000000009",
+      "auctionId": "a0c701000300000000000009",
+      "productId": "a0c701000200000000000009",
+      "buyerId": "a0c700000200000000000009",
+      "sellerId": "a0c700000100000000000009",
+      "quantity": 1,
+      "price": 89250,
+      "shippingCharges": 15000,
+      "currency": "INR",
+      "status": "SHIPPED",
+      "paymentDeadline": {
+        "$minutesFromImport": 675
+      },
+      "createdAt": {
+        "$minutesFromImport": -765
+      },
+      "updatedAt": {
+        "$minutesFromImport": -725
+      },
+      "paidAt": {
+        "$minutesFromImport": -760
+      },
+      "paidPaymentId": "sim_a0c701000900000000000009",
+      "shippingAddress": {
+        "recipient": "Anjali Lal",
+        "phone": "+910000000000",
+        "street": "Unit 1, Demo Test Lane",
+        "city": "Pune",
+        "state": "Maharashtra",
+        "postalCode": "411001",
+        "country": "IN"
+      },
+      "shipment": {
+        "carrier": "Demo Courier",
+        "trackingNumber": "AUCTRA-DEMO-009",
+        "shippedAt": {
+          "$minutesFromImport": -730
+        }
+      }
+    },
+    {
+      "_id": "a0c70100080000000000000a",
+      "auctionId": "a0c70100030000000000000a",
+      "productId": "a0c70100020000000000000a",
+      "buyerId": "a0c70000020000000000000a",
+      "sellerId": "a0c70000010000000000000a",
+      "quantity": 1,
+      "price": 63000,
+      "shippingCharges": 15000,
+      "currency": "INR",
+      "status": "DELIVERED",
+      "paymentDeadline": {
+        "$minutesFromImport": 610
+      },
+      "createdAt": {
+        "$minutesFromImport": -830
+      },
+      "updatedAt": {
+        "$minutesFromImport": -754
+      },
+      "paidAt": {
+        "$minutesFromImport": -825
+      },
+      "paidPaymentId": "sim_a0c70100090000000000000a",
+      "shippingAddress": {
+        "recipient": "Anushka Pawar",
+        "phone": "+910000000000",
+        "street": "Unit 1, Demo Test Lane",
+        "city": "Pune",
+        "state": "Maharashtra",
+        "postalCode": "411001",
+        "country": "IN"
+      },
+      "shipment": {
+        "carrier": "Demo Courier",
+        "trackingNumber": "AUCTRA-DEMO-010",
+        "shippedAt": {
+          "$minutesFromImport": -795
+        }
+      },
+      "deliveredAt": {
+        "$minutesFromImport": -755
+      },
+      "settlement": {
+        "amount": 78000,
+        "currency": "INR",
+        "recordedAt": {
+          "$minutesFromImport": -755
+        },
+        "simulated": true
+      }
+    },
+    {
+      "_id": "a0c70100080000000000000b",
+      "auctionId": "a0c70100030000000000000b",
+      "productId": "a0c70100020000000000000b",
+      "buyerId": "a0c70000020000000000000b",
+      "sellerId": "a0c70000010000000000000b",
+      "quantity": 1,
+      "price": 36750,
+      "shippingCharges": 15000,
+      "currency": "INR",
+      "status": "PAID",
+      "paymentDeadline": {
+        "$minutesFromImport": 545
+      },
+      "createdAt": {
+        "$minutesFromImport": -895
+      },
+      "updatedAt": {
+        "$minutesFromImport": -855
+      },
+      "paidAt": {
+        "$minutesFromImport": -890
+      },
+      "paidPaymentId": "sim_a0c70100090000000000000b",
+      "shippingAddress": {
+        "recipient": "Arnav Sinha",
+        "phone": "+910000000000",
+        "street": "Unit 1, Demo Test Lane",
+        "city": "Pune",
+        "state": "Maharashtra",
+        "postalCode": "411001",
+        "country": "IN"
+      }
+    },
+    {
+      "_id": "a0c70100080000000000000c",
+      "auctionId": "a0c70100030000000000000c",
+      "productId": "a0c70100020000000000000c",
+      "buyerId": "a0c70000020000000000000c",
+      "sellerId": "a0c70000010000000000000c",
+      "quantity": 1,
+      "price": 1155000,
+      "shippingCharges": 15000,
+      "currency": "INR",
+      "status": "DELIVERED",
+      "paymentDeadline": {
+        "$minutesFromImport": 480
+      },
+      "createdAt": {
+        "$minutesFromImport": -960
+      },
+      "updatedAt": {
+        "$minutesFromImport": -884
+      },
+      "paidAt": {
+        "$minutesFromImport": -955
+      },
+      "paidPaymentId": "sim_a0c70100090000000000000c",
+      "shippingAddress": {
+        "recipient": "Asha Bhatia",
+        "phone": "+910000000000",
+        "street": "Unit 1, Demo Test Lane",
+        "city": "Pune",
+        "state": "Maharashtra",
+        "postalCode": "411001",
+        "country": "IN"
+      },
+      "shipment": {
+        "carrier": "Demo Courier",
+        "trackingNumber": "AUCTRA-DEMO-012",
+        "shippedAt": {
+          "$minutesFromImport": -925
+        }
+      },
+      "deliveredAt": {
+        "$minutesFromImport": -885
+      },
+      "settlement": {
+        "amount": 1170000,
+        "currency": "INR",
+        "recordedAt": {
+          "$minutesFromImport": -885
+        },
+        "simulated": true
+      }
+    }
+  ],
+  "Payment": [
+    {
+      "_id": "a0c701000900000000000001",
+      "orderId": "a0c701000800000000000001",
+      "buyerId": "a0c700000200000000000001",
+      "simulated": true,
+      "providerPaymentId": "sim_a0c701000900000000000001",
+      "amount": 1905000,
+      "currency": "INR",
+      "status": "FAILED",
+      "createdAt": {
+        "$minutesFromImport": -240
+      },
+      "updatedAt": {
+        "$minutesFromImport": -240
+      }
+    },
+    {
+      "_id": "a0c701000900000000000002",
+      "orderId": "a0c701000800000000000002",
+      "buyerId": "a0c700000200000000000002",
+      "simulated": true,
+      "providerPaymentId": "sim_a0c701000900000000000002",
+      "amount": 1695000,
+      "currency": "INR",
+      "status": "CAPTURED",
+      "createdAt": {
+        "$minutesFromImport": -305
+      },
+      "updatedAt": {
+        "$minutesFromImport": -305
+      }
+    },
+    {
+      "_id": "a0c701000900000000000003",
+      "orderId": "a0c701000800000000000003",
+      "buyerId": "a0c700000200000000000003",
+      "simulated": true,
+      "providerPaymentId": "sim_a0c701000900000000000003",
+      "amount": 83250,
+      "currency": "INR",
+      "status": "CAPTURED",
+      "createdAt": {
+        "$minutesFromImport": -370
+      },
+      "updatedAt": {
+        "$minutesFromImport": -370
+      }
+    },
+    {
+      "_id": "a0c701000900000000000004",
+      "orderId": "a0c701000800000000000004",
+      "buyerId": "a0c700000200000000000004",
+      "simulated": true,
+      "providerPaymentId": "sim_a0c701000900000000000004",
+      "amount": 267000,
+      "currency": "INR",
+      "status": "CAPTURED",
+      "createdAt": {
+        "$minutesFromImport": -435
+      },
+      "updatedAt": {
+        "$minutesFromImport": -435
+      }
+    },
+    {
+      "_id": "a0c701000900000000000005",
+      "orderId": "a0c701000800000000000005",
+      "buyerId": "a0c700000200000000000005",
+      "simulated": true,
+      "providerPaymentId": "sim_a0c701000900000000000005",
+      "amount": 62250,
+      "currency": "INR",
+      "status": "REFUNDED",
+      "createdAt": {
+        "$minutesFromImport": -500
+      },
+      "updatedAt": {
+        "$minutesFromImport": -480
+      },
+      "refundId": "refund_a0c701000900000000000005"
+    },
+    {
+      "_id": "a0c701000900000000000006",
+      "orderId": "a0c701000800000000000006",
+      "buyerId": "a0c700000200000000000006",
+      "simulated": true,
+      "providerPaymentId": "sim_a0c701000900000000000006",
+      "amount": 382500,
+      "currency": "INR",
+      "status": "FAILED",
+      "createdAt": {
+        "$minutesFromImport": -565
+      },
+      "updatedAt": {
+        "$minutesFromImport": -565
+      }
+    },
+    {
+      "_id": "a0c701000900000000000007",
+      "orderId": "a0c701000800000000000007",
+      "buyerId": "a0c700000200000000000007",
+      "simulated": true,
+      "providerPaymentId": "sim_a0c701000900000000000007",
+      "amount": 135750,
+      "currency": "INR",
+      "status": "CAPTURED",
+      "createdAt": {
+        "$minutesFromImport": -630
+      },
+      "updatedAt": {
+        "$minutesFromImport": -630
+      }
+    },
+    {
+      "_id": "a0c701000900000000000008",
+      "orderId": "a0c701000800000000000008",
+      "buyerId": "a0c700000200000000000008",
+      "simulated": true,
+      "providerPaymentId": "sim_a0c701000900000000000008",
+      "amount": 519000,
+      "currency": "INR",
+      "status": "CAPTURED",
+      "createdAt": {
+        "$minutesFromImport": -695
+      },
+      "updatedAt": {
+        "$minutesFromImport": -695
+      }
+    },
+    {
+      "_id": "a0c701000900000000000009",
+      "orderId": "a0c701000800000000000009",
+      "buyerId": "a0c700000200000000000009",
+      "simulated": true,
+      "providerPaymentId": "sim_a0c701000900000000000009",
+      "amount": 104250,
+      "currency": "INR",
+      "status": "CAPTURED",
+      "createdAt": {
+        "$minutesFromImport": -760
+      },
+      "updatedAt": {
+        "$minutesFromImport": -760
+      }
+    },
+    {
+      "_id": "a0c70100090000000000000a",
+      "orderId": "a0c70100080000000000000a",
+      "buyerId": "a0c70000020000000000000a",
+      "simulated": true,
+      "providerPaymentId": "sim_a0c70100090000000000000a",
+      "amount": 78000,
+      "currency": "INR",
+      "status": "CAPTURED",
+      "createdAt": {
+        "$minutesFromImport": -825
+      },
+      "updatedAt": {
+        "$minutesFromImport": -825
+      }
+    },
+    {
+      "_id": "a0c70100090000000000000b",
+      "orderId": "a0c70100080000000000000b",
+      "buyerId": "a0c70000020000000000000b",
+      "simulated": true,
+      "providerPaymentId": "sim_a0c70100090000000000000b",
+      "amount": 51750,
+      "currency": "INR",
+      "status": "CAPTURED",
+      "createdAt": {
+        "$minutesFromImport": -890
+      },
+      "updatedAt": {
+        "$minutesFromImport": -890
+      }
+    },
+    {
+      "_id": "a0c70100090000000000000c",
+      "orderId": "a0c70100080000000000000c",
+      "buyerId": "a0c70000020000000000000c",
+      "simulated": true,
+      "providerPaymentId": "sim_a0c70100090000000000000c",
+      "amount": 1170000,
+      "currency": "INR",
+      "status": "CAPTURED",
+      "createdAt": {
+        "$minutesFromImport": -955
+      },
+      "updatedAt": {
+        "$minutesFromImport": -955
+      }
+    }
+  ],
+  "Review": [
+    {
+      "_id": "a0c701000a00000000000001",
+      "orderId": "a0c701000800000000000004",
+      "buyerId": "a0c700000200000000000004",
+      "sellerId": "a0c700000100000000000004",
+      "rating": 5,
+      "comment": "The parcel was packed securely and the condition matched the description.",
+      "createdAt": {
+        "$minutesFromImport": -340
+      },
+      "updatedAt": {
+        "$minutesFromImport": -340
+      }
+    },
+    {
+      "_id": "a0c701000a00000000000002",
+      "orderId": "a0c701000800000000000007",
+      "buyerId": "a0c700000200000000000007",
+      "sellerId": "a0c700000100000000000007",
+      "rating": 5,
+      "comment": "The lot arrived on time and the seller answered my shipping question.",
+      "createdAt": {
+        "$minutesFromImport": -535
+      },
+      "updatedAt": {
+        "$minutesFromImport": -535
+      }
+    },
+    {
+      "_id": "a0c701000a00000000000003",
+      "orderId": "a0c70100080000000000000a",
+      "buyerId": "a0c70000020000000000000a",
+      "sellerId": "a0c70000010000000000000a",
+      "rating": 5,
+      "comment": "Everything pictured was included. The tracking updates were helpful.",
+      "createdAt": {
+        "$minutesFromImport": -730
+      },
+      "updatedAt": {
+        "$minutesFromImport": -730
+      }
+    },
+    {
+      "_id": "a0c701000a00000000000004",
+      "orderId": "a0c70100080000000000000c",
+      "buyerId": "a0c70000020000000000000c",
+      "sellerId": "a0c70000010000000000000c",
+      "rating": 4,
+      "comment": "The outer box had a small dent, but the item was protected inside.",
+      "createdAt": {
+        "$minutesFromImport": -860
+      },
+      "updatedAt": {
+        "$minutesFromImport": -860
+      }
+    }
+  ],
+  "Dispute": [
+    {
+      "_id": "a0c701000b00000000000001",
+      "orderId": "a0c701000800000000000002",
+      "buyerId": "a0c700000200000000000002",
+      "sellerId": "a0c700000100000000000002",
+      "reason": "Could the seller confirm which accessories are included before dispatch?",
+      "status": "OPEN",
+      "createdAt": {
+        "$minutesFromImport": -200
+      },
+      "updatedAt": {
+        "$minutesFromImport": -200
+      }
+    },
+    {
+      "_id": "a0c701000b00000000000002",
+      "orderId": "a0c701000800000000000003",
+      "buyerId": "a0c700000200000000000003",
+      "sellerId": "a0c700000100000000000003",
+      "reason": "The courier tracking has not updated since the parcel was collected.",
+      "status": "OPEN",
+      "createdAt": {
+        "$minutesFromImport": -265
+      },
+      "updatedAt": {
+        "$minutesFromImport": -265
+      }
+    },
+    {
+      "_id": "a0c701000b00000000000003",
+      "orderId": "a0c70100080000000000000c",
+      "buyerId": "a0c70000020000000000000c",
+      "sellerId": "a0c70000010000000000000c",
+      "reason": "The package arrived without the storage case mentioned in the listing.",
+      "status": "OPEN",
+      "createdAt": {
+        "$minutesFromImport": -850
+      },
+      "updatedAt": {
+        "$minutesFromImport": -850
+      }
+    }
+  ],
+  "ListingReport": [
+    {
+      "_id": "a0c701000c00000000000001",
+      "productId": "a0c701000200000000000005",
+      "reporterId": "a0c700000200000000000024",
+      "reason": "Please confirm whether all components shown are included.",
+      "status": "OPEN",
+      "createdAt": {
+        "$minutesFromImport": -3
+      },
+      "updatedAt": {
+        "$minutesFromImport": -3
+      }
+    },
+    {
+      "_id": "a0c701000c00000000000002",
+      "productId": "a0c70100020000000000000d",
+      "reporterId": "a0c70000020000000000002c",
+      "reason": "The size in the title may differ from the one in the description.",
+      "status": "OPEN",
+      "createdAt": {
+        "$minutesFromImport": -3
+      },
+      "updatedAt": {
+        "$minutesFromImport": -3
+      }
+    },
+    {
+      "_id": "a0c701000c00000000000003",
+      "productId": "a0c701000200000000000010",
+      "reporterId": "a0c70000020000000000002f",
+      "reason": "Could the seller clarify how the listed condition was checked?",
+      "status": "OPEN",
+      "createdAt": {
+        "$minutesFromImport": -3
+      },
+      "updatedAt": {
+        "$minutesFromImport": -3
+      }
+    },
+    {
+      "_id": "a0c701000c00000000000004",
+      "productId": "a0c701000200000000000012",
+      "reporterId": "a0c700000200000000000031",
+      "reason": "The materials listed for this item need clarification.",
+      "status": "OPEN",
+      "createdAt": {
+        "$minutesFromImport": -3
+      },
+      "updatedAt": {
+        "$minutesFromImport": -3
+      }
+    }
+  ],
+  "Notification": [
+    {
+      "_id": "a0c701000d00000000000001",
+      "userId": "a0c700000200000000000015",
+      "type": "OUTBID",
+      "referenceId": "a0c701000300000000000001",
+      "eventKey": "fixture-OUTBID-a0c701000300000000000001",
+      "delivery": "sent",
+      "createdAt": {
+        "$minutesFromImport": -283
+      },
+      "updatedAt": {
+        "$minutesFromImport": -283
+      },
+      "readAt": {
+        "$minutesFromImport": -282
+      }
+    },
+    {
+      "_id": "a0c701000d00000000000002",
+      "userId": "a0c700000200000000000001",
+      "type": "AUCTION_WON",
+      "referenceId": "a0c701000300000000000001",
+      "eventKey": "fixture-AUCTION_WON-a0c701000300000000000001",
+      "delivery": "sent",
+      "createdAt": {
+        "$minutesFromImport": -245
+      },
+      "updatedAt": {
+        "$minutesFromImport": -245
+      }
+    },
+    {
+      "_id": "a0c701000d00000000000003",
+      "userId": "a0c700000200000000000001",
+      "type": "PAYMENT_PENDING",
+      "referenceId": "a0c701000800000000000001",
+      "eventKey": "fixture-PAYMENT_PENDING-a0c701000800000000000001",
+      "delivery": "sent",
+      "createdAt": {
+        "$minutesFromImport": -245
+      },
+      "updatedAt": {
+        "$minutesFromImport": -245
+      }
+    },
+    {
+      "_id": "a0c701000d00000000000004",
+      "userId": "a0c700000200000000000001",
+      "type": "PAYMENT_FAILED",
+      "referenceId": "a0c701000800000000000001",
+      "eventKey": "fixture-PAYMENT_FAILED-a0c701000800000000000001",
+      "delivery": "sent",
+      "createdAt": {
+        "$minutesFromImport": -240
+      },
+      "updatedAt": {
+        "$minutesFromImport": -240
+      }
+    },
+    {
+      "_id": "a0c701000d00000000000005",
+      "userId": "a0c700000200000000000016",
+      "type": "OUTBID",
+      "referenceId": "a0c701000300000000000002",
+      "eventKey": "fixture-OUTBID-a0c701000300000000000002",
+      "delivery": "sent",
+      "createdAt": {
+        "$minutesFromImport": -348
+      },
+      "updatedAt": {
+        "$minutesFromImport": -348
+      },
+      "readAt": {
+        "$minutesFromImport": -347
+      }
+    },
+    {
+      "_id": "a0c701000d00000000000006",
+      "userId": "a0c700000200000000000002",
+      "type": "AUCTION_WON",
+      "referenceId": "a0c701000300000000000002",
+      "eventKey": "fixture-AUCTION_WON-a0c701000300000000000002",
+      "delivery": "sent",
+      "createdAt": {
+        "$minutesFromImport": -310
+      },
+      "updatedAt": {
+        "$minutesFromImport": -310
+      },
+      "readAt": {
+        "$minutesFromImport": -309
+      }
+    },
+    {
+      "_id": "a0c701000d00000000000007",
+      "userId": "a0c700000100000000000002",
+      "type": "ORDER_READY_TO_SHIP",
+      "referenceId": "a0c701000800000000000002",
+      "eventKey": "fixture-ORDER_READY_TO_SHIP-a0c701000800000000000002",
+      "delivery": "sent",
+      "createdAt": {
+        "$minutesFromImport": -305
+      },
+      "updatedAt": {
+        "$minutesFromImport": -305
+      }
+    },
+    {
+      "_id": "a0c701000d00000000000008",
+      "userId": "a0c700000200000000000002",
+      "type": "DISPUTE_UPDATE",
+      "referenceId": "a0c701000b00000000000001",
+      "eventKey": "fixture-DISPUTE_UPDATE-a0c701000b00000000000001",
+      "delivery": "sent",
+      "createdAt": {
+        "$minutesFromImport": -200
+      },
+      "updatedAt": {
+        "$minutesFromImport": -200
+      }
+    },
+    {
+      "_id": "a0c701000d00000000000009",
+      "userId": "a0c700000100000000000002",
+      "type": "DISPUTE_UPDATE",
+      "referenceId": "a0c701000b00000000000001",
+      "eventKey": "fixture-DISPUTE_UPDATE-a0c701000b00000000000001",
+      "delivery": "sent",
+      "createdAt": {
+        "$minutesFromImport": -200
+      },
+      "updatedAt": {
+        "$minutesFromImport": -200
+      }
+    },
+    {
+      "_id": "a0c701000d0000000000000a",
+      "userId": "a0c700000200000000000017",
+      "type": "OUTBID",
+      "referenceId": "a0c701000300000000000003",
+      "eventKey": "fixture-OUTBID-a0c701000300000000000003",
+      "delivery": "sent",
+      "createdAt": {
+        "$minutesFromImport": -413
+      },
+      "updatedAt": {
+        "$minutesFromImport": -413
+      },
+      "readAt": {
+        "$minutesFromImport": -412
+      }
+    },
+    {
+      "_id": "a0c701000d0000000000000b",
+      "userId": "a0c700000200000000000003",
+      "type": "AUCTION_WON",
+      "referenceId": "a0c701000300000000000003",
+      "eventKey": "fixture-AUCTION_WON-a0c701000300000000000003",
+      "delivery": "sent",
+      "createdAt": {
+        "$minutesFromImport": -375
+      },
+      "updatedAt": {
+        "$minutesFromImport": -375
+      },
+      "readAt": {
+        "$minutesFromImport": -374
+      }
+    },
+    {
+      "_id": "a0c701000d0000000000000c",
+      "userId": "a0c700000200000000000003",
+      "type": "ORDER_SHIPPED",
+      "referenceId": "a0c701000800000000000003",
+      "eventKey": "fixture-ORDER_SHIPPED-a0c701000800000000000003",
+      "delivery": "sent",
+      "createdAt": {
+        "$minutesFromImport": -340
+      },
+      "updatedAt": {
+        "$minutesFromImport": -340
+      }
+    },
+    {
+      "_id": "a0c701000d0000000000000d",
+      "userId": "a0c700000200000000000003",
+      "type": "DISPUTE_UPDATE",
+      "referenceId": "a0c701000b00000000000002",
+      "eventKey": "fixture-DISPUTE_UPDATE-a0c701000b00000000000002",
+      "delivery": "sent",
+      "createdAt": {
+        "$minutesFromImport": -265
+      },
+      "updatedAt": {
+        "$minutesFromImport": -265
+      }
+    },
+    {
+      "_id": "a0c701000d0000000000000e",
+      "userId": "a0c700000100000000000003",
+      "type": "DISPUTE_UPDATE",
+      "referenceId": "a0c701000b00000000000002",
+      "eventKey": "fixture-DISPUTE_UPDATE-a0c701000b00000000000002",
+      "delivery": "sent",
+      "createdAt": {
+        "$minutesFromImport": -265
+      },
+      "updatedAt": {
+        "$minutesFromImport": -265
+      }
+    },
+    {
+      "_id": "a0c701000d0000000000000f",
+      "userId": "a0c700000200000000000018",
+      "type": "OUTBID",
+      "referenceId": "a0c701000300000000000004",
+      "eventKey": "fixture-OUTBID-a0c701000300000000000004",
+      "delivery": "sent",
+      "createdAt": {
+        "$minutesFromImport": -478
+      },
+      "updatedAt": {
+        "$minutesFromImport": -478
+      },
+      "readAt": {
+        "$minutesFromImport": -477
+      }
+    },
+    {
+      "_id": "a0c701000d00000000000010",
+      "userId": "a0c700000200000000000004",
+      "type": "AUCTION_WON",
+      "referenceId": "a0c701000300000000000004",
+      "eventKey": "fixture-AUCTION_WON-a0c701000300000000000004",
+      "delivery": "sent",
+      "createdAt": {
+        "$minutesFromImport": -440
+      },
+      "updatedAt": {
+        "$minutesFromImport": -440
+      },
+      "readAt": {
+        "$minutesFromImport": -439
+      }
+    },
+    {
+      "_id": "a0c701000d00000000000011",
+      "userId": "a0c700000200000000000004",
+      "type": "ORDER_SHIPPED",
+      "referenceId": "a0c701000800000000000004",
+      "eventKey": "fixture-ORDER_SHIPPED-a0c701000800000000000004",
+      "delivery": "sent",
+      "createdAt": {
+        "$minutesFromImport": -405
+      },
+      "updatedAt": {
+        "$minutesFromImport": -405
+      }
+    },
+    {
+      "_id": "a0c701000d00000000000012",
+      "userId": "a0c700000100000000000004",
+      "type": "NEW_REVIEW",
+      "referenceId": "a0c701000a00000000000001",
+      "eventKey": "fixture-NEW_REVIEW-a0c701000a00000000000001",
+      "delivery": "sent",
+      "createdAt": {
+        "$minutesFromImport": -340
+      },
+      "updatedAt": {
+        "$minutesFromImport": -340
+      }
+    },
+    {
+      "_id": "a0c701000d00000000000013",
+      "userId": "a0c700000200000000000019",
+      "type": "OUTBID",
+      "referenceId": "a0c701000300000000000005",
+      "eventKey": "fixture-OUTBID-a0c701000300000000000005",
+      "delivery": "sent",
+      "createdAt": {
+        "$minutesFromImport": -543
+      },
+      "updatedAt": {
+        "$minutesFromImport": -543
+      },
+      "readAt": {
+        "$minutesFromImport": -542
+      }
+    },
+    {
+      "_id": "a0c701000d00000000000014",
+      "userId": "a0c700000200000000000005",
+      "type": "AUCTION_WON",
+      "referenceId": "a0c701000300000000000005",
+      "eventKey": "fixture-AUCTION_WON-a0c701000300000000000005",
+      "delivery": "sent",
+      "createdAt": {
+        "$minutesFromImport": -505
+      },
+      "updatedAt": {
+        "$minutesFromImport": -505
+      },
+      "readAt": {
+        "$minutesFromImport": -504
+      }
+    },
+    {
+      "_id": "a0c701000d00000000000015",
+      "userId": "a0c700000200000000000005",
+      "type": "ORDER_REFUNDED",
+      "referenceId": "a0c701000800000000000005",
+      "eventKey": "fixture-ORDER_REFUNDED-a0c701000800000000000005",
+      "delivery": "sent",
+      "createdAt": {
+        "$minutesFromImport": -480
+      },
+      "updatedAt": {
+        "$minutesFromImport": -480
+      }
+    },
+    {
+      "_id": "a0c701000d00000000000016",
+      "userId": "a0c70000020000000000001a",
+      "type": "OUTBID",
+      "referenceId": "a0c701000300000000000006",
+      "eventKey": "fixture-OUTBID-a0c701000300000000000006",
+      "delivery": "sent",
+      "createdAt": {
+        "$minutesFromImport": -608
+      },
+      "updatedAt": {
+        "$minutesFromImport": -608
+      },
+      "readAt": {
+        "$minutesFromImport": -607
+      }
+    },
+    {
+      "_id": "a0c701000d00000000000017",
+      "userId": "a0c700000200000000000006",
+      "type": "AUCTION_WON",
+      "referenceId": "a0c701000300000000000006",
+      "eventKey": "fixture-AUCTION_WON-a0c701000300000000000006",
+      "delivery": "sent",
+      "createdAt": {
+        "$minutesFromImport": -570
+      },
+      "updatedAt": {
+        "$minutesFromImport": -570
+      },
+      "readAt": {
+        "$minutesFromImport": -569
+      }
+    },
+    {
+      "_id": "a0c701000d00000000000018",
+      "userId": "a0c700000200000000000006",
+      "type": "PAYMENT_EXPIRED",
+      "referenceId": "a0c701000800000000000006",
+      "eventKey": "fixture-PAYMENT_EXPIRED-a0c701000800000000000006",
+      "delivery": "sent",
+      "createdAt": {
+        "$minutesFromImport": -510
+      },
+      "updatedAt": {
+        "$minutesFromImport": -510
+      }
+    },
+    {
+      "_id": "a0c701000d00000000000019",
+      "userId": "a0c70000020000000000001b",
+      "type": "OUTBID",
+      "referenceId": "a0c701000300000000000007",
+      "eventKey": "fixture-OUTBID-a0c701000300000000000007",
+      "delivery": "sent",
+      "createdAt": {
+        "$minutesFromImport": -673
+      },
+      "updatedAt": {
+        "$minutesFromImport": -673
+      },
+      "readAt": {
+        "$minutesFromImport": -672
+      }
+    },
+    {
+      "_id": "a0c701000d0000000000001a",
+      "userId": "a0c700000200000000000007",
+      "type": "AUCTION_WON",
+      "referenceId": "a0c701000300000000000007",
+      "eventKey": "fixture-AUCTION_WON-a0c701000300000000000007",
+      "delivery": "sent",
+      "createdAt": {
+        "$minutesFromImport": -635
+      },
+      "updatedAt": {
+        "$minutesFromImport": -635
+      },
+      "readAt": {
+        "$minutesFromImport": -634
+      }
+    },
+    {
+      "_id": "a0c701000d0000000000001b",
+      "userId": "a0c700000200000000000007",
+      "type": "ORDER_SHIPPED",
+      "referenceId": "a0c701000800000000000007",
+      "eventKey": "fixture-ORDER_SHIPPED-a0c701000800000000000007",
+      "delivery": "sent",
+      "createdAt": {
+        "$minutesFromImport": -600
+      },
+      "updatedAt": {
+        "$minutesFromImport": -600
+      }
+    },
+    {
+      "_id": "a0c701000d0000000000001c",
+      "userId": "a0c700000100000000000007",
+      "type": "NEW_REVIEW",
+      "referenceId": "a0c701000a00000000000002",
+      "eventKey": "fixture-NEW_REVIEW-a0c701000a00000000000002",
+      "delivery": "sent",
+      "createdAt": {
+        "$minutesFromImport": -535
+      },
+      "updatedAt": {
+        "$minutesFromImport": -535
+      }
+    },
+    {
+      "_id": "a0c701000d0000000000001d",
+      "userId": "a0c70000020000000000001c",
+      "type": "OUTBID",
+      "referenceId": "a0c701000300000000000008",
+      "eventKey": "fixture-OUTBID-a0c701000300000000000008",
+      "delivery": "sent",
+      "createdAt": {
+        "$minutesFromImport": -738
+      },
+      "updatedAt": {
+        "$minutesFromImport": -738
+      },
+      "readAt": {
+        "$minutesFromImport": -737
+      }
+    },
+    {
+      "_id": "a0c701000d0000000000001e",
+      "userId": "a0c700000200000000000008",
+      "type": "AUCTION_WON",
+      "referenceId": "a0c701000300000000000008",
+      "eventKey": "fixture-AUCTION_WON-a0c701000300000000000008",
+      "delivery": "sent",
+      "createdAt": {
+        "$minutesFromImport": -700
+      },
+      "updatedAt": {
+        "$minutesFromImport": -700
+      },
+      "readAt": {
+        "$minutesFromImport": -699
+      }
+    },
+    {
+      "_id": "a0c701000d0000000000001f",
+      "userId": "a0c700000100000000000008",
+      "type": "ORDER_READY_TO_SHIP",
+      "referenceId": "a0c701000800000000000008",
+      "eventKey": "fixture-ORDER_READY_TO_SHIP-a0c701000800000000000008",
+      "delivery": "sent",
+      "createdAt": {
+        "$minutesFromImport": -695
+      },
+      "updatedAt": {
+        "$minutesFromImport": -695
+      }
+    },
+    {
+      "_id": "a0c701000d00000000000020",
+      "userId": "a0c70000020000000000001d",
+      "type": "OUTBID",
+      "referenceId": "a0c701000300000000000009",
+      "eventKey": "fixture-OUTBID-a0c701000300000000000009",
+      "delivery": "sent",
+      "createdAt": {
+        "$minutesFromImport": -803
+      },
+      "updatedAt": {
+        "$minutesFromImport": -803
+      },
+      "readAt": {
+        "$minutesFromImport": -802
+      }
+    },
+    {
+      "_id": "a0c701000d00000000000021",
+      "userId": "a0c700000200000000000009",
+      "type": "AUCTION_WON",
+      "referenceId": "a0c701000300000000000009",
+      "eventKey": "fixture-AUCTION_WON-a0c701000300000000000009",
+      "delivery": "sent",
+      "createdAt": {
+        "$minutesFromImport": -765
+      },
+      "updatedAt": {
+        "$minutesFromImport": -765
+      },
+      "readAt": {
+        "$minutesFromImport": -764
+      }
+    },
+    {
+      "_id": "a0c701000d00000000000022",
+      "userId": "a0c700000200000000000009",
+      "type": "ORDER_SHIPPED",
+      "referenceId": "a0c701000800000000000009",
+      "eventKey": "fixture-ORDER_SHIPPED-a0c701000800000000000009",
+      "delivery": "sent",
+      "createdAt": {
+        "$minutesFromImport": -730
+      },
+      "updatedAt": {
+        "$minutesFromImport": -730
+      }
+    },
+    {
+      "_id": "a0c701000d00000000000023",
+      "userId": "a0c70000020000000000001e",
+      "type": "OUTBID",
+      "referenceId": "a0c70100030000000000000a",
+      "eventKey": "fixture-OUTBID-a0c70100030000000000000a",
+      "delivery": "sent",
+      "createdAt": {
+        "$minutesFromImport": -868
+      },
+      "updatedAt": {
+        "$minutesFromImport": -868
+      },
+      "readAt": {
+        "$minutesFromImport": -867
+      }
+    },
+    {
+      "_id": "a0c701000d00000000000024",
+      "userId": "a0c70000020000000000000a",
+      "type": "AUCTION_WON",
+      "referenceId": "a0c70100030000000000000a",
+      "eventKey": "fixture-AUCTION_WON-a0c70100030000000000000a",
+      "delivery": "sent",
+      "createdAt": {
+        "$minutesFromImport": -830
+      },
+      "updatedAt": {
+        "$minutesFromImport": -830
+      },
+      "readAt": {
+        "$minutesFromImport": -829
+      }
+    },
+    {
+      "_id": "a0c701000d00000000000025",
+      "userId": "a0c70000020000000000000a",
+      "type": "ORDER_SHIPPED",
+      "referenceId": "a0c70100080000000000000a",
+      "eventKey": "fixture-ORDER_SHIPPED-a0c70100080000000000000a",
+      "delivery": "sent",
+      "createdAt": {
+        "$minutesFromImport": -795
+      },
+      "updatedAt": {
+        "$minutesFromImport": -795
+      }
+    },
+    {
+      "_id": "a0c701000d00000000000026",
+      "userId": "a0c70000010000000000000a",
+      "type": "NEW_REVIEW",
+      "referenceId": "a0c701000a00000000000003",
+      "eventKey": "fixture-NEW_REVIEW-a0c701000a00000000000003",
+      "delivery": "sent",
+      "createdAt": {
+        "$minutesFromImport": -730
+      },
+      "updatedAt": {
+        "$minutesFromImport": -730
+      }
+    },
+    {
+      "_id": "a0c701000d00000000000027",
+      "userId": "a0c70000020000000000001f",
+      "type": "OUTBID",
+      "referenceId": "a0c70100030000000000000b",
+      "eventKey": "fixture-OUTBID-a0c70100030000000000000b",
+      "delivery": "sent",
+      "createdAt": {
+        "$minutesFromImport": -933
+      },
+      "updatedAt": {
+        "$minutesFromImport": -933
+      },
+      "readAt": {
+        "$minutesFromImport": -932
+      }
+    },
+    {
+      "_id": "a0c701000d00000000000028",
+      "userId": "a0c70000020000000000000b",
+      "type": "AUCTION_WON",
+      "referenceId": "a0c70100030000000000000b",
+      "eventKey": "fixture-AUCTION_WON-a0c70100030000000000000b",
+      "delivery": "sent",
+      "createdAt": {
+        "$minutesFromImport": -895
+      },
+      "updatedAt": {
+        "$minutesFromImport": -895
+      },
+      "readAt": {
+        "$minutesFromImport": -894
+      }
+    },
+    {
+      "_id": "a0c701000d00000000000029",
+      "userId": "a0c70000010000000000000b",
+      "type": "ORDER_READY_TO_SHIP",
+      "referenceId": "a0c70100080000000000000b",
+      "eventKey": "fixture-ORDER_READY_TO_SHIP-a0c70100080000000000000b",
+      "delivery": "sent",
+      "createdAt": {
+        "$minutesFromImport": -890
+      },
+      "updatedAt": {
+        "$minutesFromImport": -890
+      }
+    },
+    {
+      "_id": "a0c701000d0000000000002a",
+      "userId": "a0c700000200000000000020",
+      "type": "OUTBID",
+      "referenceId": "a0c70100030000000000000c",
+      "eventKey": "fixture-OUTBID-a0c70100030000000000000c",
+      "delivery": "sent",
+      "createdAt": {
+        "$minutesFromImport": -998
+      },
+      "updatedAt": {
+        "$minutesFromImport": -998
+      },
+      "readAt": {
+        "$minutesFromImport": -997
+      }
+    },
+    {
+      "_id": "a0c701000d0000000000002b",
+      "userId": "a0c70000020000000000000c",
+      "type": "AUCTION_WON",
+      "referenceId": "a0c70100030000000000000c",
+      "eventKey": "fixture-AUCTION_WON-a0c70100030000000000000c",
+      "delivery": "sent",
+      "createdAt": {
+        "$minutesFromImport": -960
+      },
+      "updatedAt": {
+        "$minutesFromImport": -960
+      },
+      "readAt": {
+        "$minutesFromImport": -959
+      }
+    },
+    {
+      "_id": "a0c701000d0000000000002c",
+      "userId": "a0c70000020000000000000c",
+      "type": "ORDER_SHIPPED",
+      "referenceId": "a0c70100080000000000000c",
+      "eventKey": "fixture-ORDER_SHIPPED-a0c70100080000000000000c",
+      "delivery": "sent",
+      "createdAt": {
+        "$minutesFromImport": -925
+      },
+      "updatedAt": {
+        "$minutesFromImport": -925
+      }
+    },
+    {
+      "_id": "a0c701000d0000000000002d",
+      "userId": "a0c70000010000000000000c",
+      "type": "NEW_REVIEW",
+      "referenceId": "a0c701000a00000000000004",
+      "eventKey": "fixture-NEW_REVIEW-a0c701000a00000000000004",
+      "delivery": "sent",
+      "createdAt": {
+        "$minutesFromImport": -860
+      },
+      "updatedAt": {
+        "$minutesFromImport": -860
+      }
+    },
+    {
+      "_id": "a0c701000d0000000000002e",
+      "userId": "a0c70000020000000000000c",
+      "type": "DISPUTE_UPDATE",
+      "referenceId": "a0c701000b00000000000003",
+      "eventKey": "fixture-DISPUTE_UPDATE-a0c701000b00000000000003",
+      "delivery": "sent",
+      "createdAt": {
+        "$minutesFromImport": -850
+      },
+      "updatedAt": {
+        "$minutesFromImport": -850
+      }
+    },
+    {
+      "_id": "a0c701000d0000000000002f",
+      "userId": "a0c70000010000000000000c",
+      "type": "DISPUTE_UPDATE",
+      "referenceId": "a0c701000b00000000000003",
+      "eventKey": "fixture-DISPUTE_UPDATE-a0c701000b00000000000003",
+      "delivery": "sent",
+      "createdAt": {
+        "$minutesFromImport": -850
+      },
+      "updatedAt": {
+        "$minutesFromImport": -850
+      }
+    },
+    {
+      "_id": "a0c701000d00000000000030",
+      "userId": "a0c700000200000000000025",
+      "type": "OUTBID",
+      "referenceId": "a0c701000300000000000011",
+      "eventKey": "fixture-OUTBID-a0c701000300000000000011",
+      "delivery": "sent",
+      "createdAt": {
+        "$minutesFromImport": -3
+      },
+      "updatedAt": {
+        "$minutesFromImport": -3
+      }
+    }
+  ]
+}

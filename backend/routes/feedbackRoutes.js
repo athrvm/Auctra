@@ -7,6 +7,7 @@ const { checkId, validate, text } = require("../middleware/userInput");
 const { pagination } = require("../middleware/auctionInput");
 const Order = require("../models/Order");
 const Product = require("../models/Product");
+const User = require("../models/User");
 const Review = require("../models/Review");
 const Dispute = require("../models/Dispute");
 const ListingReport = require("../models/ListingReport");
@@ -21,11 +22,13 @@ router.param("orderId", checkId);
 router.param("disputeId", checkId);
 router.param("sellerId", checkId);
 router.param("productId", checkId);
+router.param("reportId", checkId);
 
-async function list(Model, filter, req, res, projection) {
-  const parsed = pagination.safeParse(req.query);
+async function list(Model, filter, req, res, projection, states) {
+  const parsed = (states ? pagination.extend({ status: z.enum(states).optional() }) : pagination).safeParse(req.query);
   if (!parsed.success) fail(422, "Check page and limit.");
-  const { page, limit } = parsed.data;
+  const { page, limit, status } = parsed.data;
+  if (status) filter.status = Model === ListingReport && status === "OPEN" ? { $in: ["OPEN", null] } : status;
   const [items, total] = await Promise.all([
     Model.find(filter, projection).sort({ createdAt: -1, _id: -1 }).skip((page - 1) * limit).limit(limit),
     Model.countDocuments(filter),
@@ -63,7 +66,8 @@ router.post("/orders/:orderId/disputes", validate(z.strictObject({ reason: text(
   });
   res.status(201).json({ dispute });
 });
-router.get("/disputes", (req, res) => list(Dispute, parties(req.user), req, res));
+router.get("/disputes", (req, res) =>
+  list(Dispute, parties(req.user), req, res, undefined, ["OPEN", "RESOLVED", "DISMISSED"]));
 router.get("/disputes/:disputeId", async (req, res) => {
   const dispute = await Dispute.findOne({ _id: req.params.disputeId, ...parties(req.user) });
   if (!dispute) fail(404, "Dispute not found.");
@@ -92,5 +96,29 @@ router.post("/listing-reports/:productId", validate(z.strictObject({ reason: tex
   res.status(201).json({ id: report.id });
 });
 router.get("/listing-reports", requireRole("admin"), (req, res) =>
-  list(ListingReport, {}, req, res));
+  list(ListingReport, {}, req, res, undefined, ["OPEN", "REVIEWED", "DISMISSED"]));
+router.get("/listing-reports/:reportId", requireRole("admin"), async (req, res) => {
+  const report = await ListingReport.findById(req.params.reportId);
+  if (!report) fail(404, "Report not found.");
+  const [product, reporter] = await Promise.all([
+    Product.findById(report.productId).select("title status seller"),
+    User.findById(report.reporterId).select("name"),
+  ]);
+  res.json({ report, product, reporter });
+});
+router.patch("/listing-reports/:reportId", requireRole("admin"), validate(z.strictObject({
+  status: z.enum(["REVIEWED", "DISMISSED"]),
+  resolution: z.string().trim().min(1).max(1000),
+})), async (req, res) => {
+  const report = await ListingReport.findOneAndUpdate(
+    { _id: req.params.reportId, status: { $in: ["OPEN", null] } },
+    { ...req.body, reviewedBy: req.user.id, reviewedAt: new Date() },
+    { returnDocument: "after" },
+  );
+  if (!report) {
+    if (!(await ListingReport.exists({ _id: req.params.reportId }))) fail(404, "Report not found.");
+    fail(409, "This report already has a decision.");
+  }
+  res.json({ report });
+});
 module.exports = router;

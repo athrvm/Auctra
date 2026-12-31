@@ -5,12 +5,12 @@ async function requireLogin(req, res, next) {
   const [scheme, token, extra] = authorization.split(" ");
 
   if (scheme !== "Bearer" || !token || extra !== undefined) {
-    return res.status(401).json({ error: "Sign in first." });
+    return res.status(401).json({ code: "AUTH_REQUIRED", error: "Sign in first." });
   }
 
   const session = await sessionService.findSession(token);
   if (!session) {
-    return res.status(401).json({ error: "Please sign in again." });
+    return res.status(401).json({ code: "AUTH_REQUIRED", error: "Please sign in again." });
   }
 
   // Only the verified session can tell us who made this request.

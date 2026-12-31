@@ -1,7 +1,9 @@
+const { Types } = require("mongoose");
 const Auction = require("../models/Auction");
+const Product = require("../models/Product");
 const Watchlist = require("../models/Watchlist");
 const service = require("../services/auctionService");
-const { pagination } = require("../middleware/auctionInput");
+const { discovery, pagination } = require("../middleware/auctionInput");
 const { conflict } = require("../services/inventoryService");
 
 function present(auction, user, now) {
@@ -87,11 +89,50 @@ async function detail(req, res) {
   send(req, res, await current(req.params.auctionId, req.user));
 }
 
+async function searchAuctions(filter, sort, { q, category, page, limit }) {
+  const conditions = [];
+  if (category) {
+    const id = new Types.ObjectId(category);
+    conditions.push({ $or: [{ "product.category": id }, { "product.subcategory": id }] });
+  }
+  if (q) {
+    const pattern = new RegExp(q.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"), "i");
+    conditions.push({
+      $or: ["title", "description", "product.title", "product.brand"].map((field) => ({
+        [field]: pattern,
+      })),
+    });
+  }
+  const [result] = await Auction.aggregate([
+    { $match: filter },
+    {
+      $lookup: {
+        from: Product.collection.name,
+        localField: "productId",
+        foreignField: "_id",
+        pipeline: [{ $project: { title: 1, brand: 1, category: 1, subcategory: 1 } }],
+        as: "product",
+      },
+    },
+    { $match: { $and: conditions } },
+    { $project: { product: 0 } },
+    {
+      $facet: {
+        rows: [{ $sort: sort }, { $skip: (page - 1) * limit }, { $limit: limit }],
+        count: [{ $count: "total" }],
+      },
+    },
+  ]);
+  return [result.rows.map((row) => Auction.hydrate(row)), result.count[0]?.total ?? 0];
+}
+
 function list(mode) {
   return async (req, res) => {
-    const parsed = pagination.safeParse(req.query);
-    if (!parsed.success) service.fail(422, "Check page and limit (1–50).");
-    const { page, limit } = parsed.data;
+    const isPublic = ["all", "live", "upcoming"].includes(mode);
+    const parsed = (isPublic ? discovery : pagination).safeParse(req.query);
+    if (!parsed.success)
+      service.fail(422, isPublic ? "Check the auction filters, page and limit (1–50)." : "Check page and limit (1–50).");
+    const { page, limit, q, category, seller } = parsed.data;
     const now = new Date();
     const live = { status: "LIVE", endTime: { $gt: now } };
     const upcoming = { status: "SCHEDULED", startTime: { $gt: now } };
@@ -116,15 +157,15 @@ function list(mode) {
     const watched = mode === "watchlist";
     const Model = watched ? Watchlist : Auction;
     if (watched) filter = { userId: req.user.id };
+    if (seller) filter.sellerId = new Types.ObjectId(seller);
     const query = Model.find(filter)
       .sort(sort)
       .skip((page - 1) * limit)
       .limit(limit);
     if (watched) query.populate("auctionId");
-    const [rows, total] = await Promise.all([
-      query,
-      Model.countDocuments(filter),
-    ]);
+    const [rows, total] = q || category
+      ? await searchAuctions(filter, sort, parsed.data)
+      : await Promise.all([query, Model.countDocuments(filter)]);
     const auctions = watched
       ? rows.map((row) => row.auctionId).filter(Boolean)
       : rows;
@@ -136,6 +177,13 @@ function list(mode) {
       auctions: auctions.map((a) => present(a, req.user, now)),
     });
   };
+}
+async function watchStatus(req, res) {
+  const membership = await Watchlist.exists({
+    userId: req.user.id,
+    auctionId: req.params.auctionId,
+  });
+  res.json({ watched: Boolean(membership) });
 }
 async function watch(req, res) {
   const auction = await current(req.params.auctionId, req.user);
@@ -156,4 +204,4 @@ async function unwatch(req, res) {
   });
   res.sendStatus(204);
 }
-module.exports = { create, edit, change, list, detail, watch, unwatch };
+module.exports = { create, edit, change, list, detail, watchStatus, watch, unwatch };

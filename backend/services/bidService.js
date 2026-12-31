@@ -47,6 +47,7 @@ function publicBid(bid) {
     id: bid.id,
     auctionId: String(bid.auctionId),
     amount: bid.amount,
+    bidderName: bid.bidderName || "Bidder",
     sequenceNumber: bid.sequenceNumber,
     version: bid.version,
     createdAt: bid.createdAt,
@@ -154,8 +155,9 @@ async function record(session, key, amount, proxy) {
       { upsert: true, session },
     );
   }
+  const bidder = await User.findById(winner).select("name").session(session);
   const bid = new Bid({
-    ...key, amount: price, submitted: amount, proxy, leaderId: winner,
+    ...key, bidderName: bidder?.name || "Bidder", amount: price, submitted: amount, proxy, leaderId: winner,
     extended: updated.endTime > auction.endTime,
     previousLeader: auction.highestBidderId,
     sequenceNumber: updated.totalBids, version: updated.__v,
