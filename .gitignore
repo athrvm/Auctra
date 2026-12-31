@@ -57,3 +57,6 @@ newman-*.json
 .vscode/
 .DS_Store
 Thumbs.db
+
+/postman
+/monitoring

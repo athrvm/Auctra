@@ -28,7 +28,7 @@ npm start
 
 Open the [API health endpoint](http://127.0.0.1:4000/api/v1/health). Use the port in `.env` if you changed it.
 
-[Backend guide and API examples](docs/BACKEND.md) · [Database guide](docs/DATABASE.md) · [Tests and benchmark results](TESTING.md)
+[Backend guide and API examples](docs/BACKEND.md) · [Database guide](docs/DATABASE.md) · [Tests and benchmark results](TESTING.md) · [Frontend guide](docs/FRONTEND.md)
 
 ## What to share on GitHub
 
